@@ -1,5 +1,237 @@
 [
   {
+    "id": 2493535079,
+    "title": "Data Scientist Pricing (m/w/d)",
+    "organization": "METRO/MAKRO",
+    "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000164290741-data-scientist-pricing-m-w-d-",
+    "date_posted": "2026-11-30T12:43:10.628",
+    "date_created": "2026-11-30T12:45:12.921389",
+    "locations_derived": [
+      "Dresden, Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Dresden"
+    ],
+    "regions_derived": [
+      "Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "SQL",
+      "Google BigQuery",
+      "Python",
+      "Data Analytics",
+      "Pricing Strategy",
+      "Data Visualization"
+    ]
+  },
+  {
+    "id": 2493495550,
+    "title": "DT - Data Engineer - LE - Germany",
+    "organization": "Prodapt",
+    "organization_logo": "https://prodapt.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=29&hashed=1045090",
+    "url": "https://careers.prodapt.com/jobs/19904",
+    "date_posted": "2026-11-30T11:33:00",
+    "date_created": "2026-11-30T12:06:28.225236",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "icims",
+    "source_type": "ats",
+    "employment_type": [
+      "UNAVAILABLE"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Google Cloud Platform",
+      "BigQuery",
+      "Dataproc",
+      "SQL",
+      "Cloud Composer",
+      "Apache Airflow"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": {
+        "@type": "QuantitativeValue",
+        "value": 0,
+        "minValue": 0,
+        "maxValue": 0,
+        "unitText": "YEAR"
+      }
+    }
+  },
+  {
+    "id": 2493430730,
+    "title": "AI Engineer",
+    "organization": "h2o.ai",
+    "url": "https://h2oai.applytojob.com/apply/LgHJ5SpT3m/AI-Engineer",
+    "date_posted": "2026-11-30T10:54:43.765",
+    "date_created": "2026-11-30T10:54:43.972795",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "jazzhr",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "JavaScript",
+      "PyTorch",
+      "FastAPI",
+      "SQL",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": 2492895721,
+    "title": "Senior Conversational AI Engineer (gn) - Voice AI und Chatbots im Kundenservice",
+    "organization": "Projekt 3T GmbH",
+    "organization_logo": "https://cdn.join.com/5fad54c0bb7e6200015ce5b7/projekt-3-t-gmb-h-logo-m.jpg",
+    "url": "https://join.com/companies/projekt-3t/16998881-senior-conversational-ai-engineer-gn-voice-ai-und-chatbots-im-kundenservice",
+    "date_posted": "2026-11-29T18:24:28.308",
+    "date_created": "2026-11-29T18:35:23.223384",
+    "locations_derived": [
+      "Hamburg, Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Hamburg"
+    ],
+    "regions_derived": [
+      "Hamburg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Conversational AI",
+      "LLM",
+      "Python",
+      "JSON",
+      "API",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "id": 2491969662,
+    "title": "Data Engineer (All Genders)",
+    "organization": "STARK",
+    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5004028101",
+    "date_posted": "2026-11-28T15:45:00",
+    "date_created": "2026-11-28T16:23:58.185996",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Rust",
+      "Go",
+      "Data Pipelines",
+      "Cloud Infrastructure",
+      "AWS"
+    ]
+  },
+  {
+    "id": 2491602120,
+    "title": "Data Engineer – Market Insights & Data Platform",
+    "organization": "Harman",
+    "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Data-Engineer-Market-Insights-Data-Platform/33430",
+    "date_posted": "2026-11-28T00:00:00",
+    "date_created": "2026-11-28T10:20:00.738931",
+    "locations_derived": [
+      "Garching, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Garching"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "avature",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data engineering",
+      "Microsoft Fabric",
+      "Databricks",
+      "Data modeling",
+      "Data pipelines",
+      "Microsoft Excel"
+    ]
+  },
+  {
     "id": 2490097494,
     "title": "Senior Data Scientist Supply Chain Management (m/w/d)",
     "organization": "aioneers Technologies GmbH",
@@ -986,6 +1218,46 @@
     ]
   },
   {
+    "id": 2492943634,
+    "title": "Data Engineer (f/m/x)",
+    "organization": "Netconomy GmbH",
+    "url": "https://netconomy.recruitee.com/o/data-engineer-fmx-4",
+    "date_posted": "2026-11-23T12:58:08",
+    "date_created": "2026-11-29T19:42:22.468863",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Google Cloud Platform",
+      "BigQuery",
+      "Dataflow",
+      "Apache Beam",
+      "Python",
+      "PySpark"
+    ]
+  },
+  {
     "id": 2483277920,
     "title": "Forward Deployed AI Engineer / Strategic Customer Advisor (m/w/d/x)",
     "organization": "Deutsche Telekom",
@@ -1576,6 +1848,59 @@
     ]
   },
   {
+    "id": 2493066680,
+    "title": "Machine Learning / Applied AI Engineer (m/w/d)",
+    "organization": "ECOZA GmbH",
+    "organization_logo": "https://careers.recruiteecdn.com/image/upload/production/images/CI6r/E0bqPs_BQLed.png",
+    "url": "https://ecoza.recruitee.com/o/machine-learning-applied-ai-engineer-mwd-3",
+    "date_posted": "2026-11-19T15:27:42",
+    "date_created": "2026-11-30T00:20:09.510565",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_value": 5000,
+    "ai_salary_unit_text": "MONTH",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine learning",
+      "Applied AI",
+      "Claude",
+      "Supabase",
+      "Make",
+      "N8n"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "unitText": "MONTH",
+        "value": 5000
+      }
+    }
+  },
+  {
     "id": 2476169571,
     "title": "Data Scientist, Biologics (all genders) (full-time, permanent)",
     "organization": "AbbVie",
@@ -1823,6 +2148,47 @@
         "unitText": "YEAR"
       }
     }
+  },
+  {
+    "id": 2493901754,
+    "title": "Machine Learning Engineer",
+    "organization": "Numrah",
+    "url": "https://numrah.breezy.hr/p/f3f020ecbeef-machine-learning-engineer",
+    "date_posted": "2026-11-19T09:58:46.386",
+    "date_created": "2026-11-30T17:42:44.317998",
+    "locations_derived": [
+      "Osnabrück, Lower Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Osnabrück"
+    ],
+    "regions_derived": [
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "breezy",
+    "source_type": "ats",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote Solely",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Large Language Models",
+      "Python",
+      "Transformer Architectures",
+      "HuggingFace Transformers"
+    ]
   },
   {
     "id": 2476185934,
@@ -2553,579 +2919,5 @@
       "Git",
       "Data integration"
     ]
-  },
-  {
-    "id": 2478038291,
-    "title": "AI Engineer (m/w/d)",
-    "organization": "CT Engineering Group",
-    "url": "https://ctingenieure.zohorecruit.eu/jobs/Careers/17217000014198072/AI-Engineer-m-w-d",
-    "date_posted": "2026-11-17T00:00:00",
-    "date_created": "2026-11-20T12:35:04.667598",
-    "locations_derived": [
-      "Munich, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Munich"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "zoho",
-    "source_type": "ats",
-    "employment_type": [
-      "Full time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "LLM workflows",
-      "LangGraph",
-      "LangChain",
-      "LlamaIndex"
-    ]
-  },
-  {
-    "id": 2482122258,
-    "title": "Junior Inhouse Data Engineer (all genders)",
-    "organization": "DYMATRIX GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/71113/social/17adb3ab024401457dfecd24576915bc.png",
-    "url": "https://dymatrix.jobs.personio.de/job/2890477/apply",
-    "date_posted": "2026-11-16T15:10:52",
-    "date_created": "2026-11-23T16:54:02.394",
-    "locations_derived": [
-      "Stuttgart, Baden-Württemberg, Germany"
-    ],
-    "cities_derived": [
-      "Stuttgart"
-    ],
-    "regions_derived": [
-      "Baden-Württemberg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "C# .NET",
-      "Python",
-      "PySpark",
-      "SQL",
-      "Azure",
-      "Cloud Architecture"
-    ]
-  },
-  {
-    "id": 2469800069,
-    "title": "Data Scientist (all genders)",
-    "organization": "DYMATRIX GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/71113/social/17adb3ab024401457dfecd24576915bc.png",
-    "url": "https://dymatrix.jobs.personio.de/job/2263958",
-    "date_posted": "2026-11-16T14:50:45.706",
-    "date_created": "2026-11-16T14:50:45.773215",
-    "locations_derived": [
-      "Hamburg, Germany"
-    ],
-    "cities_derived": [
-      "Hamburg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME",
-      "PART_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Azure Data Lake",
-      "Azure DevOps",
-      "Azure Data Factory",
-      "Microsoft Power BI",
-      "Azure SQL DB",
-      "Cosmos DB"
-    ]
-  },
-  {
-    "id": 2469865598,
-    "title": "Data Engineer (m/w/d) – Digital Team",
-    "organization": "FRANK Immobilien und Lebensformate GmbH",
-    "organization_logo": "https://app.softgarden.io/assets/public/media/get/b66728ef-0e6a-4c98-9243-c2319219f4db/1742900974487/FRANK.png",
-    "url": "https://frank.softgarden.io/job/68768520",
-    "date_posted": "2026-11-16T14:46:45.733",
-    "date_created": "2026-11-16T15:38:53.426615",
-    "locations_derived": [
-      "Hamburg, Germany"
-    ],
-    "cities_derived": [
-      "Hamburg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "softgarden",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "Snowflake",
-      "dbt",
-      "Prefect",
-      "Azure",
-      "Data Modeling"
-    ]
-  },
-  {
-    "id": 2469755810,
-    "title": "Junior Data Engineer (m/w/d)",
-    "organization": "CKM Group",
-    "organization_logo": "https://assets.cdn.personio.de/logos/272806/social/d69c4831e801e05b8b8e57421b4ea4d6.png",
-    "url": "https://ckm-group.jobs.personio.com/job/2885079",
-    "date_posted": "2026-11-16T13:55:35.593",
-    "date_created": "2026-11-16T13:55:35.655561",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "SQL",
-      "Python",
-      "Data modeling",
-      "Data engineering",
-      "dbt",
-      "Airflow"
-    ]
-  },
-  {
-    "id": 2469786143,
-    "title": "Junior Data Engineer (m/w/d)",
-    "organization": "CKM Group",
-    "organization_logo": "https://cdn.join.com/69de1511e92fb60008033894/green-medical-gmb-h-logo-m.png",
-    "url": "https://join.com/companies/ckmgroupde/16957160-junior-data-engineer-m-w-d",
-    "date_posted": "2026-11-16T13:33:40.403",
-    "date_created": "2026-11-16T14:29:41.362375",
-    "locations_derived": [
-      "Berlin, Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "regions_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "SQL",
-      "Python",
-      "Data modeling",
-      "Data engineering",
-      "dbt",
-      "Airflow"
-    ]
-  },
-  {
-    "id": 2469627757,
-    "title": "(Junior) Data Engineer | Knowledge Graphs & Pharma Data (f/m/d)",
-    "organization": "Accurids GmbH",
-    "organization_logo": "https://cdn.join.com/6911ba2e2f9591000897f049/accurids-gmb-h-logo-m.jpg",
-    "url": "https://join.com/companies/accuridscom/16956232-junior-data-engineer-or-knowledge-graphs-and-pharma-data-f-m-d",
-    "date_posted": "2026-11-16T11:05:46.981",
-    "date_created": "2026-11-16T11:35:01.82672",
-    "locations_derived": [
-      "Cologne, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Cologne"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_salary_currency": "EUR",
-    "ai_salary_min_value": 50000,
-    "ai_salary_max_value": 80000,
-    "ai_salary_unit_text": "YEAR",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "Data Transformation",
-      "IDMP",
-      "Knowledge Graphs",
-      "SPARQL",
-      "RDF"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 50000,
-        "maxValue": 80000,
-        "unitText": "YEAR"
-      }
-    }
-  },
-  {
-    "id": 2469593056,
-    "title": "(Junior) Data Engineer | Knowledge Graphs & Pharma Data (f/m/d)",
-    "organization": "Accurids",
-    "organization_logo": "https://assets.cdn.personio.de/logos/300966/social/af095c2b68ec2b8cbc01657fe0683246.jpg",
-    "url": "https://accurids-gmbh.jobs.personio.com/job/2890044",
-    "date_posted": "2026-11-16T10:55:03.396",
-    "date_created": "2026-11-16T10:55:03.462996",
-    "locations_derived": [
-      "Cologne, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Cologne"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Permanent employee"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_salary_currency": "EUR",
-    "ai_salary_min_value": 50000,
-    "ai_salary_max_value": 80000,
-    "ai_salary_unit_text": "YEAR",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data engineering",
-      "Knowledge graphs",
-      "IDMP",
-      "RDF",
-      "SPARQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": 2469562060,
-    "title": "Medior AI Engineer",
-    "organization": "ML6",
-    "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/4c387afb-32ec-40cc-ac72-4464f1ed337c/original.png",
-    "url": "https://jobs.ml6.eu/jobs/8745919-medior-ai-engineer",
-    "date_posted": "2026-11-16T09:05:25",
-    "date_created": "2026-11-16T09:56:42.376582",
-    "locations_derived": [
-      "Ghent, East Flanders, Belgium",
-      "Munich, Bavaria, Germany",
-      "Eindhoven, North Brabant, Netherlands",
-      "Amsterdam, North Holland, Netherlands"
-    ],
-    "cities_derived": [
-      "Eindhoven",
-      "Amsterdam",
-      "Munich",
-      "Ghent"
-    ],
-    "regions_derived": [
-      "North Brabant",
-      "North Holland",
-      "Bavaria",
-      "East Flanders"
-    ],
-    "countries_derived": [
-      "Netherlands",
-      "Netherlands",
-      "Germany",
-      "Belgium"
-    ],
-    "source": "teamtailor",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Machine Learning",
-      "Generative AI",
-      "Software Engineering",
-      "Data Engineering",
-      "HuggingFace"
-    ]
-  },
-  {
-    "id": 2469869946,
-    "title": "AI Engineer (m/w/d) – Agents, LLMs & AI-Plattform (TypeScript)",
-    "organization": "Device Insight",
-    "organization_logo": "https://gallery-cdn.breezy.hr/22cf6b36-ef0a-44d9-8d77-de6a71d9bd2e/DI_RGB_orange_XLarge.png",
-    "url": "https://device-insight.breezy.hr/p/7e82f9cb5ad401-ai-engineer-m-w-d-agents-llms-ai-plattform-typescript",
-    "date_posted": "2026-11-16T00:00:00",
-    "date_created": "2026-11-16T15:43:07.451346",
-    "locations_derived": [
-      "Munich, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Munich"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "location_type": "TELECOMMUTE",
-    "source": "breezy",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Remote OK",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "TypeScript",
-      "Node.js",
-      "LLM",
-      "Prompting",
-      "RAG",
-      "Vercel AI SDK"
-    ]
-  },
-  {
-    "id": 2469662505,
-    "title": "Talent Pool: Data Engineer (m/f/d)",
-    "organization": "RoomPriceGenie",
-    "organization_logo": "https://app.ashbyhq.com/api/images/org-theme-logo/8d4d34f9-ff3a-47db-983b-6c5c4f243958/2c4f8422-6b43-47eb-b1b7-ff2b833bb333/bbaf57c5-18d0-4510-afe9-5dda873757ca.png",
-    "url": "https://jobs.ashbyhq.com/roompricegenie/90d5225d-821f-4005-839b-e68063cee3d0",
-    "date_posted": "2026-11-16T00:00:00",
-    "date_created": "2026-11-16T12:22:11.717738",
-    "locations_derived": [
-      "Germany"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "location_type": "TELECOMMUTE",
-    "source": "ashby",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Remote OK",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Data engineering",
-      "Snowflake",
-      "Databricks",
-      "Dagster",
-      "dbt"
-    ]
-  },
-  {
-    "id": 2473140573,
-    "title": "Embedded Machine Learning Engineer",
-    "organization": "SpiNNcloud Systems GmbH",
-    "organization_logo": "https://app.softgarden.io/assets/public/media/get/d7ab20dc-36f4-49b2-a7a4-a31b1112917e/1643567041839/SpiNNcloud_Logo_Gradient_-_Padded.png",
-    "url": "https://spinncloud.softgarden.io/job/29892564",
-    "date_posted": "2026-11-14T14:07:53.321",
-    "date_created": "2026-11-18T04:55:28.107544",
-    "locations_derived": [
-      "Dresden, Saxony, Germany"
-    ],
-    "cities_derived": [
-      "Dresden"
-    ],
-    "regions_derived": [
-      "Saxony"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "softgarden",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Embedded Software",
-      "Machine Learning",
-      "Python",
-      "C",
-      "Tiny Machine Learning",
-      "Multicore Systems"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 0,
-        "unitText": "MONTH"
-      }
-    }
-  },
-  {
-    "id": 2467909947,
-    "title": "Software & AI Engineer Minijob (m/w/d)",
-    "organization": "BIMraum GmbH",
-    "organization_logo": "https://cdn.join.com/6939524996fa2800095cffa4/bi-mraum-gmb-h-logo-m.png",
-    "url": "https://join.com/companies/bimraumde/16949794-software-und-ai-engineer-minijob-m-w-d",
-    "date_posted": "2026-11-14T11:04:15.828",
-    "date_created": "2026-11-14T11:31:11.602137",
-    "locations_derived": [
-      "Böblingen, Baden-Württemberg, Germany"
-    ],
-    "cities_derived": [
-      "Böblingen"
-    ],
-    "regions_derived": [
-      "Baden-Württemberg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_salary_currency": "EUR",
-    "ai_salary_min_value": 600,
-    "ai_salary_max_value": 602,
-    "ai_salary_unit_text": "MONTH",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "JavaScript",
-      "TypeScript",
-      "Python",
-      "Git",
-      "NestJS",
-      "Next.js"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 600,
-        "maxValue": 602,
-        "unitText": "MONTH"
-      }
-    }
   }
 ]
