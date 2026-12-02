@@ -1,5 +1,372 @@
 [
   {
+    "id": 2496757289,
+    "title": "AI Engineer Financial Services / Banking & Capital Markets (m/w/d)",
+    "organization": "Deloitte",
+    "url": "https://de-job.deloitte.com/careers/job/563705889403485-ai-engineer-financial-services-banking-capital-markets-m-w-d--berlin",
+    "date_posted": "2026-12-01T12:59:49",
+    "date_created": "2026-12-02T01:50:45.577614",
+    "locations_derived": [
+      "Stuttgart, Baden-Württemberg, Germany",
+      "Munich, Bavaria, Germany",
+      "Nuremberg, Bavaria, Germany",
+      "Hamburg, Hamburg, Germany",
+      "Frankfurt, Hesse, Germany",
+      "Düsseldorf, North Rhine-Westphalia, Germany",
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt",
+      "Berlin",
+      "Düsseldorf",
+      "Stuttgart",
+      "Hamburg",
+      "Nuremberg",
+      "Munich"
+    ],
+    "regions_derived": [
+      "Hesse",
+      "North Rhine-Westphalia",
+      "Baden-Württemberg",
+      "Hamburg",
+      "Bavaria",
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany"
+    ],
+    "source": "eightfold",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Predictive Analytics",
+      "NLP",
+      "Computer Vision",
+      "Python"
+    ]
+  },
+  {
+    "id": 2495239947,
+    "title": "Data Engineer* / Machine Learning Engineer*",
+    "organization": "inovex GmbH",
+    "url": "https://inovex.recruitee.com/o/data-engineer-machine-learning-engineer",
+    "date_posted": "2026-12-01T10:35:25",
+    "date_created": "2026-12-01T11:19:24.531187",
+    "locations_derived": [
+      "Cologne, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Cologne"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "SQL",
+      "Java",
+      "Data Engineering",
+      "Machine Learning",
+      "ETL Pipelines"
+    ]
+  },
+  {
+    "id": 2495282434,
+    "title": "AI Engineer (m/w/d) – GenAI-Plattformen & LLM-Anwendungen",
+    "organization": "indivHR | We 💚 IT Recruiting",
+    "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/8ecf9d51-2e01-4d3e-a3c4-ea6afe0209cc/original.png",
+    "url": "https://career.indivhr.com/jobs/8818941-ai-engineer-m-w-d-genai-plattformen-llm-anwendungen",
+    "date_posted": "2026-12-01T10:34:06",
+    "date_created": "2026-12-01T11:53:52.55638",
+    "locations_derived": [
+      "Heidelberg, Baden-Württemberg, Germany",
+      "Heilbronn, Baden-Württemberg, Germany",
+      "Karlsruhe, Baden-Württemberg, Germany",
+      "Mannheim, Baden-Württemberg, Germany",
+      "Stuttgart, Baden-Württemberg, Germany",
+      "Ingolstadt, Bavaria, Germany",
+      "Kempten (Allgäu), Bavaria, Germany",
+      "Munich, Bavaria, Germany",
+      "Nuremberg, Bavaria, Germany",
+      "Regensburg, Bavaria, Germany",
+      "Dietzenbach, Hesse, Germany",
+      "Eschborn, Hesse, Germany",
+      "Frankfurt, Hesse, Germany",
+      "Hanover, Lower Saxony, Germany",
+      "Bielefeld, North Rhine-Westphalia, Germany",
+      "Cologne, North Rhine-Westphalia, Germany",
+      "Dortmund, North Rhine-Westphalia, Germany",
+      "Duisburg, North Rhine-Westphalia, Germany",
+      "Erkrath, North Rhine-Westphalia, Germany",
+      "Essen, North Rhine-Westphalia, Germany",
+      "Krefeld, North Rhine-Westphalia, Germany",
+      "Sindorf, North Rhine-Westphalia, Germany",
+      "Wuppertal, North Rhine-Westphalia, Germany",
+      "Koblenz, Rhineland-Palatinate, Germany",
+      "Saarbrücken, Saarland, Germany",
+      "Lübeck, Schleswig-Holstein, Germany",
+      "Erfurt, Thuringia, Germany",
+      "Jena, Thuringia, Germany",
+      "Berlin, Germany",
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Erfurt",
+      "Regensburg",
+      "Sindorf",
+      "Cologne",
+      "Jena",
+      "Essen",
+      "Nuremberg",
+      "Stuttgart",
+      "Dortmund",
+      "Frankfurt",
+      "Ingolstadt",
+      "Berlin",
+      "Duisburg",
+      "Krefeld",
+      "Wuppertal",
+      "Eschborn",
+      "Dietzenbach",
+      "Hanover",
+      "Kempten (Allgäu)",
+      "Saarbrücken",
+      "Lübeck",
+      "Munich",
+      "Mannheim",
+      "Karlsruhe",
+      "Bielefeld",
+      "Hamburg",
+      "Erkrath",
+      "Heilbronn",
+      "Heidelberg",
+      "Koblenz"
+    ],
+    "regions_derived": [
+      "Thuringia",
+      "Bavaria",
+      "North Rhine-Westphalia",
+      "North Rhine-Westphalia",
+      "Thuringia",
+      "North Rhine-Westphalia",
+      "Bavaria",
+      "Baden-Württemberg",
+      "North Rhine-Westphalia",
+      "Hesse",
+      "Bavaria",
+      "North Rhine-Westphalia",
+      "North Rhine-Westphalia",
+      "North Rhine-Westphalia",
+      "Hesse",
+      "Hesse",
+      "Lower Saxony",
+      "Bavaria",
+      "Saarland",
+      "Schleswig-Holstein",
+      "Bavaria",
+      "Baden-Württemberg",
+      "Baden-Württemberg",
+      "North Rhine-Westphalia",
+      "North Rhine-Westphalia",
+      "Baden-Württemberg",
+      "Baden-Württemberg",
+      "Rhineland-Palatinate"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany"
+    ],
+    "source": "teamtailor",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "LLM",
+      "GenAI",
+      "RAG",
+      "Kubernetes",
+      "Docker"
+    ]
+  },
+  {
+    "id": 2496205462,
+    "title": "AI Engineer - Automation & Data Integration",
+    "organization": "Logicalis",
+    "url": "https://logicalis.wd3.myworkdayjobs.com/LogicalisCareers/job/Frankfurt-am-Main/AI-Engineer---Automation---Data-Integration_JR05361",
+    "date_posted": "2026-12-01T00:00:00",
+    "date_created": "2026-12-01T21:37:37.608284",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Neu-Isenburg, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt",
+      "Neu-Isenburg"
+    ],
+    "regions_derived": [
+      "Hesse",
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Backend development",
+      "Automation",
+      "Data integration",
+      "LangGraph",
+      "LangChain"
+    ]
+  },
+  {
+    "id": 2495468031,
+    "title": "Applied AI Engineer",
+    "organization": "Mistral",
+    "organization_logo": "https://app.ashbyhq.com/api/images/org-theme-logo/a407e227-97ff-42c5-a3d6-05bfcd9b7f3d/faadf0e7-59d3-4537-bbed-d4729e535140/fe7e0c30-be7e-4a26-b282-a8fe0d526e01.png",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997",
+    "date_posted": "2026-12-01T00:00:00",
+    "date_created": "2026-12-01T14:22:01.654718",
+    "locations_derived": [
+      "Linz, Upper Austria, Austria",
+      "Munich, Bavaria, Germany",
+      "Amsterdam, North Holland, Netherlands",
+      "Warsaw, Masovian Voivodeship, Poland",
+      "Stockholm, Sweden",
+      "Italy",
+      "Luxembourg",
+      "Spain",
+      "Switzerland"
+    ],
+    "cities_derived": [
+      "Stockholm",
+      "Linz",
+      "Warsaw",
+      "Munich",
+      "Amsterdam"
+    ],
+    "regions_derived": [
+      "Upper Austria",
+      "Masovian Voivodeship",
+      "Bavaria",
+      "North Holland"
+    ],
+    "countries_derived": [
+      "Luxembourg",
+      "Spain",
+      "Switzerland",
+      "Sweden",
+      "Austria",
+      "Poland",
+      "Germany",
+      "Netherlands",
+      "Italy"
+    ],
+    "source": "ashby",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Machine learning",
+      "LLMs",
+      "Fine-tuning",
+      "RAG",
+      "Agentic use cases"
+    ]
+  },
+  {
     "id": 2493535079,
     "title": "Data Scientist Pricing (m/w/d)",
     "organization": "METRO/MAKRO",
@@ -192,6 +559,43 @@
       "Data Pipelines",
       "Cloud Infrastructure",
       "AWS"
+    ]
+  },
+  {
+    "id": 2497338312,
+    "title": "Data Engineer – Market Insights",
+    "organization": "Harman",
+    "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Data-Engineer-Market-Insights/33430",
+    "date_posted": "2026-11-28T00:00:00",
+    "date_created": "2026-12-02T08:19:57.236377",
+    "locations_derived": [
+      "Garching, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Garching"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "avature",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data engineering",
+      "Microsoft Fabric",
+      "Databricks",
+      "Data modeling",
+      "Data pipelines",
+      "Microsoft Excel"
     ]
   },
   {
@@ -2317,607 +2721,5 @@
         "unitText": "MONTH"
       }
     }
-  },
-  {
-    "id": 2473612251,
-    "title": "(Junior) Machine Learning Engineer (all genders) – Vehicle Logistics",
-    "organization": "INFORM GmbH",
-    "organization_logo": "https://app.softgarden.io/assets/public/media/get/c51d381c-a387-4a22-bad2-e5e1f79eeb8a/1763112464888/INFORM_Logo_quadratisch.png",
-    "url": "https://inform-software.softgarden.io/job/68811955",
-    "date_posted": "2026-11-18T10:42:28.99",
-    "date_created": "2026-11-18T10:47:52.514423",
-    "locations_derived": [
-      "Aachen, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Aachen"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "softgarden",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Machine Learning",
-      "Data Science",
-      "AWS",
-      "Terraform",
-      "SQL"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 0,
-        "unitText": "MONTH"
-      }
-    }
-  },
-  {
-    "id": 2473592564,
-    "title": "Data Engineer (m/f/d)",
-    "organization": "Superchat",
-    "organization_logo": "https://cdn.join.com/5ff3191febecc10001600f19/superchat-logo-m.png",
-    "url": "https://join.com/companies/superchat/16963502-data-engineer-m-f-d",
-    "date_posted": "2026-11-18T10:03:24.044",
-    "date_created": "2026-11-18T10:33:06.190614",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": true,
-    "ai_key_skills": [
-      "Data Engineering",
-      "SQL",
-      "dbt",
-      "AWS Redshift",
-      "Airbyte",
-      "Python"
-    ]
-  },
-  {
-    "id": 2473548425,
-    "title": "Data Engineer – Cloud & Enterprise Data Integration (m/w/d)",
-    "organization": "d.u.h.Group GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/161761/social/02d675efddbda86c5ede501b9b7512de.png",
-    "url": "https://duh-group-gmbh.jobs.personio.de/job/2894156",
-    "date_posted": "2026-11-18T09:55:29.161",
-    "date_created": "2026-11-18T09:55:29.23173",
-    "locations_derived": [
-      "Saarbrücken, Saarland, Germany"
-    ],
-    "cities_derived": [
-      "Saarbrücken"
-    ],
-    "regions_derived": [
-      "Saarland"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "SQL",
-      "ETL/ELT processes",
-      "Snowflake",
-      "Data modeling",
-      "Cloud platforms"
-    ]
-  },
-  {
-    "id": 2473442002,
-    "title": "Agentic AI Engineer (GTM) (m/w/d)",
-    "organization": "Nexis",
-    "organization_logo": "https://assets.cdn.personio.de/logos/178643/social/67826a41969ba29a743491a4dc944617.png",
-    "url": "https://nexis.jobs.personio.de/job/2893942",
-    "date_posted": "2026-11-18T08:55:51.581",
-    "date_created": "2026-11-18T08:55:51.650832",
-    "locations_derived": [
-      "Regensburg, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Regensburg"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "AI tools",
-      "LLMs",
-      "Claude",
-      "Marketing automation",
-      "Sales automation",
-      "Data tracking"
-    ]
-  },
-  {
-    "id": 2473441200,
-    "title": "Agentic AI Engineer (GTM) (m/w/d)",
-    "organization": "Nexis GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/178643/207233/social/67826a41969ba29a743491a4dc944617.png",
-    "url": "https://nexisiag.jobs.personio.com/job/2893942",
-    "date_posted": "2026-11-18T08:55:27.978",
-    "date_created": "2026-11-18T08:55:28.048582",
-    "locations_derived": [
-      "Regensburg, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Regensburg"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "AI engineering",
-      "Go-to-market strategy",
-      "Marketing automation",
-      "Sales automation",
-      "Data analysis",
-      "LLMs"
-    ]
-  },
-  {
-    "id": 2473580153,
-    "title": "Data Scientist (m/w/d) - Schwerpunkt Aufbau unserer Datenplattform & KI-Anwendungen",
-    "organization": "Emil Löffelhardt GmbH & Co. KG",
-    "organization_logo": "https://app.softgarden.io/assets/public/media/get/49a27996-d73b-4185-baf2-b1df76a190c9/1653049514805/Loeffelhardt_mit_Claim_rgb_google_112x112_Pixel.jpg",
-    "url": "https://loeffelhardt.softgarden.io/job/68805500",
-    "date_posted": "2026-11-18T08:33:14.868",
-    "date_created": "2026-11-18T10:20:56.98025",
-    "locations_derived": [
-      "Schorndorf, Baden-Württemberg, Germany"
-    ],
-    "cities_derived": [
-      "Schorndorf"
-    ],
-    "regions_derived": [
-      "Baden-Württemberg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "softgarden",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "SQL",
-      "PySpark",
-      "Machine Learning",
-      "Data Modeling",
-      "Forecasting"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 0,
-        "unitText": "MONTH"
-      }
-    }
-  },
-  {
-    "id": 2474093966,
-    "title": "Junior Data Scientist",
-    "organization": "Almedia",
-    "organization_logo": "https://app.ashbyhq.com/api/images/org-theme-logo/252dba26-924b-45a2-8e91-a11ea9f1aa5e/c48ab77d-37f0-49fa-9193-45e5bea6e997/79ecf21b-9ac4-46a6-a86e-b7bb4452b3ce.png",
-    "url": "https://jobs.ashbyhq.com/almedia/5c6dcc91-e246-4fb3-89d0-6b90a80d8740",
-    "date_posted": "2026-11-18T00:00:00",
-    "date_created": "2026-11-18T16:21:39.002301",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "ashby",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_salary_currency": "EUR",
-    "ai_salary_min_value": 60000,
-    "ai_salary_max_value": 85000,
-    "ai_salary_unit_text": "YEAR",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "SQL",
-      "Machine Learning",
-      "Data Pipelines",
-      "A/B Testing",
-      "Predictive Modeling"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 60000,
-        "maxValue": 85000,
-        "unitText": "YEAR"
-      }
-    }
-  },
-  {
-    "id": 2473971164,
-    "title": "(Senior) Data Engineer (m/f/d)",
-    "organization": "CTS EVENTIM AG & Co. KGaA",
-    "url": "https://eventimgroup.wd3.myworkdayjobs.com/career-eventim-de/job/Berlin/XMLNAME--Senior--Data-Engineer--m-f-d-_JR100169",
-    "date_posted": "2026-11-18T00:00:00",
-    "date_created": "2026-11-18T14:50:06.892358",
-    "locations_derived": [
-      "Bremen, Bremen, Germany",
-      "Berlin, Germany",
-      "Hamburg, Germany"
-    ],
-    "cities_derived": [
-      "Hamburg",
-      "Berlin",
-      "Bremen"
-    ],
-    "regions_derived": [
-      "Bremen"
-    ],
-    "countries_derived": [
-      "Germany",
-      "Germany",
-      "Germany"
-    ],
-    "source": "workday",
-    "source_type": "ats",
-    "employment_type": [
-      "Full time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "BigQuery",
-      "SQL",
-      "dbt",
-      "Data Vault 2.0",
-      "Dimensional Modelling"
-    ]
-  },
-  {
-    "id": 2473514469,
-    "title": "Prompt / AI Engineer (m/w/d) Conversational Agents",
-    "organization": "SIGNAL IDUNA",
-    "url": "https://jobs.signal-iduna.de/SIGNALIDUNA/job/Dortmund-oder-Hamburg-Prompt-AI-Engineer-%28mwd%29-Conversational-Agents-44139/1458319933/",
-    "date_posted": "2026-11-18T00:00:00",
-    "date_created": "2026-11-18T09:33:04.77688",
-    "locations_derived": [
-      "Dortmund, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Dortmund"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "successfactors",
-    "source_type": "ats",
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Prompt Engineering",
-      "LLM",
-      "NLP",
-      "Machine Learning",
-      "Conversational AI",
-      "Python"
-    ]
-  },
-  {
-    "id": 2471546292,
-    "title": "BI / Data Engineer (m/w/d)",
-    "organization": "radiomed Gemeinschaftspraxis für Radiologie und Nuklearmedizin",
-    "organization_logo": "https://assets.cdn.personio.de/logos/54932/social/283bc0e91820c7994079ae6b422be8ef.jpg",
-    "url": "https://radiomed.jobs.personio.de/job/2893021",
-    "date_posted": "2026-11-17T14:56:39.74",
-    "date_created": "2026-11-17T14:56:39.812885",
-    "locations_derived": [
-      "Wiesbaden, Hesse, Germany"
-    ],
-    "cities_derived": [
-      "Wiesbaden"
-    ],
-    "regions_derived": [
-      "Hesse"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME",
-      "PART_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Business Intelligence",
-      "Data Engineering",
-      "Controlling",
-      "Data Analysis"
-    ]
-  },
-  {
-    "id": 2471469605,
-    "title": "(Senior) Machine Learning Engineer",
-    "organization": "Anvajo GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/211066/social/1b606049effd34b4d8c492e70aabd6bf.jpg",
-    "url": "https://anvajo.jobs.personio.com/job/2858135",
-    "date_posted": "2026-11-17T13:55:46.567",
-    "date_created": "2026-11-17T13:55:46.629627",
-    "locations_derived": [
-      "Dresden, Saxony, Germany"
-    ],
-    "cities_derived": [
-      "Dresden"
-    ],
-    "regions_derived": [
-      "Saxony"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Permanent employee"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME",
-      "PART_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow",
-      "Computer vision",
-      "Deep learning",
-      "Statistical analysis"
-    ]
-  },
-  {
-    "id": 2471236404,
-    "title": "Data Engineer & Governance (m/w/d)",
-    "organization": "NOW GmbH Nationale Organisation für den Wandel in der Mobilität",
-    "organization_logo": "https://assets.cdn.personio.de/logos/68083/social/7f69eda9ac439cbc1dc7122ed904b348.png",
-    "url": "https://now-gmbh.jobs.personio.de/job/2892295",
-    "date_posted": "2026-11-17T10:51:06.305",
-    "date_created": "2026-11-17T10:51:06.370307",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Befristet"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME",
-      "PART_TIME",
-      "TEMPORARY"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "ETL Pipelines",
-      "Python",
-      "SQL",
-      "AWS",
-      "Data Lakehouse"
-    ]
-  },
-  {
-    "id": 2471125586,
-    "title": "AI Engineer (m/w/d)",
-    "organization": "SKOPOS GROUP",
-    "organization_logo": "https://assets.cdn.personio.de/logos/43207/social/f96bb3cb6fa30d3b3d99587d989c429c.png",
-    "url": "https://skopos-group.jobs.personio.de/job/2889844",
-    "date_posted": "2026-11-17T08:55:41.55",
-    "date_created": "2026-11-17T08:55:41.627092",
-    "locations_derived": [
-      "Hürth, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Hürth"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Machine Learning",
-      "Large Language Models",
-      "Git",
-      "SQL",
-      "Data Warehousing"
-    ]
-  },
-  {
-    "id": 2471125562,
-    "title": "AI Engineer (m/w/d)",
-    "organization": "SKOPOS GmbH & Co. KG",
-    "organization_logo": "https://assets.cdn.personio.de/logos/43207/34827/social/7eb5c7cebcd0f498fc00360cb7c91e32.png",
-    "url": "https://skopos.jobs.personio.de/job/2889844",
-    "date_posted": "2026-11-17T08:55:39.041",
-    "date_created": "2026-11-17T08:55:39.108474",
-    "locations_derived": [
-      "Hürth, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Hürth"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "personio",
-    "source_type": "ats",
-    "employment_type": [
-      "Festanstellung"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Machine learning",
-      "Large language models",
-      "SQL",
-      "Git",
-      "Data integration"
-    ]
   }
 ]
