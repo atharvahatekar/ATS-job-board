@@ -1,5 +1,246 @@
 [
   {
+    "id": 2499474765,
+    "title": "Data Scientist Pricing (m/w/d)",
+    "organization": "METRO/MAKRO",
+    "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000164995379-data-scientist-pricing-m-w-d-",
+    "date_posted": "2026-12-03T09:57:48.233",
+    "date_created": "2026-12-03T10:01:41.030609",
+    "locations_derived": [
+      "Dresden, Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Dresden"
+    ],
+    "regions_derived": [
+      "Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "SQL",
+      "Google BigQuery",
+      "Python",
+      "Data analysis",
+      "Data visualization",
+      "Google Data Studio"
+    ]
+  },
+  {
+    "id": 2498005938,
+    "title": "AI Engineer (m/w/d) - Fokus AWS",
+    "organization": "Devoteam",
+    "url": "https://jobs.smartrecruiters.com/Devoteam/744000164839812-ai-engineer-m-w-d-fokus-aws",
+    "date_posted": "2026-12-02T16:34:38.279",
+    "date_created": "2026-12-02T16:37:15.765804",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "AWS",
+      "Amazon Bedrock",
+      "Amazon SageMaker",
+      "Large Language Models",
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  {
+    "id": 2498666710,
+    "title": "AI Engineer (m/w/d) - Fokus AWS",
+    "organization": "Devoteam",
+    "url": "https://jobs.smartrecruiters.com/Devoteam/744000164840129-ai-engineer-m-w-d-fokus-aws",
+    "date_posted": "2026-12-02T16:33:42.413",
+    "date_created": "2026-12-02T23:17:27.199241",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "AI development",
+      "AWS",
+      "Python",
+      "LLM applications",
+      "RAG systems",
+      "Amazon Bedrock"
+    ]
+  },
+  {
+    "id": 2497823854,
+    "title": "Automation & AI Engineer (m/w/d)",
+    "organization": "dsb Deutsche Sanierungsberatung GmbH",
+    "url": "https://join.com/companies/deutsche-sanierungsberatung/17007370-automation-und-ai-engineer-m-w-d",
+    "date_posted": "2026-12-02T13:52:35.383",
+    "date_created": "2026-12-02T14:32:44.389577",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Automation Engineering",
+      "n8n",
+      "TypeScript",
+      "Python",
+      "API integration",
+      "Webhooks"
+    ]
+  },
+  {
+    "id": 2497696233,
+    "title": "Data Analyst / Data Engineer Business Intelligence (m/w/d)",
+    "organization": "Aconium",
+    "organization_logo": "https://assets.cdn.personio.de/logos/24835/social/f1bbaf76c6e69de3e1b4d4b9c86f9f72.png",
+    "url": "https://aconium.jobs.personio.com/job/1589876",
+    "date_posted": "2026-12-02T12:54:56.384",
+    "date_created": "2026-12-02T12:54:56.491959",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "personio",
+    "source_type": "ats",
+    "employment_type": [
+      "Festanstellung"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data analysis",
+      "Data engineering",
+      "Business intelligence",
+      "ETL",
+      "Talend DI",
+      "Data warehouse design"
+    ]
+  },
+  {
+    "id": 2497684726,
+    "title": "Data Engineer* in der Bioinformatik (m/w/d)",
+    "organization": "LGC Group",
+    "url": "https://jobs.smartrecruiters.com/LGCGroup/744000164786759-data-engineer-in-der-bioinformatik-m-w-d-",
+    "date_posted": "2026-12-02T12:42:30.109",
+    "date_created": "2026-12-02T12:45:13.942228",
+    "locations_derived": [
+      "Kulmbach, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Kulmbach"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data Modeling",
+      "Relational Databases",
+      "SQL",
+      "Python",
+      "Scripting",
+      "HTML"
+    ]
+  },
+  {
     "id": 2496757289,
     "title": "AI Engineer Financial Services / Banking & Capital Markets (m/w/d)",
     "organization": "Deloitte",
@@ -2422,304 +2663,5 @@
       "Pandas",
       "NumPy"
     ]
-  },
-  {
-    "id": 2477942286,
-    "title": "AI Engineer (m/w/d)",
-    "organization": "GENO Broker GmbH",
-    "organization_logo": "https://cdn.join.com/5fb51e9cb3c7a900017d20c4/geno-broker-logo-m.jpg",
-    "url": "https://join.com/companies/genobroker/16968240-ai-engineer-m-w-d",
-    "date_posted": "2026-11-19T13:50:02.12",
-    "date_created": "2026-11-20T11:32:23.314128",
-    "locations_derived": [
-      "Frankfurt, Hesse, Germany"
-    ],
-    "cities_derived": [
-      "Frankfurt"
-    ],
-    "regions_derived": [
-      "Hesse"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "LLM",
-      "Retrieval-Augmented Generation",
-      "Prompt Engineering",
-      "LangChain",
-      "n8n"
-    ]
-  },
-  {
-    "id": 2476168590,
-    "title": "Data Scientist (m/w/d)",
-    "organization": "GENO Broker GmbH",
-    "organization_logo": "https://cdn.join.com/5fb51e9cb3c7a900017d20c4/geno-broker-logo-m.jpg",
-    "url": "https://join.com/companies/genobroker/16968234-data-scientist-m-w-d",
-    "date_posted": "2026-11-19T13:40:26.937",
-    "date_created": "2026-11-19T15:33:07.782627",
-    "locations_derived": [
-      "Frankfurt, Hesse, Germany"
-    ],
-    "cities_derived": [
-      "Frankfurt"
-    ],
-    "regions_derived": [
-      "Hesse"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "SQL",
-      "Machine learning",
-      "Statistics",
-      "Data modeling",
-      "Data analysis"
-    ]
-  },
-  {
-    "id": 2476094587,
-    "title": "Data Engineer",
-    "organization": "MSA, The Safety Company",
-    "url": "https://careers.msasafety.com/jobs/10195",
-    "date_posted": "2026-11-19T13:15:00",
-    "date_created": "2026-11-19T14:30:58.998683",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "icims",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "SQL",
-      "Python",
-      "Snowflake",
-      "Dbt",
-      "AWS",
-      "Airflow"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "USD",
-      "value": {
-        "@type": "QuantitativeValue",
-        "value": 0,
-        "minValue": 0,
-        "maxValue": 0,
-        "unitText": "YEAR"
-      }
-    }
-  },
-  {
-    "id": 2493901754,
-    "title": "Machine Learning Engineer",
-    "organization": "Numrah",
-    "url": "https://numrah.breezy.hr/p/f3f020ecbeef-machine-learning-engineer",
-    "date_posted": "2026-11-19T09:58:46.386",
-    "date_created": "2026-11-30T17:42:44.317998",
-    "locations_derived": [
-      "Osnabrück, Lower Saxony, Germany"
-    ],
-    "cities_derived": [
-      "Osnabrück"
-    ],
-    "regions_derived": [
-      "Lower Saxony"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "location_type": "TELECOMMUTE",
-    "source": "breezy",
-    "source_type": "ats",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Remote Solely",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Machine Learning",
-      "Deep Learning",
-      "Large Language Models",
-      "Python",
-      "Transformer Architectures",
-      "HuggingFace Transformers"
-    ]
-  },
-  {
-    "id": 2476185934,
-    "title": "Data Engineer (m/w/d)",
-    "organization": "Holman",
-    "url": "https://holmanautogroup.wd1.myworkdayjobs.com/ARI_Careers/job/Stuttgart-Germany-GER/Data-Engineer--m-w-d-_R0057617-2",
-    "date_posted": "2026-11-19T00:00:00",
-    "date_created": "2026-11-19T15:42:18.566704",
-    "locations_derived": [
-      "Stuttgart, Baden-Württemberg, Germany"
-    ],
-    "cities_derived": [
-      "Stuttgart"
-    ],
-    "regions_derived": [
-      "Baden-Württemberg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "workday",
-    "source_type": "ats",
-    "employment_type": [
-      "Full time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "ETL",
-      "ELT",
-      "SQL",
-      "Python",
-      "Java"
-    ]
-  },
-  {
-    "id": 2475962190,
-    "title": "Hydrospatial Data Engineer",
-    "organization": "Teledyne Technologies Incorporated",
-    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Germany---Hamburg-Atlantic-Haus/Hydrospatial-Data-Engineer_REQ37582",
-    "date_posted": "2026-11-19T00:00:00",
-    "date_created": "2026-11-19T12:53:19.955444",
-    "locations_derived": [
-      "Hamburg, Germany"
-    ],
-    "cities_derived": [
-      "Hamburg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "workday",
-    "source_type": "ats",
-    "employment_type": [
-      "Full time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data engineering",
-      "FME",
-      "QGIS",
-      "Python",
-      "SQL",
-      "Geospatial data processing"
-    ]
-  },
-  {
-    "id": 2474147858,
-    "title": "Data Engineer – Schwerpunkt Databricks (m/w/d)",
-    "organization": "FEGA & Schmitt Elektrogroßhandel GmbH",
-    "organization_logo": "https://app.softgarden.io/assets/public/media/get/adc3ace1-31f6-43fd-9575-ddf68f7f3c88/1757484891836/Logo_F_S_offzielleXinggroesse.jpg",
-    "url": "https://wuerth-elektrogrosshandel.softgarden.io/job/68826075",
-    "date_posted": "2026-11-18T16:35:20.262",
-    "date_created": "2026-11-18T16:47:54.10401",
-    "locations_derived": [
-      "Ansbach, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Ansbach"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "softgarden",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Engineering",
-      "Databricks",
-      "Python",
-      "SQL",
-      "Apache Spark",
-      "PySpark"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "minValue": 0,
-        "maxValue": 0,
-        "unitText": "MONTH"
-      }
-    }
   }
 ]
