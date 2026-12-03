@@ -1,5 +1,51 @@
 [
   {
+    "id": 2499896791,
+    "title": "(Junior) AI Engineer (m/w/d)",
+    "organization": "Nuvotex",
+    "organization_logo": "https://assets.cdn.personio.de/logos/151896/social/9c7cd1f1699017137723d21886f599fc.png",
+    "url": "https://nuvotex.jobs.personio.de/job/2920100",
+    "date_posted": "2026-12-03T14:53:46.094",
+    "date_created": "2026-12-03T14:53:46.181276",
+    "locations_derived": [
+      "Gersthofen, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Gersthofen"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "personio",
+    "source_type": "ats",
+    "employment_type": [
+      "Festanstellung"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME",
+      "PART_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 43000,
+    "ai_salary_max_value": 75000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Large Language Models",
+      "Prompt Engineering",
+      "Retrieval-Augmented Generation",
+      "Embeddings",
+      "Vector Search"
+    ]
+  },
+  {
     "id": 2499474765,
     "title": "Data Scientist Pricing (m/w/d)",
     "organization": "METRO/MAKRO",
@@ -238,6 +284,50 @@
       "Python",
       "Scripting",
       "HTML"
+    ]
+  },
+  {
+    "id": 2499801131,
+    "title": "Data Scientist (m/w/d)",
+    "organization": "RAILPOOL",
+    "url": "https://railpool.wd103.myworkdayjobs.com/Railpool_Global_Career_Site/job/Munich/Data-Scientist--m-w-d-_JR100071",
+    "date_posted": "2026-12-02T00:00:00",
+    "date_created": "2026-12-03T13:51:39.757414",
+    "locations_derived": [
+      "Munich, Bavaria, Germany",
+      "Cologne, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Cologne",
+      "Munich"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "PySpark",
+      "SQL",
+      "Tableau",
+      "Power BI",
+      "Git"
     ]
   },
   {
@@ -497,6 +587,47 @@
       "RAG",
       "Kubernetes",
       "Docker"
+    ]
+  },
+  {
+    "id": 2499893194,
+    "title": "Data Scientist",
+    "organization": "Yale University",
+    "url": "https://yale.wd1.myworkdayjobs.com/external_career_site/job/Dana-Clinic-Bldg/Data-Scientist_139864WD",
+    "date_posted": "2026-12-01T00:00:00",
+    "date_created": "2026-12-03T14:51:33.720069",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "USD",
+    "ai_salary_min_value": 68000,
+    "ai_salary_max_value": 120500,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Linux",
+      "Python",
+      "R",
+      "STATA",
+      "Machine Learning",
+      "Deep Learning"
     ]
   },
   {
@@ -2490,178 +2621,6 @@
       "RAG",
       "Tool calling",
       "MCP"
-    ]
-  },
-  {
-    "id": 2493066680,
-    "title": "Machine Learning / Applied AI Engineer (m/w/d)",
-    "organization": "ECOZA GmbH",
-    "organization_logo": "https://careers.recruiteecdn.com/image/upload/production/images/CI6r/E0bqPs_BQLed.png",
-    "url": "https://ecoza.recruitee.com/o/machine-learning-applied-ai-engineer-mwd-3",
-    "date_posted": "2026-11-19T15:27:42",
-    "date_created": "2026-11-30T00:20:09.510565",
-    "locations_derived": [
-      "Munich, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Munich"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "recruitee",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_salary_currency": "EUR",
-    "ai_salary_value": 5000,
-    "ai_salary_unit_text": "MONTH",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Machine learning",
-      "Applied AI",
-      "Claude",
-      "Supabase",
-      "Make",
-      "N8n"
-    ],
-    "salary": {
-      "@type": "MonetaryAmount",
-      "currency": "EUR",
-      "value": {
-        "@type": "QuantitativeValue",
-        "unitText": "MONTH",
-        "value": 5000
-      }
-    }
-  },
-  {
-    "id": 2476169571,
-    "title": "Data Scientist, Biologics (all genders) (full-time, permanent)",
-    "organization": "AbbVie",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016962685-data-scientist-biologics-all-genders-full-time-permanent-",
-    "date_posted": "2026-11-19T14:33:57.787",
-    "date_created": "2026-11-19T15:33:45.012754",
-    "locations_derived": [
-      "Ludwigshafen am Rhein, Rhineland-Palatinate, Germany"
-    ],
-    "cities_derived": [
-      "Ludwigshafen am Rhein"
-    ],
-    "regions_derived": [
-      "Rhineland-Palatinate"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "smartrecruiters",
-    "source_type": "ats",
-    "employment_type": [
-      "Vollzeit"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data science",
-      "Machine learning",
-      "Artificial intelligence",
-      "Biologics",
-      "Python",
-      "R"
-    ]
-  },
-  {
-    "id": 2476169572,
-    "title": "Data Scientist, Biologics (all genders) (full-time, permanent)",
-    "organization": "AbbVie",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016962655-data-scientist-biologics-all-genders-full-time-permanent-",
-    "date_posted": "2026-11-19T14:33:33.505",
-    "date_created": "2026-11-19T15:33:45.045321",
-    "locations_derived": [
-      "Ludwigshafen, Baden-Württemberg, Germany"
-    ],
-    "cities_derived": [
-      "Ludwigshafen"
-    ],
-    "regions_derived": [
-      "Baden-Württemberg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "smartrecruiters",
-    "source_type": "ats",
-    "employment_type": [
-      "Full-time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data science",
-      "Machine learning",
-      "Artificial intelligence",
-      "Biologics analytical development",
-      "Python",
-      "R"
-    ]
-  },
-  {
-    "id": 2476099802,
-    "title": "Data Scientist (all genders)",
-    "organization": "DigitalService GmbH des Bundes",
-    "url": "https://job-boards.eu.greenhouse.io/digitalservice/jobs/5035105101",
-    "date_posted": "2026-11-19T14:17:17",
-    "date_created": "2026-11-19T14:35:45.314945",
-    "locations_derived": [
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Berlin"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "greenhouse",
-    "source_type": "ats",
-    "ai_employment_type": [
-      "FULL_TIME",
-      "PART_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_salary_currency": "EUR",
-    "ai_salary_min_value": 60000,
-    "ai_salary_max_value": 70000,
-    "ai_salary_unit_text": "YEAR",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data science",
-      "Statistical analysis",
-      "SQL",
-      "Python",
-      "Pandas",
-      "NumPy"
     ]
   }
 ]
