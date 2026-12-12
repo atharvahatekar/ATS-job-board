@@ -9,7 +9,9 @@
     "aiHasSalary": false,
     "aiLanguageFilter": [
         "English",
-        "German"
+        "German",
+        "deutsch",
+        "Englisch"
     ],
     "aiVisaSponsorshipFilter": false,
     "descriptionType": "html",
@@ -17,13 +19,15 @@
     "hasSalary": false,
     "includeCompanyDetails": false,
     "includeLinkedIn": false,
-    "limit": 50,
+    "limit": 100,
     "locationSearch": [
-        "Germany"
+        "Germany",
+        "Deutschland"
     ],
     "populateAiRemoteLocation": false,
     "populateAiRemoteLocationDerived": false,
-    "remote only (legacy)": false,
+    "populateAiRemoteLocationNormalized": false,
+    "remoteOnlyLegacy": false,
     "removeAgency": true,
     "timeRange": "24h",
     "titleExclusionSearch": [
@@ -53,9 +57,11 @@
     ],
     "titleSearch": [
         "data scientist",
-        "ai engineer",
         "machine learning engineer",
         "ml engineer",
-        "data engineer"
+        "data engineer",
+        "Data Analyst",
+        "AI Engineer",
+        "Artificial Engineer"
     ]
 }
