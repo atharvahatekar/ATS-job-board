@@ -570,6 +570,9 @@ function enrich(j){
     remote: F.remote(j), visa: F.visa(j),
     salText: salaryText(sal), salRank: salaryRank(sal),
     src: prettySource(F.source(j)),
+    // Other sources that carried the same role. The refresh keeps one row per role
+    // and lists the rest here, so a duplicate never takes a second card.
+    also: (Array.isArray(j.also_on) ? j.also_on : []).map(prettySource),
     emp: prettyEmp(F.empType(j)),
     url: F.url(j), logo: F.orgLogo(j),
     hay: (title+" "+org+" "+loc+" "+skills.join(" ")).toLowerCase(),
@@ -631,7 +634,7 @@ function cardHTML(r){
     </div>
     <div class="card__meta">${pills}</div>
     <div class="card__foot">
-      ${r.src ? `<span class="pill pill--src">${esc(r.src)}</span>` : "<span></span>"}
+      ${r.src ? `<span class="pill pill--src"${r.also.length ? ` title="Also on ${esc(r.also.join(", "))}"` : ""}>${esc(r.src)}${r.also.length ? ` +${r.also.length}` : ""}</span>` : "<span></span>"}
       <a class="apply" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Apply ${icon.ext}</a>
     </div>
   </article>`;

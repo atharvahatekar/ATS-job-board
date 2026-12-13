@@ -12,7 +12,8 @@ index.html                     the board (open it to preview)
 apify_input.json               the search — POSTed to Apify as the run input
 data/jobs.json                 the data the board reads (Action overwrites this daily)
 data/meta.json                 when the last run happened and whether it was complete
-.github/workflows/refresh.yml  the daily cron that pulls from Apify
+scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
+.github/workflows/refresh.yml  the daily cron that pulls from Apify and the free sources
 ```
 
 ## Setup (about 10 minutes)
@@ -89,6 +90,34 @@ Search for **role names, not topics**. `"artificial intelligence"`, `"applied ai
 leads, transformation consultants — because the topic appears in titles that aren't the
 job you want. `"ai engineer"` matches far less because the phrase has to be adjacent:
 it does not reach `"AI Sales Engineer"` or `"AI Test Engineer"`.
+
+### Free sources
+
+Each run also pulls two free sources through `scripts/fetch_free.py`.
+
+- **Bundesagentur für Arbeit.** The federal job board and the largest single source
+  of German postings. It often lists a salary range, which shows on the card.
+- **Arbeitnow.** A public job board API. Its terms ask for a link back, and every
+  card from it links to arbeitnow.com.
+
+Both use the same `titleSearch` and `titleExclusionSearch` as the Apify run, so this
+file is still the single place that defines the search. `removeAgency` also drops
+temp agency and private placement postings from the Bundesagentur. These sources only
+cover Germany, so they are not scoped by `locationSearch`.
+
+A normal day looks back two days and a catch-up run looks back seven. Repeats are
+dropped by id. When a source is down, the run logs a warning and carries on with the
+others.
+
+The same role often arrives from more than one source. The merge keeps one row when
+the first two words of the company and the whole title agree after lower-casing and
+stripping gender markers like `(m/w/d)`. The ATS row is kept first because it has the
+AI fields, then the Bundesagentur row. The card's source pill shows `+1` and lists the
+other sources on hover. When names differ too much to match, both rows stay, because
+a duplicate card costs less than a missing role.
+
+Rows from these sources have no AI experience level, so they count as "not stated"
+and stay visible under the default experience filter.
 
 ### What a run costs
 

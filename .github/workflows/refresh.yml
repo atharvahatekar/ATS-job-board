@@ -177,6 +177,19 @@ jobs:
             echo "HIT_LIMIT=0" >> "$GITHUB_ENV"
           fi
 
+      - name: Fetch the free German sources
+        run: |
+          set -euo pipefail
+          # Bundesagentur fuer Arbeit and Arbeitnow, filtered by the same titleSearch
+          # and titleExclusionSearch as the Apify run. Both are free, so a normal day
+          # looks back two days rather than one: the overlap costs nothing and the
+          # merge drops repeats by id. The script turns a source that is down into a
+          # warning and an empty list, so this step only fails on a bug in it.
+          DAYS=2
+          [ "$RANGE" = "7d" ] && DAYS=7
+          python3 scripts/fetch_free.py apify_input.json "$DAYS" free.json
+          echo "FETCHED_FREE=$(jq length free.json)" >> "$GITHUB_ENV"
+
       - name: Merge into the rolling window
         run: |
           set -euo pipefail
@@ -211,6 +224,7 @@ jobs:
           jq -n \
             --slurpfile old data/jobs.json \
             --slurpfile new raw.json \
+            --slurpfile free free.json \
             --slurpfile input apify_input.json \
             --argjson window_days "${WINDOW_DAYS}" '
               def slim: {
@@ -224,7 +238,7 @@ jobs:
                 ai_experience_level, ai_job_language, ai_visa_sponsorship,
                 # six is what a card can show without becoming a wall of pills
                 ai_key_skills: (.ai_key_skills // [] | .[0:6]),
-                salary
+                salary, also_on
               }
               # null and empty are the common case on most of these; carrying the keys
               # anyway costs about 15% of the file for no information.
@@ -256,12 +270,42 @@ jobs:
                   | any($wanted[]; . as $w | $hay | contains($w))
                 );
 
+              # One role often arrives from several sources: the company's ATS through
+              # Apify, the Bundesagentur, Arbeitnow. Rows are the same role when the
+              # first two words of the company and the whole title agree once case,
+              # gender markers like "(m/w/d)" and legal suffixes are stripped. City is
+              # left out because the sources disagree on it (Munich and München).
+              # When unsure this keeps both rows, since a duplicate card costs less
+              # than a role that silently disappears.
+              def norm: ascii_downcase | gsub("\\([^)]*\\)"; " ")
+                | gsub("[^a-z0-9]+"; " ") | gsub("^ +| +$"; "");
+              def orgkey: (.organization // "" | norm | split(" ")
+                | map(select(IN("gmbh","ag","se","kg","co","mbh","kgaa","ev","inc",
+                                "ltd","the","group","germany","deutschland") | not))
+                | .[0:2] | join(" "));
+              def dupkey: orgkey + "|" + (.title // "" | norm);
+              # The ATS row wins because it carries the AI fields. Then the
+              # Bundesagentur row, which often states a salary.
+              def rank: if .source_type == "ats" then 0
+                        elif .source == "arbeitsagentur" then 1 else 2 end;
+              def dedupe:
+                group_by(dupkey)
+                | map(sort_by([rank, (.id | tostring)]) as $g
+                      | $g[0]
+                      | .also_on = ([$g[1:][] | .source] + ($g[0].also_on // [])
+                                    | unique | map(select(. != $g[0].source)))
+                      | .locations_derived = ([$g[] | (.locations_derived // [])[]]
+                                              | unique | .[0:4])
+                      | if .also_on == [] then del(.also_on) else . end
+                      | if .locations_derived == [] then del(.locations_derived) else . end);
+
               ($input[0].locationSearch // [] | map(ascii_downcase)) as $wanted
-              | ($old[0] + $new[0])
+              | ($old[0] + $new[0] + $free[0])
               | map(slim)
               | map(select(.id != null and stamp != null))
               | INDEX(.id | tostring) | [.[]]            # later wins, so today overwrites
               | map(select(stamp > (now - ($window_days * 86400))))
+              | dedupe
               # Both halves are wanted: the rows themselves, and how many the search
               # area removed, so narrowing the search reads as itself in the summary
               # rather than as an unexplained spike in the expiry count.
@@ -323,6 +367,7 @@ jobs:
             --argjson window_days "${WINDOW_DAYS}" \
             --argjson max_records "${MAX_RECORDS}" \
             --argjson fetched "${FETCHED}" \
+            --argjson fetched_free "${FETCHED_FREE}" \
             --argjson added "${ADDED}" \
             --argjson total "${TOTAL}" \
             --argjson in_window "${IN_WINDOW}" \
@@ -332,7 +377,7 @@ jobs:
               {
                 last_run: $last_run, range: $range,
                 window_days: $window_days, max_records: $max_records,
-                fetched: $fetched, added: $added, total: $total,
+                fetched: $fetched, fetched_free: $fetched_free, added: $added, total: $total,
                 in_window: $in_window, truncated: $truncated,
                 hit_limit: ($hit_limit == 1),
                 searching: ($input[0].locationSearch // [])
@@ -347,7 +392,8 @@ jobs:
             echo
             echo "| | |"
             echo "|---|--:|"
-            echo "| Returned by this run (\`${RANGE}\`) | ${FETCHED} |"
+            echo "| Returned by Apify (\`${RANGE}\`) | ${FETCHED} |"
+            echo "| Returned by Bundesagentur and Arbeitnow | ${FETCHED_FREE} |"
             echo "| New to the board | **${ADDED}** |"
             echo "| Expired past ${WINDOW_DAYS} days | ${expired} |"
             echo "| Now showing | **${TOTAL}** |"
@@ -382,7 +428,7 @@ jobs:
               echo "_No new postings matched today._"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
-          rm -f raw.json run_input.json before.json added.json merged.json windowed.json
+          rm -f raw.json free.json run_input.json before.json added.json merged.json windowed.json
 
       - name: Commit
         run: |
