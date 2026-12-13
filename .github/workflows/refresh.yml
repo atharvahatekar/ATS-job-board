@@ -190,6 +190,13 @@ jobs:
           python3 scripts/fetch_free.py apify_input.json "$DAYS" free.json
           echo "FETCHED_FREE=$(jq length free.json)" >> "$GITHUB_ENV"
 
+      - name: Read German level, skills and experience from the descriptions
+        run: |
+          set -euo pipefail
+          # Has to run before the merge, which drops the descriptions. Adds `german`,
+          # `tech` and `exp_hint` to each row. See scripts/enrich.py for the rules.
+          python3 scripts/enrich.py raw.json free.json
+
       - name: Merge into the rolling window
         run: |
           set -euo pipefail
@@ -238,7 +245,9 @@ jobs:
                 ai_experience_level, ai_job_language, ai_visa_sponsorship,
                 # six is what a card can show without becoming a wall of pills
                 ai_key_skills: (.ai_key_skills // [] | .[0:6]),
-                salary, also_on
+                salary, also_on,
+                # from scripts/enrich.py
+                german, tech, exp_hint
               }
               # null and empty are the common case on most of these; carrying the keys
               # anyway costs about 15% of the file for no information.

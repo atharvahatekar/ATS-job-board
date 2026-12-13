@@ -13,6 +13,7 @@ apify_input.json               the search — POSTed to Apify as the run input
 data/jobs.json                 the data the board reads (Action overwrites this daily)
 data/meta.json                 when the last run happened and whether it was complete
 scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
+scripts/enrich.py              reads German level, skills and experience from each ad
 .github/workflows/refresh.yml  the daily cron that pulls from Apify and the free sources
 ```
 
@@ -91,6 +92,26 @@ leads, transformation consultants — because the topic appears in titles that a
 job you want. `"ai engineer"` matches far less because the phrase has to be adjacent:
 it does not reach `"AI Sales Engineer"` or `"AI Test Engineer"`.
 
+### German level, skills and experience
+
+`scripts/enrich.py` runs on each day's rows before the merge, while the full ad text
+is still there, and adds three fields.
+
+- `german` is `required`, `plus`, `not_required` or `unmentioned`. It reads the ad
+  sentence by sentence and only counts sentences about German as a language, such
+  as "fluent German", "Deutschkenntnisse" or "German and English". That keeps "our
+  German team" from reading as a requirement. An ad written in German counts as
+  `required`.
+- `tech` is the list of known tools and methods the ad names, matched against a
+  fixed list (`SKILLS` in the script) so that "sklearn" and "scikit-learn" count as
+  one. Add an entry there to teach it a new skill.
+- `exp_hint` is the years of experience the ad asks for, put in the same buckets as
+  `ai_experience_level`. It is only set when that field is empty.
+
+These are plain text rules, so they are free and give the same answer every time.
+They can still misread an unusual ad. To get the Bundesagentur ad text, the fetch
+makes one extra request per matching job.
+
 ### Free sources
 
 Each run also pulls two free sources through `scripts/fetch_free.py`.
@@ -163,9 +184,21 @@ so the field appears on old rows too — no reset needed.
 
 ## Using the board
 
-- **Filters**: country, experience level, source, and toggles for remote, visa
-  sponsorship, pay shown, new-since-last-visit, and marked roles. Every filter is in
-  the URL, so a filtered view is a link you can send yourself.
+- **Filters**: country, experience level, German level, source, and toggles for
+  remote, visa sponsorship, pay shown, new-since-last-visit, and marked roles. Every
+  filter is in the URL, so a filtered view is a link you can send yourself.
+- **Experience** defaults to "Up to 5 yrs or not stated". Rows with no AI level get
+  one read from the ad text ("3+ years", "mind. 2 Jahre") where the ad states it.
+- **German level** comes from the ad text. "German required" means the ad asks for
+  German or is written in German. "No German required" hides only those, so it
+  still shows ads that call German a plus, say it is not needed, or never mention it.
+  Rows fetched before this existed have no label and pass every German filter.
+- **My skills** opens a box where you list your skills, separated by commas. Each card
+  then shows a match pill such as `Match 75% · 6/8`, meaning you have 6 of the 8
+  skills the ad names. Hover it to see which ones are missing. "Best match" sorts
+  by it, and gives ads that name more skills a little more weight, so 9 of 11 ranks
+  above 4 of 4. Ads naming fewer than three known skills get no score. The list
+  is kept in this browser only and is never uploaded.
 - **Search** covers title, company, location and the AI-extracted skill list. The
   skills aren't shown on a card — the phrasing varies too much between postings to be
   worth the space — but they are indexed, which is how a search for `PyTorch` or

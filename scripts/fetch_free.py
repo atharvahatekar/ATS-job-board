@@ -17,6 +17,7 @@ still worth committing on a day one of these is down.
 Usage: python scripts/fetch_free.py <apify_input.json> <days> <out.json>
 Standard library only, so the workflow needs no install step.
 """
+import base64
 import json
 import re
 import sys
@@ -27,6 +28,7 @@ from datetime import datetime, timezone
 
 UA = "ats-job-board/1.0 (personal job board; github.com/atharvahatekar/ATS-job-board)"
 BA_URL = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs"
+BA_DETAIL_URL = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails"
 BA_KEY = "jobboerse-jobsuche"   # public client id from the community docs, not a secret
 AN_URL = "https://www.arbeitnow.com/api/job-board-api"
 
@@ -143,11 +145,26 @@ def fetch_ba(cfg, days, title_ok):
                 seen.add(ref)
                 row = ba_row(j)
                 if row:
+                    row["description"] = ba_description(ref)
                     rows.append(row)
             time.sleep(PAUSE)
             if len(hits) < BA_PAGE_SIZE or page * BA_PAGE_SIZE >= (data.get("maxErgebnisse") or 0):
                 break
     return rows
+
+
+def ba_description(ref):
+    """The search results carry no description, so read it from the detail call.
+    enrich.py needs it for the German and skills fields. A failed call only loses
+    those fields for this row."""
+    try:
+        key = base64.b64encode(ref.encode()).decode()
+        d = get_json(f"{BA_DETAIL_URL}/{key}", {"X-API-Key": BA_KEY})
+        time.sleep(PAUSE)
+        return d.get("stellenangebotsBeschreibung") or ""
+    except Exception as e:
+        warn(f"arbeitsagentur detail for {ref} failed: {e}")
+        return ""
 
 
 def ba_row(j):
@@ -244,6 +261,7 @@ def an_row(j):
         "source_type": "jobboard",
         "ai_employment_type": [emp] if emp else None,
         "ai_work_arrangement": "Remote OK" if j.get("remote") else None,
+        "description": j.get("description"),
     })
 
 

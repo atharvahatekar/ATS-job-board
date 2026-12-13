@@ -225,6 +225,17 @@
   .pill--visa{color:var(--fresh);background:var(--fresh-bg)}
   .pill--lang{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;
     background:var(--lang-bg);color:var(--lang)}
+  .pill--de{background:var(--warn-bg);color:var(--warn-ink)}
+  .pill--de-ok{background:var(--accent-soft);color:var(--accent-ink)}
+  .pill--match{font-weight:600}
+  .pill--match.m-hi{color:var(--fresh);background:var(--fresh-bg)}
+  .pill--match.m-mid{background:var(--accent-soft);color:var(--accent-ink)}
+  .skills{margin:4px 0 10px;padding:14px;border:1px solid var(--line);border-radius:10px;
+    background:var(--card)}
+  .skills p{margin:0 0 8px;font-size:13px;color:var(--muted)}
+  .skills textarea{width:100%;box-sizing:border-box;font:inherit;font-size:13.5px;padding:9px;
+    border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);resize:vertical}
+  .skills__acts{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:12.5px;color:var(--muted)}
 
   .card__foot{display:flex;align-items:center;justify-content:space-between;
     gap:10px;padding-top:12px;border-top:1px solid var(--line)}
@@ -302,12 +313,18 @@
     </label>
     <select id="country" aria-label="Filter by country"><option value="">All countries</option></select>
     <select id="seniority" aria-label="Filter by experience level"><option value="">Any experience</option></select>
+    <select id="german" aria-label="Filter by German requirement">
+      <option value="">Any German level</option>
+      <option value="ok">No German required</option>
+      <option value="req">German required</option>
+    </select>
     <select id="source" aria-label="Filter by source"><option value="">All sources</option></select>
     <select id="sort" aria-label="Sort roles">
       <option value="fresh">Freshest first</option>
       <option value="old">Oldest first</option>
       <option value="company">Company A–Z</option>
       <option value="pay">Highest pay</option>
+      <option value="match">Best match</option>
     </select>
   </div>
   <div class="wrap controls__row">
@@ -316,7 +333,19 @@
     <label class="toggle"><input id="salary" type="checkbox"><span class="toggle__track"></span> Pay shown</label>
     <label class="toggle"><input id="newonly" type="checkbox"><span class="toggle__track"></span> New only</label>
     <label class="toggle"><input id="showmarked" type="checkbox"><span class="toggle__track"></span> Show marked</label>
+    <button class="btn-clear" id="skills-btn" type="button" aria-expanded="false">My skills</button>
     <button class="btn-clear" id="clear" type="button">Clear all</button>
+  </div>
+  <div class="wrap" id="skills-panel" hidden>
+    <div class="skills">
+      <p>List your skills, separated by commas. Each card then shows how many of the skills
+        the ad names you already have. This stays in this browser and is never uploaded.</p>
+      <textarea id="skills-text" rows="3" placeholder="Python, SQL, PyTorch, Docker, AWS"></textarea>
+      <div class="skills__acts">
+        <button class="btn-clear" id="skills-save" type="button">Save</button>
+        <span id="skills-note"></span>
+      </div>
+    </div>
   </div>
   <div class="wrap"><p class="count" id="count"></p></div>
 </div>
@@ -376,7 +405,12 @@ const F = {
     return j.salary_raw ?? j.salary ?? null;
   },
   lang:      j => j.ai_job_language ?? "",
-  experience:j => j.ai_experience_level ?? "",
+  // exp_hint is read from the ad text by scripts/enrich.py, for rows the AI left empty.
+  experience:j => j.ai_experience_level ?? j.exp_hint ?? "",
+  // required | plus | not_required | unmentioned, from scripts/enrich.py. Empty on rows
+  // fetched before that script existed, and those pass every German filter.
+  german:    j => j.german ?? "",
+  tech:      j => Array.isArray(j.tech) ? j.tech : [],
   visa:      j => j.ai_visa_sponsorship === true,
   // Not shown on a card — the phrasing is too inconsistent between postings to be
   // worth the space. It still feeds the search index, which is the one place it earns
@@ -520,12 +554,68 @@ function setMark(id, m){
   saveStore(); buildStats(); apply();
 }
 
+/* ---- German level and skill match ---- */
+function germanPill(g){
+  if(g === "required") return `<span class="pill pill--de" title="The ad asks for German, or is written in German">German required</span>`;
+  if(g === "plus") return `<span class="pill pill--de-ok" title="German is welcome but not required">German a plus</span>`;
+  if(g === "not_required") return `<span class="pill pill--de-ok" title="The ad says German is not needed">No German needed</span>`;
+  return "";
+}
+// Common ways of writing a skill, mapped to the names scripts/enrich.py gives jobs.
+const SKILL_ALIAS = {"sklearn":"scikit-learn","scikit learn":"scikit-learn","llms":"llm",
+  "slms":"llm","large language models":"llm","genai":"llm","generative ai":"llm",
+  "huggingface":"hugging face","powerbi":"power bi","k8s":"kubernetes","postgres":"postgresql",
+  "google cloud":"gcp","amazon web services":"aws","sagemaker":"aws","pyspark":"spark",
+  "time-series":"time series","time-series forecasting":"forecasting",
+  "agentic rag":"rag","agents":"ai agents","agentic ai":"ai agents",
+  "vector db":"vector databases","vector dbs":"vector databases","lora":"fine-tuning",
+  "qlora":"fine-tuning","fine tuning":"fine-tuning","ci cd":"ci/cd","ml":"machine learning",
+  "a/b tests":"a/b testing","ab testing":"a/b testing","rest api":"rest apis","golang":"go"};
+store.skills = Array.isArray(store.skills) ? store.skills : [];
+let MY_SKILLS = new Set();
+function parseSkills(text){
+  const out = new Set();
+  for(let s of String(text).split(/[,;\n]+|\s\/\s/)){
+    s = s.trim().toLowerCase().replace(/\s+/g," ");
+    if(!s) continue;
+    out.add(SKILL_ALIAS[s] || s);
+    // "Time-Series Forecasting" style entries also count for each known part.
+    if(s.includes("time-series") || s.includes("time series")) out.add("time series");
+    if(s.includes("forecast")) out.add("forecasting");
+  }
+  return out;
+}
+function setSkills(list){
+  store.skills = list;
+  MY_SKILLS = parseSkills(list.join(","));
+  saveStore();
+}
+// The share of the skills an ad names that you have. Ads naming fewer than three
+// known skills get no score, because one or two words say little about the job.
+function matchOf(r){
+  if(!MY_SKILLS.size || r.tech.length < 3) return null;
+  const have = r.tech.filter(t => MY_SKILLS.has(t.toLowerCase()));
+  const miss = r.tech.filter(t => !MY_SKILLS.has(t.toLowerCase()));
+  // rank orders "Best match". It shrinks short lists toward zero, so 4 of 4 skills
+  // does not outrank 9 of 11 just because the first ad named fewer.
+  return {pct: Math.round(100 * have.length / r.tech.length), have, miss,
+          rank: have.length / (r.tech.length + 2)};
+}
+function skillsNote(){
+  const known = new Set(ROWS.flatMap(r => r.tech.map(t => t.toLowerCase())));
+  const unused = [...MY_SKILLS].filter(s => !known.has(s));
+  const used = MY_SKILLS.size - unused.length;
+  document.getElementById("skills-note").textContent = !MY_SKILLS.size ? "" :
+    `${used} of your skills appear in current ads.` +
+    (unused.length ? ` Not found in any ad: ${unused.join(", ")}.` : "");
+}
+
 /* ---- state ----
    Mirrored into the query string so a filtered board is a link you can send
    yourself, and so a reload doesn't drop you back at "everything". */
-const DEFAULTS = {q:"",country:"",seniority:"le5",source:"",sort:"fresh",
+const DEFAULTS = {q:"",country:"",seniority:"le5",german:"",source:"",sort:"fresh",
   remote:false,visa:false,salary:false,newOnly:false,showMarked:false};
-const URL_KEYS = {q:"q",country:"country",seniority:"level",source:"source",
+const URL_KEYS = {q:"q",country:"country",seniority:"level",german:"de",source:"source",
   sort:"sort",remote:"remote",visa:"visa",salary:"pay",newOnly:"new",showMarked:"marked"};
 const state = {...DEFAULTS};
 
@@ -567,6 +657,7 @@ function enrich(j){
     title, org, loc,
     countries: F.countries(j),
     exp: F.experience(j), lang: langBadge(F.lang(j)),
+    german: F.german(j), tech: F.tech(j), match: null,
     remote: F.remote(j), visa: F.visa(j),
     salText: salaryText(sal), salRank: salaryRank(sal),
     src: prettySource(F.source(j)),
@@ -575,7 +666,7 @@ function enrich(j){
     also: (Array.isArray(j.also_on) ? j.also_on : []).map(prettySource),
     emp: prettyEmp(F.empType(j)),
     url: F.url(j), logo: F.orgLogo(j),
-    hay: (title+" "+org+" "+loc+" "+skills.join(" ")).toLowerCase(),
+    hay: (title+" "+org+" "+loc+" "+skills.join(" ")+" "+F.tech(j).join(" ")).toLowerCase(),
   };
 }
 
@@ -607,6 +698,9 @@ function cardHTML(r){
     r.salText ? `<span class="pill pill--salary">${esc(r.salText)}</span>` : "",
     r.visa ? `<span class="pill pill--visa">Visa sponsorship</span>` : "",
     r.lang ? `<span class="pill pill--lang" title="Posting language">${esc(r.lang)}</span>` : "",
+    germanPill(r.german),
+    r.match ? `<span class="pill pill--match ${r.match.pct >= 70 ? "m-hi" : r.match.pct >= 40 ? "m-mid" : ""}"
+      title="${esc(`You have ${r.match.have.join(", ") || "none"}.\nMissing ${r.match.miss.join(", ") || "nothing"}.`)}">Match ${r.match.pct}% · ${r.match.have.length}/${r.tech.length}</span>` : "",
   ].filter(Boolean).join("");
 
   const acts = `<div class="card__acts">
@@ -647,6 +741,8 @@ function matches(r){
   if(state.visa && !r.visa) return false;
   if(state.salary && !r.salText) return false;
   if(state.source && r.src !== state.source) return false;
+  if(state.german === "ok" && r.german === "required") return false;
+  if(state.german === "req" && r.german !== "required") return false;
   // "le5" is the default view. The fetch no longer filters on experience, because
   // that also dropped every posting where the AI could not tell the years, which is
   // common in German job ads. Senior roles are hidden here instead, and unstated stay.
@@ -662,10 +758,15 @@ function matches(r){
 }
 
 function apply(){
+  for(const r of ROWS) r.match = matchOf(r);
   VIEW = ROWS.filter(matches);
   VIEW.sort((a,b)=>{
     if(state.sort==="company") return a.org.localeCompare(b.org);
     if(state.sort==="pay") return b.salRank - a.salRank || a.ts - b.ts;
+    if(state.sort==="match"){
+      const d = (b.match ? b.match.rank : -1) - (a.match ? a.match.rank : -1);
+      if(d) return d;
+    }
     const at = isFinite(a.ts) ? a.ts : -Infinity, bt = isFinite(b.ts) ? b.ts : -Infinity;
     return state.sort==="old" ? at-bt : bt-at;
   });
@@ -754,7 +855,7 @@ function syncControls(){
   // further. Writing a stale value back into a focused input would eat those keys.
   const qEl = document.getElementById("q");
   if(document.activeElement !== qEl && qEl.value !== state.q) qEl.value = state.q;
-  for(const [id,key] of [["country","country"],["seniority","seniority"],
+  for(const [id,key] of [["country","country"],["seniority","seniority"],["german","german"],
                          ["source","source"],["sort","sort"]]){
     const el = document.getElementById(id);
     el.value = state[key];
@@ -774,7 +875,7 @@ document.getElementById("q").addEventListener("input", e=>{
   clearTimeout(qTimer);
   qTimer = setTimeout(()=>{ state.q = v; apply(); }, 120);
 });
-for(const [id,key] of [["country","country"],["seniority","seniority"],
+for(const [id,key] of [["country","country"],["seniority","seniority"],["german","german"],
                        ["source","source"],["sort","sort"]]){
   document.getElementById(id).addEventListener("change", e=>{ state[key]=e.target.value; apply(); });
 }
@@ -788,6 +889,23 @@ document.getElementById("clear").addEventListener("click", ()=>{
   apply();
 });
 document.getElementById("more-btn").addEventListener("click", renderMore);
+document.getElementById("skills-btn").addEventListener("click", e=>{
+  const panel = document.getElementById("skills-panel");
+  panel.hidden = !panel.hidden;
+  e.currentTarget.setAttribute("aria-expanded", String(!panel.hidden));
+  if(!panel.hidden){
+    document.getElementById("skills-text").value = store.skills.join(", ");
+    skillsNote();
+  }
+});
+document.getElementById("skills-save").addEventListener("click", ()=>{
+  const list = document.getElementById("skills-text").value
+    .split(/[,;\n]+/).map(s => s.trim()).filter(Boolean);
+  setSkills(list);
+  skillsNote();
+  if(MY_SKILLS.size && state.sort === "fresh") state.sort = "match";
+  apply();
+});
 
 // Delegated so the mark buttons keep working after every re-render.
 board.addEventListener("click", e=>{
@@ -823,6 +941,7 @@ document.getElementById("theme").addEventListener("click", ()=>{
 function start(data){
   const raw = Array.isArray(data) ? data : (data.jobs || data.items || []);
   ROWS = raw.map(enrich);
+  MY_SKILLS = parseSkills(store.skills.join(","));
   readURL();
   computeNew();
   buildFacets(); buildStats(); apply();
