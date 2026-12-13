@@ -2,17 +2,9 @@
     "aiEmploymentTypeFilter": [
         "FULL_TIME"
     ],
-    "aiExperienceLevelFilter": [
-        "2-5",
-        "0-2"
-    ],
+    "aiExperienceLevelFilter": [],
     "aiHasSalary": false,
-    "aiLanguageFilter": [
-        "English",
-        "German",
-        "deutsch",
-        "Englisch"
-    ],
+    "aiLanguageFilter": [],
     "aiVisaSponsorshipFilter": false,
     "descriptionType": "html",
     "hasNoLocation": false,
@@ -21,8 +13,7 @@
     "includeLinkedIn": false,
     "limit": 100,
     "locationSearch": [
-        "Germany",
-        "Deutschland"
+        "Germany"
     ],
     "populateAiRemoteLocation": false,
     "populateAiRemoteLocationDerived": false,
@@ -31,11 +22,12 @@
     "removeAgency": true,
     "timeRange": "24h",
     "titleExclusionSearch": [
-        "werkstudent",
+        "werkstudent:*",
+        "werkstudierende:*",
         "working student",
         "student assistant",
         "praktikum",
-        "praktikant",
+        "praktikant:*",
         "internship",
         "intern",
         "trainee",
@@ -48,6 +40,8 @@
         "thesis",
         "manager",
         "staff",
+        "principal",
+        "head of",
         "Master Student",
         "Consultant",
         "Platform Engineering",
@@ -57,11 +51,24 @@
     ],
     "titleSearch": [
         "data scientist",
-        "machine learning engineer",
+        "data science",
+        "datenwissenschaftler:*",
+        "machine learning",
         "ml engineer",
+        "ml scientist",
+        "mlops:*",
+        "applied scientist",
+        "ai engineer",
+        "ai developer",
+        "ki engineer",
+        "ki entwickler:*",
+        "llm engineer",
+        "nlp engineer",
+        "computer vision engineer",
+        "deep learning",
         "data engineer",
-        "Data Analyst",
-        "AI Engineer",
-        "Artificial Engineer"
+        "analytics engineer",
+        "data analyst",
+        "datenanalyst:*"
     ]
 }

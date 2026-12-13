@@ -523,7 +523,7 @@ function setMark(id, m){
 /* ---- state ----
    Mirrored into the query string so a filtered board is a link you can send
    yourself, and so a reload doesn't drop you back at "everything". */
-const DEFAULTS = {q:"",country:"",seniority:"",source:"",sort:"fresh",
+const DEFAULTS = {q:"",country:"",seniority:"le5",source:"",sort:"fresh",
   remote:false,visa:false,salary:false,newOnly:false,showMarked:false};
 const URL_KEYS = {q:"q",country:"country",seniority:"level",source:"source",
   sort:"sort",remote:"remote",visa:"visa",salary:"pay",newOnly:"new",showMarked:"marked"};
@@ -644,7 +644,12 @@ function matches(r){
   if(state.visa && !r.visa) return false;
   if(state.salary && !r.salText) return false;
   if(state.source && r.src !== state.source) return false;
-  if(state.seniority && r.exp !== state.seniority) return false;
+  // "le5" is the default view. The fetch no longer filters on experience, because
+  // that also dropped every posting where the AI could not tell the years, which is
+  // common in German job ads. Senior roles are hidden here instead, and unstated stay.
+  if(state.seniority === "le5"){ if(r.exp === "5-10" || r.exp === "10+") return false; }
+  else if(state.seniority === "none"){ if(r.exp) return false; }
+  else if(state.seniority && r.exp !== state.seniority) return false;
   if(state.country && !r.countries.includes(state.country)) return false;
   if(state.q){
     const q = state.q.trim().toLowerCase();
@@ -724,7 +729,9 @@ function buildFacets(){
     v => `${v.c} (${v.n})`);
 
   const levels = new Set(ROWS.map(r=>r.exp).filter(Boolean));
-  fill("seniority", EXP_ORDER.filter(e=>levels.has(e)), expLabel);
+  fill("seniority", [{value:"le5", text:"Up to 5 yrs or not stated"},
+    {value:"none", text:"Not stated"}, ...EXP_ORDER.filter(e=>levels.has(e))],
+    v => v.text ?? expLabel(v));
 
   fill("source", [...new Set(ROWS.map(r=>r.src).filter(Boolean))].sort());
 }
