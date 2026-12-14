@@ -45,7 +45,7 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - id: check
         env:
@@ -93,7 +93,7 @@ jobs:
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Decide the time range for this run
         run: |
@@ -441,12 +441,31 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           rm -f raw.json free.json run_input.json before.json added.json merged.json windowed.json
 
+      # The daily email. It reads its settings from secrets and skips itself when they
+      # are not set, so the board works the same without it. A mail problem must never
+      # cost the refresh, hence continue-on-error. See scripts/digest.py.
+      - name: Email the daily digest
+        continue-on-error: true
+        env:
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MY_SKILLS: ${{ secrets.MY_SKILLS }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        run: |
+          export BOARD_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          python3 scripts/digest.py data/jobs.json data/digest_sent.json
+
       - name: Commit
         run: |
           set -euo pipefail
           git config user.name  "job-board-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/jobs.json data/meta.json
+          # The ids the digest has already emailed, so a role is never sent twice.
+          [ -f data/digest_sent.json ] && git add data/digest_sent.json
           if git diff --staged --quiet; then
             echo "Nothing to commit."
           else

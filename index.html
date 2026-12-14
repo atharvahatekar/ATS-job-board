@@ -364,6 +364,85 @@
   .apply svg{width:14px;height:14px;transition:transform .14s}
   .apply:hover svg{transform:translate(2px,-2px)}
 
+  /* ---- tabs, layout switch ---- */
+  .boardbar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+    flex-wrap:wrap;padding:14px 0 4px}
+  .tabs,.viewsw{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);
+    background:var(--card);border-radius:12px}
+  .tab,.viewsw button{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border:0;
+    border-radius:9px;background:none;color:var(--muted);font:inherit;font-size:13.5px;font-weight:500;cursor:pointer}
+  .tab i,.viewsw i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:11px;
+    padding:1px 7px;border-radius:20px;background:var(--paper);color:var(--muted)}
+  .tab[aria-selected="true"],.viewsw button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-ink)}
+  .tab[aria-selected="true"] i{background:var(--accent);color:#fff}
+  .viewsw svg{width:15px;height:15px}
+  .is-pipeline .viewsw{visibility:hidden}
+
+  .chip--stage{background:var(--fresh-bg);color:var(--fresh)}
+
+  /* ---- list layout ---- */
+  .board.is-list{display:block;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;padding:0;margin:8px 0 20px;box-shadow:var(--shadow)}
+  .row{display:grid;grid-template-columns:62px minmax(0,1fr) auto auto auto;align-items:center;
+    gap:14px;padding:11px 16px;border-top:1px solid var(--line);position:relative}
+  .row:first-child{border-top:0}
+  .row:hover{background:color-mix(in srgb,var(--paper) 60%,var(--card))}
+  .row.is-marked{opacity:.5}
+  .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--stale)}
+  .row.is-fresh::before{background:var(--fresh)}
+  .row.is-recent::before{background:var(--recent)}
+  .row__age{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);white-space:nowrap}
+  .is-fresh .row__age{color:var(--fresh)}
+  .row__title{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:15px;color:var(--ink);
+    text-decoration:none;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row__title:hover{color:var(--accent-ink)}
+  .row__sub{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row__pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:360px}
+  .row .card__acts{opacity:1}
+  @media (max-width:720px){
+    .row{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:12px 14px}
+    .row__age{display:none}
+    .row__title{white-space:normal}
+    .row__pills{grid-column:1;grid-row:2;justify-content:flex-start;max-width:none}
+    .row .apply{grid-column:2;grid-row:1}
+    .row .card__acts{grid-column:2;grid-row:2;align-self:start}
+    .row .act{width:32px;height:32px;font-size:13px}
+  }
+
+  /* ---- pipeline ---- */
+  .board.is-pipeline{display:block}
+  .pipe__bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 14px;
+    font-size:13.5px;color:var(--muted)}
+  .pipe__bar .spacer{flex:1}
+  .pipe__btn{padding:8px 13px;border-radius:9px;border:1px solid var(--line);background:var(--card);
+    color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+  .pipe__btn:hover{border-color:var(--faint)}
+  .pipe__note{color:var(--fresh)}
+  .pipe{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .pipe h3{display:flex;align-items:center;gap:8px;margin:0;padding:12px 16px;font-size:14px;
+    font-family:"Space Grotesk",sans-serif;border-bottom:1px solid var(--line);background:var(--paper)}
+  .pipe h3 i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
+  .pipe h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--faint)}
+  .pipe--applied h3 .dot{background:var(--accent)}
+  .pipe--interview h3 .dot{background:var(--violet)}
+  .pipe--offer h3 .dot{background:var(--fresh)}
+  .pipe--rejected h3 .dot{background:var(--stale)}
+  .pipe__row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;
+    padding:11px 16px;border-top:1px solid var(--line)}
+  .pipe__row:first-of-type{border-top:0}
+  .pipe__title{font-weight:600;color:var(--ink);text-decoration:none}
+  .pipe__title:hover{color:var(--accent-ink)}
+  .pipe__sub{font-size:12.5px;color:var(--muted)}
+  .pipe__gone{color:var(--warn-ink);background:var(--warn-bg);padding:1px 7px;border-radius:6px;margin-left:4px}
+  .pipe__row select{padding:7px 28px 7px 10px;font-size:13px}
+  .pipe__empty{padding:40px 20px;text-align:center;color:var(--muted);background:var(--card);
+    border:1px dashed var(--line);border-radius:var(--radius)}
+  @media (max-width:720px){
+    .pipe__row{grid-template-columns:minmax(0,1fr) auto}
+    .pipe__row .apply{display:none}
+  }
+
   /* ---- states ---- */
   .state{grid-column:1/-1;text-align:center;padding:64px 20px;color:var(--muted)}
   .state h2{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--ink);
@@ -474,9 +553,8 @@
   </div>
   <div class="wrap controls__row controls__row--toggles opt">
     <label class="toggle"><input id="remote" type="checkbox"><span class="toggle__track"></span> Remote</label>
-    <label class="toggle"><input id="visa" type="checkbox"><span class="toggle__track"></span> Visa sponsorship</label>
     <label class="toggle"><input id="salary" type="checkbox"><span class="toggle__track"></span> Pay shown</label>
-    <label class="toggle"><input id="newonly" type="checkbox"><span class="toggle__track"></span> New only</label>
+    <label class="toggle" title="Only roles you have not scrolled past yet"><input id="unseen" type="checkbox"><span class="toggle__track"></span> Unseen only</label>
     <label class="toggle"><input id="showmarked" type="checkbox"><span class="toggle__track"></span> Show marked</label>
     <label class="toggle" title="Roles posted by recruiting agencies are hidden unless this is on"><input id="agencies" type="checkbox"><span class="toggle__track"></span> Agencies</label>
     <button class="btn-clear" id="clear" type="button">Clear all</button>
@@ -496,8 +574,18 @@
   <div class="wrap"><p class="count" id="count"></p></div>
 </div>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <div id="notices"></div>
+  <div class="boardbar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button class="tab" type="button" role="tab" data-tab="jobs" aria-selected="true">Jobs <i id="tab-jobs-n">0</i></button>
+      <button class="tab" type="button" role="tab" data-tab="pipeline" aria-selected="false">My pipeline <i id="tab-pipe-n">0</i></button>
+    </div>
+    <div class="viewsw" aria-label="Layout">
+      <button type="button" data-view="grid" aria-pressed="true" title="Cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Cards</button>
+      <button type="button" data-view="list" aria-pressed="false" title="Compact list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>List</button>
+    </div>
+  </div>
   <div class="board" id="board"></div>
   <div class="more" id="more" hidden><button type="button" id="more-btn"></button></div>
 </main>
@@ -535,12 +623,18 @@ const ROLE_BY_ID = Object.fromEntries(ROLES.map(r => [r.id, r]));
 const CITY_ALIAS = {"münchen":"Munich","muenchen":"Munich","köln":"Cologne","koeln":"Cologne",
   "nürnberg":"Nuremberg","nuernberg":"Nuremberg","hannover":"Hanover","frankfurt am main":"Frankfurt",
   "dusseldorf":"Düsseldorf","duesseldorf":"Düsseldorf","braunschweig":"Brunswick"};
-const cityName = c => CITY_ALIAS[c.trim().toLowerCase()] || c.trim();
+// "Oldenburg (Oldb)" and "Kempten (Allgäu)" are the same places as without the brackets.
+const cityName = c => {
+  const bare = c.replace(/\s*\([^)]*\)/g, "").trim();
+  return CITY_ALIAS[bare.toLowerCase()] || bare;
+};
 function cityList(j){
   const named = Array.isArray(j.cities_derived) ? j.cities_derived.filter(Boolean) : [];
   const heads = (Array.isArray(j.locations_derived) ? j.locations_derived : [])
     .map(l => String(l).split(",")[0]).filter(h => h && !/^(germany|deutschland|remote)$/i.test(h.trim()));
-  return [...new Set((named.length ? named : heads).map(cityName))];
+  // Arbeitnow sometimes packs several cities into one: "Berlin; Munich".
+  return [...new Set((named.length ? named : heads).flatMap(c => String(c).split(/\s*[;\/|]\s*/))
+    .filter(Boolean).map(cityName))];
 }
 
 // Recruiting agencies and staffing firms, matched on the company name.
@@ -730,10 +824,52 @@ function computeNew(){
   store.seen = ids; store.seenAt = Date.now(); store.newIds = [...NEW]; store.firstVisit = FIRST_VISIT;
   saveStore();
 }
-const markOf = id => store.marks[String(id)] || "";
-function setMark(id, m){
-  if(m) store.marks[String(id)] = m; else delete store.marks[String(id)];
+/* ---- application tracker ----
+   store.marks[id] = {s: stage, t: when it was set, snap: the card as it looked}.
+   The snapshot keeps a tracked role readable after it drops off the 14-day board.
+   Older versions stored a bare string ("applied", "hidden"), read here as the same. */
+const STAGES = [
+  {id:"saved",     label:"Saved"},
+  {id:"applied",   label:"Applied"},
+  {id:"interview", label:"Interview"},
+  {id:"offer",     label:"Offer"},
+  {id:"rejected",  label:"Rejected"},
+];
+const STAGE_LABEL = Object.fromEntries(STAGES.map(x => [x.id, x.label]));
+for(const [k, m] of Object.entries(store.marks))
+  if(typeof m === "string") store.marks[k] = {s: m, t: 0};
+let ROW_BY_ID = new Map();
+const markOf = id => (store.marks[String(id)] || {}).s || "";
+const snapOf = r => ({title: r.title, org: r.org, url: r.url, place: placeText(r)});
+function setMark(id, stage){
+  const k = String(id), old = store.marks[k], r = ROW_BY_ID.get(k);
+  if(!stage) delete store.marks[k];
+  else store.marks[k] = {s: stage, t: Date.now(), snap: r ? snapOf(r) : old && old.snap};
   saveStore(); buildStats(); apply();
+}
+
+/* ---- seen roles ----
+   A role counts as seen once most of its card has been on screen. "Unseen only"
+   then shows just the ones you have not looked at yet. */
+let VIEWED = new Set(Array.isArray(store.viewed) ? store.viewed : []);
+let viewedTimer;
+const seenObs = new IntersectionObserver(entries=>{
+  let changed = false;
+  for(const en of entries){
+    if(!en.isIntersecting) continue;
+    const id = en.target.dataset.id;
+    if(!VIEWED.has(id)){ VIEWED.add(id); changed = true; }
+    seenObs.unobserve(en.target);
+  }
+  if(!changed) return;
+  clearTimeout(viewedTimer);
+  viewedTimer = setTimeout(()=>{
+    store.viewed = [...VIEWED]; saveStore(); updateUnseen();
+  }, 700);
+}, {threshold: 0.6});
+function updateUnseen(){
+  const el = document.getElementById("unseen-n");
+  if(el) el.textContent = `${VIEW.filter(r => !VIEWED.has(r.id)).length} unseen`;
 }
 
 /* ---- German level and skill match ---- */
@@ -796,9 +932,9 @@ function skillsNote(){
    Mirrored into the query string so a filtered board is a link you can send
    yourself, and so a reload doesn't drop you back at "everything". */
 const DEFAULTS = {q:"",role:"",city:"",seniority:"le5",german:"",source:"",sort:"fresh",
-  remote:false,visa:false,salary:false,newOnly:false,showMarked:false,agencies:false};
+  remote:false,salary:false,unseen:false,showMarked:false,agencies:false,tab:"jobs"};
 const URL_KEYS = {q:"q",role:"role",city:"city",seniority:"level",german:"de",source:"source",
-  sort:"sort",remote:"remote",visa:"visa",salary:"pay",newOnly:"new",showMarked:"marked",
+  sort:"sort",remote:"remote",salary:"pay",unseen:"unseen",showMarked:"marked",tab:"tab",
   agencies:"agency"};
 const state = {...DEFAULTS};
 
@@ -863,6 +999,54 @@ const icon = {
   warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>',
 };
 
+// Save, applied and hide. The later stages (interview, offer, rejected) are set in
+// My pipeline, and show on the card as a chip.
+function actsHTML(mark){
+  const b = (act, label, on, glyph) => `<button class="act" type="button" data-act="${act}"
+      aria-pressed="${on}" title="${on ? label + " · click to undo" : label}" aria-label="${label}">${glyph}</button>`;
+  return `<div class="card__acts">
+      ${b("saved", "Save for later", mark === "saved", mark === "saved" ? "&#9733;" : "&#9734;")}
+      ${b("applied", "Mark as applied", mark === "applied", "&#10003;")}
+      ${b("hidden", "Not interested", mark === "hidden", "&#10005;")}
+    </div>`;
+}
+function stageChip(mark){
+  return ["applied","interview","offer","rejected"].includes(mark)
+    ? `<span class="chip chip--stage">${esc(STAGE_LABEL[mark]).toUpperCase()}</span>` : "";
+}
+// One line per role, for working through a long list quickly.
+function rowHTML(r){
+  const age = ageInfo(r.ts), mark = markOf(r.id);
+  const pills = [
+    NEW.has(r.id) ? `<span class="chip chip--new">NEW</span>` : "",
+    stageChip(mark),
+    r.remote ? `<span class="pill pill--remote">Remote</span>` : "",
+    r.exp ? `<span class="pill">${esc(expLabel(r.exp))}</span>` : "",
+    germanPill(r.german),
+    r.agency ? `<span class="pill pill--agency">Agency</span>` : "",
+    r.match ? `<span class="pill pill--match ${r.match.pct >= 70 ? "m-hi" : r.match.pct >= 40 ? "m-mid" : ""}"
+      title="${esc(`You have ${r.match.have.join(", ") || "none"}.\nMissing ${r.match.miss.join(", ") || "nothing"}.`)}">${r.match.pct}%</span>` : "",
+  ].filter(Boolean).join("");
+  return `<article class="row is-${age.tier}${mark ? " is-marked" : ""}" data-id="${esc(r.id)}">
+    <span class="row__age">${esc(age.label)}</span>
+    <div style="min-width:0">
+      <a class="row__title" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>
+      <div class="row__sub">${esc(r.org)} · ${esc(placeText(r))}</div>
+    </div>
+    <div class="row__pills">${pills}</div>
+    ${actsHTML(mark)}
+    <a class="apply" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Apply ${icon.ext}</a>
+  </article>`;
+}
+
+// Two cities at most, then "+N". Regions and the country add nothing on a board
+// that only covers Germany.
+function placeText(r){
+  if(!r.cities.length) return r.loc;
+  const shown = r.cities.slice(0, 2).join(" · ");
+  return r.cities.length > 2 ? `${shown} +${r.cities.length - 2}` : shown;
+}
+
 function cardHTML(r){
   const age = ageInfo(r.ts);
   const mark = markOf(r.id);
@@ -874,32 +1058,27 @@ function cardHTML(r){
     : `<span class="logo logo--mono">${esc(mono)}</span>`;
 
   const pills = [
-    `<span class="pill">${icon.pin}${esc(r.loc)}</span>`,
+    `<span class="pill" title="${esc(r.cities.length > 2 ? r.cities.join(", ") : r.loc)}">${icon.pin}${esc(placeText(r))}</span>`,
     r.remote ? `<span class="pill pill--remote">Remote</span>` : "",
     r.emp ? `<span class="pill">${icon.bag}${esc(r.emp)}</span>` : "",
     r.exp ? `<span class="pill">${esc(expLabel(r.exp))}</span>` : "",
     r.salText ? `<span class="pill pill--salary">${esc(r.salText)}</span>` : "",
     r.visa ? `<span class="pill pill--visa">Visa sponsorship</span>` : "",
-    r.lang ? `<span class="pill pill--lang" title="Posting language">${esc(r.lang)}</span>` : "",
+    // "German required" already says the ad is in German, so the DE badge would repeat it.
+    r.lang && r.german !== "required" ? `<span class="pill pill--lang" title="Posting language">${esc(r.lang)}</span>` : "",
     germanPill(r.german),
     r.agency ? `<span class="pill pill--agency" title="Posted by a recruiting agency">Agency</span>` : "",
     r.match ? `<span class="pill pill--match ${r.match.pct >= 70 ? "m-hi" : r.match.pct >= 40 ? "m-mid" : ""}"
       title="${esc(`You have ${r.match.have.join(", ") || "none"}.\nMissing ${r.match.miss.join(", ") || "nothing"}.`)}">Match ${r.match.pct}% · ${r.match.have.length}/${r.tech.length}</span>` : "",
   ].filter(Boolean).join("");
 
-  const acts = `<div class="card__acts">
-      <button class="act" type="button" data-act="applied" aria-pressed="${mark==="applied"}"
-        title="${mark==="applied" ? "Applied — click to undo" : "Mark as applied"}"
-        aria-label="Mark as applied">&#10003;</button>
-      <button class="act" type="button" data-act="hidden" aria-pressed="${mark==="hidden"}"
-        title="${mark==="hidden" ? "Hidden — click to undo" : "Not interested"}"
-        aria-label="Not interested">&#10005;</button>
-    </div>`;
+  const acts = actsHTML(mark);
 
   return `<article class="card is-${age.tier}${mark ? " is-marked" : ""}" data-id="${esc(r.id)}">
     <div class="card__top">
       <span class="card__age"><span class="tick"></span>${esc(age.label)}</span>
       ${isNew ? `<span class="chip chip--new">NEW</span>` : ""}
+      ${stageChip(mark)}
       <span class="spacer"></span>
       ${acts}
     </div>
@@ -920,10 +1099,9 @@ function cardHTML(r){
 
 function matches(r){
   if(markOf(r.id) && !state.showMarked) return false;
-  if(state.newOnly && !NEW.has(r.id)) return false;
+  if(state.unseen && VIEWED.has(r.id)) return false;
   if(r.agency && !state.agencies) return false;
   if(state.remote && !r.remote) return false;
-  if(state.visa && !r.visa) return false;
   if(state.salary && !r.salText) return false;
   if(state.source && r.src !== state.source) return false;
   if(state.german === "ok" && r.german === "required") return false;
@@ -958,7 +1136,11 @@ function apply(){
   });
 
   const marked = ROWS.reduce((n,r)=> n + (markOf(r.id) ? 1 : 0), 0);
-  const bits = [`Showing <b>${VIEW.length.toLocaleString()}</b> of ${ROWS.length.toLocaleString()} roles`];
+  const tracked = Object.values(store.marks).filter(m => m.s !== "hidden").length;
+  document.getElementById("tab-jobs-n").textContent = VIEW.length.toLocaleString();
+  document.getElementById("tab-pipe-n").textContent = tracked;
+  const bits = [`Showing <b>${VIEW.length.toLocaleString()}</b> of ${ROWS.length.toLocaleString()} roles`,
+    `<span id="unseen-n"></span>`];
   if(state.role && ROLE_BY_ID[state.role])
     bits.push(`<button class="count__chip" type="button" data-clear="role" title="Clear this role">${esc(ROLE_BY_ID[state.role].label)} ✕</button>`);
   if(marked) bits.push(`<b>${marked}</b> marked`);
@@ -971,9 +1153,18 @@ function apply(){
   // to still describe the view they are looking at.
   writeURL();
   syncControls();
+  updateUnseen();
 
   board.innerHTML = "";
   shown = 0;
+  const pipeline = state.tab === "pipeline";
+  document.getElementById("main").classList.toggle("is-pipeline", pipeline);
+  board.className = "board" + (pipeline ? " is-pipeline" : VIEW_MODE() === "list" ? " is-list" : "");
+  if(pipeline){
+    document.getElementById("more").hidden = true;
+    renderPipeline();
+    return;
+  }
   if(!VIEW.length){
     // An empty board and an over-filtered board are different problems.
     board.innerHTML = ROWS.length
@@ -991,10 +1182,15 @@ function apply(){
 // long frame and a lot of live DOM for rows nobody scrolled to.
 function renderMore(){
   const slice = VIEW.slice(shown, shown + PAGE);
-  const html = slice.map((r,i)=>
+  const list = VIEW_MODE() === "list";
+  const html = slice.map((r,i)=> list ? rowHTML(r) :
     cardHTML(r).replace('class="card', `style="animation-delay:${Math.min(i*18,260)}ms" class="card`)
   ).join("");
   board.insertAdjacentHTML("beforeend", html);
+  for(const el of board.querySelectorAll("[data-id]:not([data-watched])")){
+    el.dataset.watched = "1";
+    if(!VIEWED.has(el.dataset.id)) seenObs.observe(el);
+  }
   shown += slice.length;
 
   const more = document.getElementById("more");
@@ -1002,6 +1198,83 @@ function renderMore(){
   more.hidden = left <= 0;
   if(left > 0) document.getElementById("more-btn").textContent =
     `Show ${Math.min(left, PAGE)} more · ${left.toLocaleString()} left`;
+}
+
+// Cards or list. A device preference rather than a filter, so it lives in this
+// browser and not in the link.
+const VIEW_MODE = () => store.view === "list" ? "list" : "grid";
+
+/* ---- My pipeline ---- */
+function renderPipeline(){
+  const items = Object.entries(store.marks)
+    .filter(([, m]) => m.s && m.s !== "hidden")
+    .map(([id, m]) => {
+      const r = ROW_BY_ID.get(id);
+      return {id, ...m, live: !!r, snap: r ? snapOf(r) : (m.snap || {title: "Role no longer listed", org: "", url: "#", place: ""})};
+    });
+  const hidden = Object.values(store.marks).filter(m => m.s === "hidden").length;
+  const when = t => t ? new Date(t).toLocaleDateString(undefined, {day: "numeric", month: "short"}) : "earlier";
+  const options = m => STAGES.map(x => `<option value="${x.id}"${x.id === m ? " selected" : ""}>${x.label}</option>`).join("")
+    + `<option value="">Remove</option>`;
+
+  let html = `<div class="pipe__bar">
+      <span><b>${items.length}</b> tracked${hidden ? ` · ${hidden} hidden` : ""}</span>
+      <span class="pipe__note" id="pipe-note"></span>
+      <span class="spacer"></span>
+      ${hidden ? `<button class="pipe__btn" type="button" data-pipe="unhide">Unhide all</button>` : ""}
+      <button class="pipe__btn" type="button" data-pipe="export">Export</button>
+      <button class="pipe__btn" type="button" data-pipe="import">Import</button>
+      <input type="file" id="pipe-file" accept="application/json,.json" hidden>
+    </div>`;
+  if(!items.length){
+    board.innerHTML = html + `<div class="pipe__empty"><b>Nothing tracked yet.</b><br>
+      Use &#9734; on a role to save it, or &#10003; once you have applied. Then move it along here.</div>`;
+    return;
+  }
+  for(const st of STAGES){
+    const group = items.filter(x => x.s === st.id).sort((a, b) => b.t - a.t);
+    if(!group.length) continue;
+    html += `<section class="pipe pipe--${st.id}"><h3><span class="dot"></span>${st.label} <i>${group.length}</i></h3>` +
+      group.map(x => `<div class="pipe__row" data-id="${esc(x.id)}">
+        <div style="min-width:0">
+          <a class="pipe__title" href="${esc(x.snap.url)}" target="_blank" rel="noopener noreferrer">${esc(x.snap.title)}</a>
+          <div class="pipe__sub">${esc([x.snap.org, x.snap.place].filter(Boolean).join(" · "))} · ${st.label.toLowerCase()} ${esc(when(x.t))}
+            ${x.live ? "" : `<span class="pipe__gone">No longer on the board</span>`}</div>
+        </div>
+        <select class="pipe__stage" aria-label="Stage">${options(x.s)}</select>
+        <a class="apply" href="${esc(x.snap.url)}" target="_blank" rel="noopener noreferrer">Open ${icon.ext}</a>
+      </div>`).join("") + `</section>`;
+  }
+  board.innerHTML = html;
+}
+// A file with your marks and skills, so the pipeline can move to another device or
+// survive clearing the browser.
+function exportPipeline(){
+  const data = {app: "stellar", version: 1, exported: new Date().toISOString(),
+                marks: store.marks, skills: store.skills};
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type: "application/json"}));
+  a.download = `stellar-pipeline-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function importPipeline(file){
+  const note = msg => { const el = document.getElementById("pipe-note"); if(el) el.textContent = msg; };
+  file.text().then(text => {
+    const data = JSON.parse(text);
+    if(!data || typeof data.marks !== "object") throw new Error("not a Stellar export");
+    let added = 0;
+    for(const [id, raw] of Object.entries(data.marks)){
+      const m = typeof raw === "string" ? {s: raw, t: 0} : raw;
+      if(!m || !m.s) continue;
+      const mine = store.marks[id];
+      // The newer change wins, so importing an old file never undoes recent progress.
+      if(!mine || (m.t || 0) > (mine.t || 0)){ store.marks[id] = m; added++; }
+    }
+    if(!store.skills.length && Array.isArray(data.skills)) setSkills(data.skills);
+    saveStore(); buildStats(); apply();
+    note(`Imported ${added} ${added === 1 ? "role" : "roles"}.`);
+  }).catch(e => note(`Could not import that file (${e.message}).`));
 }
 
 /* ---- facets ---- */
@@ -1083,13 +1356,17 @@ function syncControls(){
     el.value = state[key];
     el.classList.toggle("is-set", state[key] !== DEFAULTS[key]);
   }
-  for(const [id,key] of [["remote","remote"],["visa","visa"],["salary","salary"],
-                         ["newonly","newOnly"],["showmarked","showMarked"],
+  for(const [id,key] of [["remote","remote"],["salary","salary"],
+                         ["unseen","unseen"],["showmarked","showMarked"],
                          ["agencies","agencies"]]){
     document.getElementById(id).checked = state[key];
   }
   // The badge on the phone Filters button: how many filters differ from the default.
-  const n = Object.keys(DEFAULTS).filter(k => k !== "q" && k !== "sort" && state[k] !== DEFAULTS[k]).length;
+  const n = Object.keys(DEFAULTS).filter(k => !["q","sort","tab"].includes(k) && state[k] !== DEFAULTS[k]).length;
+  for(const b of document.querySelectorAll(".tab"))
+    b.setAttribute("aria-selected", String(b.dataset.tab === state.tab));
+  for(const b of document.querySelectorAll(".viewsw button"))
+    b.setAttribute("aria-pressed", String(b.dataset.view === VIEW_MODE()));
   document.getElementById("filters-n").textContent = n || "";
 }
 
@@ -1105,8 +1382,8 @@ for(const [id,key] of [["city","city"],["hero-city","city"],["seniority","senior
                        ["source","source"],["sort","sort"]]){
   document.getElementById(id).addEventListener("change", e=>{ state[key]=e.target.value; apply(); });
 }
-for(const [id,key] of [["remote","remote"],["visa","visa"],["salary","salary"],
-                       ["newonly","newOnly"],["showmarked","showMarked"],
+for(const [id,key] of [["remote","remote"],["salary","salary"],
+                       ["unseen","unseen"],["showmarked","showMarked"],
                          ["agencies","agencies"]]){
   document.getElementById(id).addEventListener("change", e=>{ state[key]=e.target.checked; apply(); });
 }
@@ -1167,12 +1444,31 @@ document.getElementById("skills-save").addEventListener("click", ()=>{
 
 // Delegated so the mark buttons keep working after every re-render.
 board.addEventListener("click", e=>{
+  const pipe = e.target.closest("[data-pipe]");
+  if(pipe){
+    if(pipe.dataset.pipe === "export") exportPipeline();
+    if(pipe.dataset.pipe === "import") document.getElementById("pipe-file").click();
+    if(pipe.dataset.pipe === "unhide"){
+      for(const [k, m] of Object.entries(store.marks)) if(m.s === "hidden") delete store.marks[k];
+      saveStore(); buildStats(); apply();
+    }
+    return;
+  }
   const btn = e.target.closest(".act");
   if(!btn) return;
-  const id = btn.closest(".card").dataset.id;
+  const id = btn.closest("[data-id]").dataset.id;
   const want = btn.dataset.act;
   setMark(id, markOf(id) === want ? "" : want);   // clicking the active mark clears it
 });
+board.addEventListener("change", e=>{
+  if(e.target.id === "pipe-file" && e.target.files[0]) return importPipeline(e.target.files[0]);
+  const sel = e.target.closest(".pipe__stage");
+  if(sel) setMark(sel.closest("[data-id]").dataset.id, sel.value);
+});
+for(const b of document.querySelectorAll(".tab"))
+  b.addEventListener("click", ()=>{ state.tab = b.dataset.tab; apply(); });
+for(const b of document.querySelectorAll(".viewsw button"))
+  b.addEventListener("click", ()=>{ store.view = b.dataset.view; saveStore(); apply(); });
 
 // Loads the next page as the sentinel comes into view; the button stays as the
 // keyboard and reduced-motion path.
@@ -1199,6 +1495,14 @@ document.getElementById("theme").addEventListener("click", ()=>{
 function start(data){
   const raw = Array.isArray(data) ? data : (data.jobs || data.items || []);
   ROWS = raw.map(enrich);
+  ROW_BY_ID = new Map(ROWS.map(r => [r.id, r]));
+  // Seen ids only matter while the role is on the board, so the list stays small.
+  VIEWED = new Set([...VIEWED].filter(id => ROW_BY_ID.has(id)));
+  store.viewed = [...VIEWED];
+  // Marks from before the tracker get a snapshot while their role is still here.
+  for(const [k, m] of Object.entries(store.marks))
+    if(!m.snap && ROW_BY_ID.has(k)) m.snap = snapOf(ROW_BY_ID.get(k));
+  saveStore();
   MY_SKILLS = parseSkills(store.skills.join(","));
   readURL();
   computeNew();

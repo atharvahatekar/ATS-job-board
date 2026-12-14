@@ -16,6 +16,8 @@ data/jobs.json                 the data the board reads (Action overwrites this 
 data/meta.json                 when the last run happened and whether it was complete
 scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
 scripts/enrich.py              reads German level, skills and experience from each ad
+scripts/digest.py              emails the day's best matches (optional, see below)
+data/digest_sent.json          ids already emailed, so a role is never sent twice
 .github/workflows/refresh.yml  the daily cron that pulls from Apify and the free sources
 ```
 
@@ -194,9 +196,8 @@ so the field appears on old rows too — no reset needed.
 
 ## Using the board
 
-- **Filters**: country, experience level, German level, source, and toggles for
-  remote, visa sponsorship, pay shown, new-since-last-visit, marked roles and
-  agencies. Every filter is in the URL, so a filtered view is a link you can send
+- **Filters**: city, experience level, German level, source, and toggles for
+  remote, pay shown, unseen only, marked roles and agencies. Every filter is in the URL, so a filtered view is a link you can send
   yourself. On a phone only search shows, and a **Filters** button opens the rest,
   with a badge counting the filters that are on.
 - **The top of the page** has a search box with a city picker, one-click chips for
@@ -223,12 +224,64 @@ so the field appears on old rows too — no reset needed.
   skills aren't shown on a card — the phrasing varies too much between postings to be
   worth the space — but they are indexed, which is how a search for `PyTorch` or
   `Kubernetes` finds roles whose titles never mention either.
-- **Marking**: the ✓ and ✕ on each card mark a role as applied or not-interested. This
-  lives in your browser's `localStorage`, keyed by job id, so it survives the daily
-  refresh. Nothing leaves the browser; there is no backend to send it to.
+- **Tracking applications**: each card has ☆ (save for later), ✓ (applied) and ✕
+  (not interested). Marked roles leave the main list. **My pipeline** groups what you
+  track into Saved, Applied, Interview, Offer and Rejected, with the date of each
+  change, and a dropdown on each role moves it along. A tracked role stays there after
+  it drops off the 14-day board, flagged "No longer on the board".
+- **Export and Import** in My pipeline save your tracked roles and skills to a JSON
+  file and load them back. Use it to move to another device or browser, or as a
+  backup. Importing merges, and the newer change to a role wins. All of this lives in
+  your browser's `localStorage`; there is no backend.
+- **Unseen only** shows the roles you have not looked at yet. A role counts as seen
+  once most of its card or row has been on screen. The count line shows how many in
+  the current view are unseen.
+- **Cards or List**: the switch above the board. List shows one line per role, about
+  four times as many per screen. The choice is remembered in this browser.
 - **NEW** flags roles that weren't there on your last visit, by id rather than by date,
   so a role backfilled with an older posting date still counts as new to you.
 - **Theme** follows your OS until you click the toggle, which then sticks.
+
+## Daily email (optional)
+
+After each weekday refresh, `scripts/digest.py` can email you up to 10 of the newest
+roles that fit: no German required (or German a plus, or an English ad that never
+mentions it), under 5 years or not stated, not an agency, and sharing the most skills
+with yours. It looks back 4 days, so Monday's email covers the weekend, and it never
+sends the same role twice. On a day with nothing good it sends nothing.
+
+It is off until you add these repository secrets (Settings → Secrets and variables →
+Actions). Your address and skills live only there, never in this public repo.
+
+| Secret | Value |
+|---|---|
+| `MAIL_TO` | the address the digest goes to |
+| `MY_SKILLS` | your skills, comma separated, the same list as "My skills" |
+| `SMTP_HOST` | your mail provider's SMTP server |
+| `SMTP_PORT` | `587` (or `465`) |
+| `SMTP_USER` | the SMTP login |
+| `SMTP_PASSWORD` | the SMTP password or app password |
+| `MAIL_FROM` | optional, the sender address if it differs from `SMTP_USER` |
+
+Two free ways to send:
+
+- **Gmail**: turn on 2-Step Verification, create an app password at
+  myaccount.google.com/apppasswords, then use `smtp.gmail.com`, port `587`, your Gmail
+  address as `SMTP_USER` and the app password as `SMTP_PASSWORD`.
+- **Resend** (resend.com, 100 emails a day free): sign up with the address you want
+  the digest at, create an API key, then use `smtp.resend.com`, port `587`, user
+  `resend`, the API key as the password, and `Stellar <onboarding@resend.dev>` as
+  `MAIL_FROM`. Without your own domain Resend only delivers to your own sign-up
+  address, which is all the digest needs.
+
+To see the email without sending it:
+
+```
+MY_SKILLS="Python, SQL, PyTorch" python scripts/digest.py data/jobs.json data/digest_sent.json --preview digest.html
+```
+
+A mail problem never fails the refresh. Check the "Email the daily digest" step in
+the run log to see what was picked and whether it went out.
 
 ## Two things to know
 
