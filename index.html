@@ -25,10 +25,24 @@
     --accent-soft:#eef1ff;
     --violet:#8b5cf6;
     --rose:#e0569b;
-    --fresh:#12885f;
-    --fresh-bg:#e3f5ec;
-    --recent:#b26a12;
-    --recent-bg:#fbeed6;
+    /* One hue per meaning, so no two kinds of pill look alike:
+       fresh = green, older = grey, German required = coral, pay = gold,
+       remote = sky blue, skill match = violet. Every text/background pair is at least
+       4.5:1 in light and 7:1 in dark. */
+    --fresh:#0d7a53;
+    --fresh-bg:#e1f4ea;
+    --recent:#3f4652;
+    --recent-bg:#e6e9ef;
+    --deny:#b03a12;
+    --deny-bg:#fdebe4;
+    --money:#7f5400;
+    --money-bg:#fbf0d6;
+    --remote:#0b6694;
+    --remote-bg:#e0f1fa;
+    --match:#5a3dc2;
+    --match-bg:#efeaff;
+    --match-hi:#40229e;
+    --match-hi-bg:#ddd3ff;
     --stale:#8b9098;
     --stale-bg:#eceef2;
     --lang:#5a3fc0;
@@ -47,7 +61,10 @@
     :root:not([data-theme="light"]){
       --paper:#0f1115; --card:#171a20; --ink:#e7e9ee; --muted:#98a0ac; --faint:#6d747f;
       --line:#252932; --accent:#7d8cff; --accent-ink:#a9b4ff; --accent-soft:#1a2040; --violet:#a78bfa; --rose:#f472b6;
-      --fresh:#4ecb96; --fresh-bg:#11291f; --recent:#dda44c; --recent-bg:#2c2113;
+      --fresh:#5ad6a0; --fresh-bg:#0f2a20; --recent:#c3c9d3; --recent-bg:#232832;
+      --deny:#ffa385; --deny-bg:#371a12; --money:#f3c76a; --money-bg:#2d2410;
+      --remote:#6cc8f5; --remote-bg:#0f2533; --match:#c9bbff; --match-bg:#251d3f;
+      --match-hi:#e4dcff; --match-hi-bg:#3d2c78;
       --stale:#7a818c; --stale-bg:#1d2129; --lang:#b7a3ff; --lang-bg:#221d38;
       --warn-bg:#2a2113; --warn-line:#4a3a1c; --warn-ink:#e5c384; --track:#39404b;
       --shadow:0 1px 2px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.28);
@@ -59,7 +76,10 @@
   :root[data-theme="dark"]{
     --paper:#0f1115; --card:#171a20; --ink:#e7e9ee; --muted:#98a0ac; --faint:#6d747f;
     --line:#252932; --accent:#7d8cff; --accent-ink:#a9b4ff; --accent-soft:#1a2040; --violet:#a78bfa; --rose:#f472b6;
-    --fresh:#4ecb96; --fresh-bg:#11291f; --recent:#dda44c; --recent-bg:#2c2113;
+    --fresh:#5ad6a0; --fresh-bg:#0f2a20; --recent:#c3c9d3; --recent-bg:#232832;
+      --deny:#ffa385; --deny-bg:#371a12; --money:#f3c76a; --money-bg:#2d2410;
+      --remote:#6cc8f5; --remote-bg:#0f2533; --match:#c9bbff; --match-bg:#251d3f;
+      --match-hi:#e4dcff; --match-hi-bg:#3d2c78;
     --stale:#7a818c; --stale-bg:#1d2129; --lang:#b7a3ff; --lang-bg:#221d38;
     --warn-bg:#2a2113; --warn-line:#4a3a1c; --warn-ink:#e5c384; --track:#39404b;
     --shadow:0 1px 2px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.28);
@@ -162,8 +182,8 @@
   .role-chip i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint)}
   .role-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
   .role-chip[aria-pressed="true"] i{color:rgba(255,255,255,.8)}
-  .role-chip--de{border-color:color-mix(in srgb,var(--fresh) 45%,var(--line));color:var(--fresh)}
-  .role-chip--de[aria-pressed="true"]{background:var(--fresh);border-color:var(--fresh);color:#fff}
+  .role-chip--de{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent-ink)}
+  .role-chip--de[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 
   .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:780px;margin:30px auto 0}
   .kpi{background:color-mix(in srgb,var(--card) 75%,transparent);border:1px solid var(--line);
@@ -337,19 +357,19 @@
   .pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;
     padding:4px 9px;border-radius:7px;background:var(--paper);color:var(--muted)}
   .pill svg{width:12px;height:12px;opacity:.7}
-  .pill--remote{background:var(--accent-soft);color:var(--accent-ink)}
+  .pill--remote{background:var(--remote-bg);color:var(--remote)}
   .pill--src{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.02em;
     background:var(--card);border:1px solid var(--line);color:var(--ink)}
-  .pill--salary{color:var(--fresh);background:var(--fresh-bg)}
+  .pill--salary{color:var(--money);background:var(--money-bg);font-weight:500}
   .pill--visa{color:var(--fresh);background:var(--fresh-bg)}
   .pill--lang{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;
-    background:var(--lang-bg);color:var(--lang)}
+    background:var(--paper);color:var(--muted)}
   .pill--agency{background:var(--stale-bg);color:var(--stale)}
-  .pill--de{background:var(--warn-bg);color:var(--warn-ink)}
+  .pill--de{background:var(--deny-bg);color:var(--deny)}
   .pill--de-ok{background:var(--accent-soft);color:var(--accent-ink)}
   .pill--match{font-weight:600}
-  .pill--match.m-hi{color:var(--fresh);background:var(--fresh-bg)}
-  .pill--match.m-mid{background:var(--accent-soft);color:var(--accent-ink)}
+  .pill--match.m-hi{color:var(--match-hi);background:var(--match-hi-bg)}
+  .pill--match.m-mid{color:var(--match);background:var(--match-bg)}
   .skills{margin:4px 0 10px;padding:14px;border:1px solid var(--line);border-radius:10px;
     background:var(--card)}
   .skills p{margin:0 0 8px;font-size:13px;color:var(--muted)}
@@ -378,7 +398,10 @@
   .viewsw svg{width:15px;height:15px}
   .is-pipeline .viewsw{visibility:hidden}
 
-  .chip--stage{background:var(--fresh-bg);color:var(--fresh)}
+  .chip--stage{background:var(--accent-soft);color:var(--accent-ink)}
+  .chip--interview{background:var(--match-bg);color:var(--match)}
+  .chip--offer{background:var(--fresh-bg);color:var(--fresh)}
+  .chip--rejected{background:var(--stale-bg);color:var(--stale)}
 
   /* ---- list layout ---- */
   .board.is-list{display:block;background:var(--card);border:1px solid var(--line);
@@ -425,7 +448,7 @@
   .pipe h3 i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
   .pipe h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--faint)}
   .pipe--applied h3 .dot{background:var(--accent)}
-  .pipe--interview h3 .dot{background:var(--violet)}
+  .pipe--interview h3 .dot{background:var(--match)}
   .pipe--offer h3 .dot{background:var(--fresh)}
   .pipe--rejected h3 .dot{background:var(--stale)}
   .pipe__row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;
@@ -1012,7 +1035,7 @@ function actsHTML(mark){
 }
 function stageChip(mark){
   return ["applied","interview","offer","rejected"].includes(mark)
-    ? `<span class="chip chip--stage">${esc(STAGE_LABEL[mark]).toUpperCase()}</span>` : "";
+    ? `<span class="chip chip--stage chip--${mark}">${esc(STAGE_LABEL[mark]).toUpperCase()}</span>` : "";
 }
 // One line per role, for working through a long list quickly.
 function rowHTML(r){

@@ -158,14 +158,15 @@ def job_block(r, m, when, now):
     e = html.escape
     url = e(r.get("url") or "#")
     pct = m["pct"]
-    mcol, mbg = ("#12885f", "#e3f5ec") if pct >= 60 else ("#2338c9", "#eef1ff")
+    # the board's match colours: violet, stronger for a good match
+    mcol, mbg = ("#40229e", "#ddd3ff") if pct >= 60 else ("#5a3dc2", "#efeaff")
     pills = pill(f"Match {pct}% · {len(m['have'])}/{len(m['have']) + len(m['miss'])}", mcol, mbg)
     pills += pill(GERMAN_LABEL.get(r.get("german"), ""), "#2338c9", "#eef1ff")
     exp = EXP_LABEL.get(r.get("ai_experience_level") or r.get("exp_hint"))
     if exp:
         pills += pill(exp, MUTED, PAPER)
     if r.get("ai_work_arrangement") in ("Remote OK", "Remote Solely"):
-        pills += pill("Remote", "#2338c9", "#eef1ff")
+        pills += pill("Remote", "#0b6694", "#e0f1fa")
     have = ", ".join(m["have"][:6])
     miss = ", ".join(m["miss"][:4])
     return f"""
