@@ -190,12 +190,23 @@ jobs:
           python3 scripts/fetch_free.py apify_input.json "$DAYS" free.json
           echo "FETCHED_FREE=$(jq length free.json)" >> "$GITHUB_ENV"
 
+      - name: Fetch the company career feeds
+        run: |
+          set -euo pipefail
+          # Every company in data/companies.json, read from its own Greenhouse, Ashby,
+          # Lever, Personio, SmartRecruiters or Recruitee feed. Same title rules, Germany
+          # only. The feeds list every open role, so the whole board window is read each
+          # day and the merge drops repeats by id. A company whose feed is down is a
+          # warning and an empty list for that company.
+          python3 scripts/fetch_ats.py data/companies.json apify_input.json "${WINDOW_DAYS}" ats.json
+          echo "FETCHED_ATS=$(jq length ats.json)" >> "$GITHUB_ENV"
+
       - name: Read German level, skills and experience from the descriptions
         run: |
           set -euo pipefail
           # Has to run before the merge, which drops the descriptions. Adds `german`,
           # `tech` and `exp_hint` to each row. See scripts/enrich.py for the rules.
-          python3 scripts/enrich.py raw.json free.json
+          python3 scripts/enrich.py raw.json free.json ats.json
 
       - name: Merge into the rolling window
         run: |
@@ -232,6 +243,7 @@ jobs:
             --slurpfile old data/jobs.json \
             --slurpfile new raw.json \
             --slurpfile free free.json \
+            --slurpfile ats ats.json \
             --slurpfile input apify_input.json \
             --argjson window_days "${WINDOW_DAYS}" '
               def slim: {
@@ -295,10 +307,12 @@ jobs:
                                 "ltd","the","group","germany","deutschland") | not))
                 | .[0:2] | join(" "));
               def dupkey: orgkey + "|" + (.title // "" | titlekey);
-              # The ATS row wins because it carries the AI fields. Then the
-              # Bundesagentur row, which often states a salary.
+              # The Apify ATS row wins because it carries the AI fields. Then the row
+              # read from the company feed, which links straight to the employer.
+              # Then the Bundesagentur row, which often states a salary.
               def rank: if .source_type == "ats" then 0
-                        elif .source == "arbeitsagentur" then 1 else 2 end;
+                        elif .source_type == "ats-feed" then 1
+                        elif .source == "arbeitsagentur" then 2 else 3 end;
               def dedupe:
                 group_by(dupkey)
                 | map(sort_by([rank, (.id | tostring)]) as $g
@@ -311,7 +325,7 @@ jobs:
                       | if .locations_derived == [] then del(.locations_derived) else . end);
 
               ($input[0].locationSearch // [] | map(ascii_downcase)) as $wanted
-              | ($old[0] + $new[0] + $free[0])
+              | ($old[0] + $new[0] + $free[0] + $ats[0])
               | map(slim)
               | map(select(.id != null and stamp != null))
               | INDEX(.id | tostring) | [.[]]            # later wins, so today overwrites
@@ -379,6 +393,7 @@ jobs:
             --argjson max_records "${MAX_RECORDS}" \
             --argjson fetched "${FETCHED}" \
             --argjson fetched_free "${FETCHED_FREE}" \
+            --argjson fetched_ats "${FETCHED_ATS}" \
             --argjson added "${ADDED}" \
             --argjson total "${TOTAL}" \
             --argjson in_window "${IN_WINDOW}" \
@@ -388,7 +403,8 @@ jobs:
               {
                 last_run: $last_run, range: $range,
                 window_days: $window_days, max_records: $max_records,
-                fetched: $fetched, fetched_free: $fetched_free, added: $added, total: $total,
+                fetched: $fetched, fetched_free: $fetched_free, fetched_ats: $fetched_ats,
+                added: $added, total: $total,
                 in_window: $in_window, truncated: $truncated,
                 hit_limit: ($hit_limit == 1),
                 searching: ($input[0].locationSearch // [])
@@ -405,6 +421,7 @@ jobs:
             echo "|---|--:|"
             echo "| Returned by Apify (\`${RANGE}\`) | ${FETCHED} |"
             echo "| Returned by Bundesagentur and Arbeitnow | ${FETCHED_FREE} |"
+            echo "| Returned by company career feeds | ${FETCHED_ATS} |"
             echo "| New to the board | **${ADDED}** |"
             echo "| Expired past ${WINDOW_DAYS} days | ${expired} |"
             echo "| Now showing | **${TOTAL}** |"
@@ -439,7 +456,7 @@ jobs:
               echo "_No new postings matched today._"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
-          rm -f raw.json free.json run_input.json before.json added.json merged.json windowed.json
+          rm -f raw.json free.json ats.json run_input.json before.json added.json merged.json windowed.json
 
       # The daily email. It reads its settings from secrets and skips itself when they
       # are not set, so the board works the same without it. A mail problem must never

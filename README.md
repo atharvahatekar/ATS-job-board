@@ -15,6 +15,8 @@ apify_input.json               the search — POSTed to Apify as the run input
 data/jobs.json                 the data the board reads (Action overwrites this daily)
 data/meta.json                 when the last run happened and whether it was complete
 scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
+scripts/fetch_ats.py           reads the career feeds of the companies in data/companies.json
+data/companies.json            the companies followed directly, with their feed
 scripts/enrich.py              reads German level, skills and experience from each ad
 scripts/digest.py              emails the day's best matches (optional, see below)
 data/digest_sent.json          ids already emailed, so a role is never sent twice
@@ -141,10 +143,37 @@ A normal day looks back two days and a catch-up run looks back seven. Repeats ar
 dropped by id. When a source is down, the run logs a warning and carries on with the
 others.
 
+### Company career feeds
+
+Many employers post their roles on a hosted applicant tracking system that has a free
+public job feed. `data/companies.json` lists about 120 of them, each as a name, the
+service and the company's handle on it:
+
+```
+{"name": "GetYourGuide", "ats": "ashby", "slug": "getyourguide"}
+```
+
+`scripts/fetch_ats.py` reads all of them on every run. It supports `greenhouse`,
+`ashby`, `lever`, `personio`, `smartrecruiters` and `recruitee`, keeps roles in
+Germany that pass the same title rules, and gets the full ad text, so the German,
+skills and experience labels are read from the real description. These feeds list
+every open role, so each run reads the whole board window and the merge drops
+repeats. A company whose feed is down is a warning, not a failed run.
+
+To follow another company, open its careers page and look at where the job links
+go. `boards.greenhouse.io/<slug>`, `jobs.ashbyhq.com/<slug>`, `jobs.lever.co/<slug>`,
+`<slug>.jobs.personio.de`, `jobs.smartrecruiters.com/<slug>` and
+`<slug>.recruitee.com` each give you the slug. Add a line with it. A company on
+Workday, SuccessFactors or its own site has no such feed and cannot be added this way.
+
+These companies post only a few Data and AI roles in Germany at any time, so expect
+a handful of new rows a week rather than dozens. Many of them also reach the board
+through Apify, and those merge into one card.
+
 The same role often arrives from more than one source. The merge keeps one row when
 the first two words of the company and the whole title agree after lower-casing and
-stripping gender markers like `(m/w/d)`. The ATS row is kept first because it has the
-AI fields, then the Bundesagentur row. The card's source pill shows `+1` and lists the
+stripping gender markers like `(m/w/d)`. The Apify ATS row is kept first because it has
+the AI fields, then the company feed row, then the Bundesagentur row. The card's source pill shows `+1` and lists the
 other sources on hover. When names differ too much to match, both rows stay, because
 a duplicate card costs less than a missing role.
 
