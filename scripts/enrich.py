@@ -194,6 +194,15 @@ def experience_hint(title, text):
     return None
 
 
+# ---- agencies ------------------------------------------------------------------------
+# A recruiter posting for a client says so. The board also checks the company name,
+# which catches agencies that do not.
+AGENCY_TEXT = re.compile(
+    r"im auftrag unsere[sr] kunden|f(?:ü|ue)r unseren kunden\b|unser kunde (?:ist|sucht)|"
+    r"on behalf of our client\b|\bfor our client\b|our client is\b|"
+    r"arbeitnehmer(?:ü|ue)berlassung|personalvermittlung|direktvermittlung", re.I)
+
+
 # ---- places -------------------------------------------------------------------------
 # Apify mostly uses English names, the Bundesagentur uses German ones, and Apify
 # itself is not consistent. One spelling per city keeps merged rows from listing
@@ -234,6 +243,8 @@ def enrich(row):
     title = row.get("title") or ""
     full = f"{title}. {text}"
     normalize_places(row)
+    if AGENCY_TEXT.search(text):
+        row["agency"] = True
     tech = find_skills(full, row.get("ai_key_skills"))
     if tech:
         row["tech"] = tech[:25]

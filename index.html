@@ -82,7 +82,7 @@
   .masthead{border-bottom:1px solid var(--line);background:var(--card)}
   .masthead__inner{
     display:flex;align-items:flex-end;justify-content:space-between;
-    gap:24px;padding:26px 0 22px;flex-wrap:wrap;
+    gap:24px;padding-block:26px 22px;flex-wrap:wrap;
   }
   .brand{display:flex;flex-direction:column;gap:6px}
   .brand__mark{
@@ -129,7 +129,7 @@
     border-bottom:1px solid var(--line);padding:14px 0 10px}
   .controls__row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   .controls__row + .controls__row{margin-top:9px}
-  .search{flex:1 1 260px;position:relative;min-width:220px}
+  .search{flex:1 1 200px;position:relative;min-width:200px}
   .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);
     width:16px;height:16px;color:var(--faint)}
   .search input{
@@ -137,7 +137,7 @@
     background:var(--card);border-radius:10px;font:inherit;color:var(--ink);
   }
   select{
-    padding:11px 34px 11px 13px;border:1px solid var(--line);background-color:var(--card);
+    padding:11px 30px 11px 12px;border:1px solid var(--line);background-color:var(--card);
     border-radius:10px;font:inherit;color:var(--ink);cursor:pointer;
     appearance:none;background-image:var(--caret);
     background-repeat:no-repeat;background-position:right 12px center;
@@ -160,6 +160,29 @@
   .btn-clear{padding:9px 13px;border:1px solid transparent;background:none;
     color:var(--muted);border-radius:10px;cursor:pointer;font:inherit;font-size:13.5px}
   .btn-clear:hover{color:var(--ink);background:var(--card);border-color:var(--line)}
+
+  /* Phones get search plus one Filters button. The rest opens as a panel, so the
+     sticky bar does not cover half the screen. */
+  .filters-btn{display:none;align-items:center;gap:7px;padding:10px 14px;border-radius:10px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;
+    font-size:14px;cursor:pointer}
+  .filters-btn b{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;
+    background:var(--accent);color:#fff;border-radius:20px;padding:1px 7px}
+  .filters-btn b:empty{display:none}
+  .filters-btn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent-ink)}
+  @media (max-width:720px){
+    .controls{padding:10px 0 6px}
+    .filters-btn{display:inline-flex}
+    .search{min-width:0;flex:1 1 60%}
+    .controls:not(.is-open) .opt{display:none}
+    .controls.is-open .controls__body{max-height:65vh;overflow:auto}
+    .controls__row .opt{flex:1 1 calc(50% - 10px);min-width:0}
+    .controls__row--toggles .toggle{flex:1 1 calc(50% - 10px)}
+    .count{display:block}
+    .stat--countries{display:none}
+    .stat__label{white-space:nowrap}
+    .stat__num{white-space:nowrap}
+  }
 
   .count{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);
     margin:10px 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -202,6 +225,13 @@
     display:inline-flex;align-items:center;justify-content:center;font-size:12px}
   .act:hover{color:var(--ink);border-color:var(--faint)}
   .act[aria-pressed="true"]{background:var(--fresh-bg);color:var(--fresh);border-color:transparent}
+  /* Touch screens have no hover, so the mark buttons are always shown there and
+     sized for a finger. */
+  @media (hover:none){
+    .card__acts{opacity:1}
+    .act{width:38px;height:38px;font-size:15px;border-radius:9px}
+    .card:hover{transform:none;box-shadow:var(--shadow)}
+  }
   .card.is-marked{opacity:.5}
   .card.is-marked:hover{opacity:.85}
 
@@ -225,6 +255,7 @@
   .pill--visa{color:var(--fresh);background:var(--fresh-bg)}
   .pill--lang{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;
     background:var(--lang-bg);color:var(--lang)}
+  .pill--agency{background:var(--stale-bg);color:var(--stale)}
   .pill--de{background:var(--warn-bg);color:var(--warn-ink)}
   .pill--de-ok{background:var(--accent-soft);color:var(--accent-ink)}
   .pill--match{font-weight:600}
@@ -264,7 +295,7 @@
   footer{border-top:1px solid var(--line);background:var(--card);color:var(--muted);
     font-size:13px}
   .footer__inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-    padding:20px 0;align-items:center}
+    padding-block:20px;align-items:center}
   .footer__inner a{color:var(--accent-ink);text-decoration:none}
 
   @media (max-width:560px){
@@ -290,12 +321,12 @@
       <span class="brand__mark"><span class="brand__dot"></span> Fresh Roles · updated daily</span>
       <!-- Edit this title / tagline to taste -->
       <h1 class="brand__title">Latest AI &amp; Data roles</h1>
-      <p class="brand__sub">Pulled straight from company ATS every morning. Newest postings first, because the early application wins.</p>
+      <p class="brand__sub">From company career sites, the Bundesagentur and Arbeitnow, refreshed every weekday. Newest first, because the early application wins.</p>
     </div>
     <div class="stats">
       <div class="stat"><span class="stat__num" id="stat-total">—</span><span class="stat__label">roles</span></div>
-      <div class="stat"><span class="stat__num" id="stat-new">—</span><span class="stat__label">new</span></div>
-      <div class="stat"><span class="stat__num" id="stat-countries">—</span><span class="stat__label">countries</span></div>
+      <div class="stat"><span class="stat__num" id="stat-new">—</span><span class="stat__label" id="stat-new-label">new</span></div>
+      <div class="stat stat--countries"><span class="stat__num" id="stat-countries">—</span><span class="stat__label">countries</span></div>
       <div class="stat"><span class="stat__num" id="stat-fresh">—</span><span class="stat__label">freshest</span></div>
       <button class="theme" id="theme" type="button" aria-label="Switch between light and dark">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
@@ -305,21 +336,23 @@
   </div>
 </header>
 
-<div class="controls">
+<div class="controls" id="controls">
+  <div class="controls__body">
   <div class="wrap controls__row">
     <label class="search">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       <input id="q" type="search" placeholder="Search title, company, location, skill…" aria-label="Search roles" autocomplete="off">
     </label>
-    <select id="country" aria-label="Filter by country"><option value="">All countries</option></select>
-    <select id="seniority" aria-label="Filter by experience level"><option value="">Any experience</option></select>
-    <select id="german" aria-label="Filter by German requirement">
+    <button class="filters-btn" id="filters-btn" type="button" aria-expanded="false" aria-controls="controls">Filters <b id="filters-n"></b></button>
+    <select class="opt" id="country" aria-label="Filter by country"><option value="">All countries</option></select>
+    <select class="opt" id="seniority" aria-label="Filter by experience level"><option value="">Any experience</option></select>
+    <select class="opt" id="german" aria-label="Filter by German requirement">
       <option value="">Any German level</option>
       <option value="ok">No German required</option>
       <option value="req">German required</option>
     </select>
-    <select id="source" aria-label="Filter by source"><option value="">All sources</option></select>
-    <select id="sort" aria-label="Sort roles">
+    <select class="opt" id="source" aria-label="Filter by source"><option value="">All sources</option></select>
+    <select class="opt" id="sort" aria-label="Sort roles">
       <option value="fresh">Freshest first</option>
       <option value="old">Oldest first</option>
       <option value="company">Company A–Z</option>
@@ -327,14 +360,16 @@
       <option value="match">Best match</option>
     </select>
   </div>
-  <div class="wrap controls__row">
+  <div class="wrap controls__row controls__row--toggles opt">
     <label class="toggle"><input id="remote" type="checkbox"><span class="toggle__track"></span> Remote</label>
     <label class="toggle"><input id="visa" type="checkbox"><span class="toggle__track"></span> Visa sponsorship</label>
     <label class="toggle"><input id="salary" type="checkbox"><span class="toggle__track"></span> Pay shown</label>
     <label class="toggle"><input id="newonly" type="checkbox"><span class="toggle__track"></span> New only</label>
     <label class="toggle"><input id="showmarked" type="checkbox"><span class="toggle__track"></span> Show marked</label>
+    <label class="toggle" title="Roles posted by recruiting agencies are hidden unless this is on"><input id="agencies" type="checkbox"><span class="toggle__track"></span> Agencies</label>
     <button class="btn-clear" id="skills-btn" type="button" aria-expanded="false">My skills</button>
     <button class="btn-clear" id="clear" type="button">Clear all</button>
+  </div>
   </div>
   <div class="wrap" id="skills-panel" hidden>
     <div class="skills">
@@ -358,7 +393,7 @@
 
 <footer>
   <div class="wrap footer__inner">
-    <span id="last-note">Refreshed every morning from your Apify task. Built as a static page, no server.</span>
+    <span id="last-note">Refreshed every weekday. Built as a static page, no server.</span>
     <span id="scope-note"></span>
   </div>
 </footer>
@@ -371,9 +406,13 @@
    also adding it to `slim` in .github/workflows/refresh.yml, or it never
    arrives.
    ========================================================================= */
+// Recruiting agencies and staffing firms, matched on the company name.
+const AGENCY_ORG = /\b(recruit\w*|personal(?:beratung|dienst\w*|service\w*|vermittlung|management|partner)?|staffing|headhunt\w*|talent (?:partners?|solutions|acquisition)|angeheuert|hays|randstad|adecco|manpower\w*|gulp|amadeus fire|robert half|michael page|page personnel|experis|brunel|etengo|solcom|westhouse|computer futures|jefferson frank|nigel frank|darwin recruitment|akkodis|avantgarde experts|tech-recruiting)\b/i;
+
 const F = {
   id:        j => j.id ?? j.url,
-  title:     j => j.title ?? j.job_title ?? "Untitled role",
+  // Some ATS keep a cloned posting live as "Copy of <title>".
+  title:     j => (j.title ?? j.job_title ?? "Untitled role").replace(/^copy of\s+/i, ""),
   org:       j => j.organization ?? j.organization_name ?? j.company ?? "Unknown company",
   orgLogo:   j => j.organization_logo ?? j.organization_logo_permalink ?? j.logo ?? "",
   url:       j => j.url ?? j.job_url ?? j.apply_url ?? "#",
@@ -411,6 +450,9 @@ const F = {
   // fetched before that script existed, and those pass every German filter.
   german:    j => j.german ?? "",
   tech:      j => Array.isArray(j.tech) ? j.tech : [],
+  // Set by scripts/enrich.py when the ad says it is posted for a client. The name
+  // check also catches rows fetched before that rule existed.
+  agency:    j => j.agency === true || AGENCY_ORG.test(j.organization ?? ""),
   visa:      j => j.ai_visa_sponsorship === true,
   // Not shown on a card — the phrasing is too inconsistent between postings to be
   // worth the space. It still feeds the search index, which is the one place it earns
@@ -530,6 +572,7 @@ let store = (() => {
 })();
 store.marks = store.marks || {};
 let NEW = new Set();
+let FIRST_VISIT = false;
 
 function saveStore(){
   try { localStorage.setItem(STORE, JSON.stringify(store)); } catch(e){ /* private mode */ }
@@ -541,11 +584,13 @@ function computeNew(){
   const known = store.seen ? new Set(store.seen) : null;
   if(known && Date.now() - (store.seenAt || 0) <= SESSION_MS){
     NEW = new Set(store.newIds || []);        // same visit, just a reload
+    FIRST_VISIT = !!store.firstVisit;
     return;
   }
   // First ever visit marks nothing new — shouting NEW at every row is noise.
+  FIRST_VISIT = !known;
   NEW = known ? new Set(ids.filter(id => !known.has(id))) : new Set();
-  store.seen = ids; store.seenAt = Date.now(); store.newIds = [...NEW];
+  store.seen = ids; store.seenAt = Date.now(); store.newIds = [...NEW]; store.firstVisit = FIRST_VISIT;
   saveStore();
 }
 const markOf = id => store.marks[String(id)] || "";
@@ -614,9 +659,10 @@ function skillsNote(){
    Mirrored into the query string so a filtered board is a link you can send
    yourself, and so a reload doesn't drop you back at "everything". */
 const DEFAULTS = {q:"",country:"",seniority:"le5",german:"",source:"",sort:"fresh",
-  remote:false,visa:false,salary:false,newOnly:false,showMarked:false};
+  remote:false,visa:false,salary:false,newOnly:false,showMarked:false,agencies:false};
 const URL_KEYS = {q:"q",country:"country",seniority:"level",german:"de",source:"source",
-  sort:"sort",remote:"remote",visa:"visa",salary:"pay",newOnly:"new",showMarked:"marked"};
+  sort:"sort",remote:"remote",visa:"visa",salary:"pay",newOnly:"new",showMarked:"marked",
+  agencies:"agency"};
 const state = {...DEFAULTS};
 
 function readURL(){
@@ -657,7 +703,7 @@ function enrich(j){
     title, org, loc,
     countries: F.countries(j),
     exp: F.experience(j), lang: langBadge(F.lang(j)),
-    german: F.german(j), tech: F.tech(j), match: null,
+    german: F.german(j), tech: F.tech(j), match: null, agency: F.agency(j),
     remote: F.remote(j), visa: F.visa(j),
     salText: salaryText(sal), salRank: salaryRank(sal),
     src: prettySource(F.source(j)),
@@ -699,6 +745,7 @@ function cardHTML(r){
     r.visa ? `<span class="pill pill--visa">Visa sponsorship</span>` : "",
     r.lang ? `<span class="pill pill--lang" title="Posting language">${esc(r.lang)}</span>` : "",
     germanPill(r.german),
+    r.agency ? `<span class="pill pill--agency" title="Posted by a recruiting agency">Agency</span>` : "",
     r.match ? `<span class="pill pill--match ${r.match.pct >= 70 ? "m-hi" : r.match.pct >= 40 ? "m-mid" : ""}"
       title="${esc(`You have ${r.match.have.join(", ") || "none"}.\nMissing ${r.match.miss.join(", ") || "nothing"}.`)}">Match ${r.match.pct}% · ${r.match.have.length}/${r.tech.length}</span>` : "",
   ].filter(Boolean).join("");
@@ -737,6 +784,7 @@ function cardHTML(r){
 function matches(r){
   if(markOf(r.id) && !state.showMarked) return false;
   if(state.newOnly && !NEW.has(r.id)) return false;
+  if(r.agency && !state.agencies) return false;
   if(state.remote && !r.remote) return false;
   if(state.visa && !r.visa) return false;
   if(state.salary && !r.salText) return false;
@@ -774,6 +822,8 @@ function apply(){
   const marked = ROWS.reduce((n,r)=> n + (markOf(r.id) ? 1 : 0), 0);
   const bits = [`Showing <b>${VIEW.length.toLocaleString()}</b> of ${ROWS.length.toLocaleString()} roles`];
   if(marked) bits.push(`<b>${marked}</b> marked`);
+  const agencies = state.agencies ? 0 : ROWS.reduce((n,r)=> n + (r.agency ? 1 : 0), 0);
+  if(agencies) bits.push(`${agencies} from agencies hidden`);
   document.getElementById("count").innerHTML = bits.join(" · ");
 
   // Before the empty-result return, not after: an over-filtered board is exactly
@@ -841,7 +891,10 @@ function buildFacets(){
 }
 function buildStats(){
   document.getElementById("stat-total").textContent = ROWS.length.toLocaleString();
-  document.getElementById("stat-new").textContent = NEW.size || "—";
+  // On a first visit there is no "since you last looked", so loadMeta fills in
+  // what the last run added instead.
+  document.getElementById("stat-new").textContent = FIRST_VISIT ? "—" : NEW.size;
+  document.getElementById("stat-new-label").textContent = "new for you";
   document.getElementById("stat-countries").textContent =
     new Set(ROWS.flatMap(r=>r.countries)).size || "—";
   const freshest = ROWS.reduce((m,r)=>Math.min(m, ageInfo(r.ts).ms), Infinity);
@@ -862,9 +915,13 @@ function syncControls(){
     el.classList.toggle("is-set", state[key] !== DEFAULTS[key]);
   }
   for(const [id,key] of [["remote","remote"],["visa","visa"],["salary","salary"],
-                         ["newonly","newOnly"],["showmarked","showMarked"]]){
+                         ["newonly","newOnly"],["showmarked","showMarked"],
+                         ["agencies","agencies"]]){
     document.getElementById(id).checked = state[key];
   }
+  // The badge on the phone Filters button: how many filters differ from the default.
+  const n = Object.keys(DEFAULTS).filter(k => k !== "q" && k !== "sort" && state[k] !== DEFAULTS[k]).length;
+  document.getElementById("filters-n").textContent = n || "";
 }
 
 /* ---- wiring ---- */
@@ -880,7 +937,8 @@ for(const [id,key] of [["country","country"],["seniority","seniority"],["german"
   document.getElementById(id).addEventListener("change", e=>{ state[key]=e.target.value; apply(); });
 }
 for(const [id,key] of [["remote","remote"],["visa","visa"],["salary","salary"],
-                       ["newonly","newOnly"],["showmarked","showMarked"]]){
+                       ["newonly","newOnly"],["showmarked","showMarked"],
+                         ["agencies","agencies"]]){
   document.getElementById(id).addEventListener("change", e=>{ state[key]=e.target.checked; apply(); });
 }
 document.getElementById("clear").addEventListener("click", ()=>{
@@ -889,6 +947,10 @@ document.getElementById("clear").addEventListener("click", ()=>{
   apply();
 });
 document.getElementById("more-btn").addEventListener("click", renderMore);
+document.getElementById("filters-btn").addEventListener("click", e=>{
+  const open = document.getElementById("controls").classList.toggle("is-open");
+  e.currentTarget.setAttribute("aria-expanded", String(open));
+});
 document.getElementById("skills-btn").addEventListener("click", e=>{
   const panel = document.getElementById("skills-panel");
   panel.hidden = !panel.hidden;
@@ -964,6 +1026,10 @@ function loadMeta(){
     .then(r => r.ok ? r.json() : null)
     .then(m => {
       if(!m) return;
+      if(FIRST_VISIT && m.added != null){
+        document.getElementById("stat-new").textContent = m.added;
+        document.getElementById("stat-new-label").textContent = "last run";
+      }
       const when = parseWhen(m.last_run);
       if(when) document.getElementById("last-note").textContent =
         `Refreshed ${ageInfo(when.getTime()).label} · rolling ${m.window_days}-day window`;

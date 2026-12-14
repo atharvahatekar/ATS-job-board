@@ -109,6 +109,9 @@ is still there, and adds three fields.
   `ai_experience_level`. It is only set when that field is empty. When the ad states
   no years, a title with Senior, Sr., Lead, Principal, Staff or Expert counts as 5-10
   years and a title with Junior or Graduate as 0-2.
+- `agency` is set when the ad says it is posted for a client ("im Auftrag unseres
+  Kunden", "on behalf of our client", Arbeitnehmerüberlassung). The board also
+  treats a company name like Hays, Randstad or "...Recruiting" as an agency.
 - City names get one spelling each (München and Munich both become Munich), so a
   role found on two sources does not list the same city twice.
 
@@ -190,8 +193,14 @@ so the field appears on old rows too — no reset needed.
 ## Using the board
 
 - **Filters**: country, experience level, German level, source, and toggles for
-  remote, visa sponsorship, pay shown, new-since-last-visit, and marked roles. Every
-  filter is in the URL, so a filtered view is a link you can send yourself.
+  remote, visa sponsorship, pay shown, new-since-last-visit, marked roles and
+  agencies. Every filter is in the URL, so a filtered view is a link you can send
+  yourself. On a phone only search shows, and a **Filters** button opens the rest,
+  with a badge counting the filters that are on.
+- **Agencies** are hidden by default. The count line says how many, and the toggle
+  shows them with an Agency pill.
+- **Duplicates**: a cloned "Copy of ..." posting merges with the original, and the
+  prefix is dropped from titles.
 - **Experience** defaults to "Up to 5 yrs or not stated". Rows with no AI level get
   one read from the ad text ("3+ years", "mind. 2 Jahre") where the ad states it.
 - **German level** comes from the ad text. "German required" means the ad asks for

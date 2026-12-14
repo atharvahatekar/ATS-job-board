@@ -247,7 +247,7 @@ jobs:
                 ai_key_skills: (.ai_key_skills // [] | .[0:6]),
                 salary, also_on,
                 # from scripts/enrich.py
-                german, tech, exp_hint
+                german, tech, exp_hint, agency
               }
               # null and empty are the common case on most of these; carrying the keys
               # anyway costs about 15% of the file for no information.
@@ -288,11 +288,13 @@ jobs:
               # than a role that silently disappears.
               def norm: ascii_downcase | gsub("\\([^)]*\\)"; " ")
                 | gsub("[^a-z0-9]+"; " ") | gsub("^ +| +$"; "");
+              # Some ATS keep a cloned posting live as "Copy of <title>".
+              def titlekey: norm | gsub("^copy of "; "");
               def orgkey: (.organization // "" | norm | split(" ")
                 | map(select(IN("gmbh","ag","se","kg","co","mbh","kgaa","ev","inc",
                                 "ltd","the","group","germany","deutschland") | not))
                 | .[0:2] | join(" "));
-              def dupkey: orgkey + "|" + (.title // "" | norm);
+              def dupkey: orgkey + "|" + (.title // "" | titlekey);
               # The ATS row wins because it carries the AI fields. Then the
               # Bundesagentur row, which often states a salary.
               def rank: if .source_type == "ats" then 0
