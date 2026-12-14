@@ -1,4 +1,6 @@
-# Fresh Roles — a free daily ATS job board
+# Stellar · Data & AI jobs in Germany
+
+A free job board that refreshes every weekday. The name plays on *Stelle*, German for job.
 
 A static job board that shows the latest jobs from your Apify (Fantastic Jobs) task.
 Once a day a GitHub Action starts the task, waits for it, merges the results into a
@@ -197,6 +199,10 @@ so the field appears on old rows too — no reset needed.
   agencies. Every filter is in the URL, so a filtered view is a link you can send
   yourself. On a phone only search shows, and a **Filters** button opens the rest,
   with a badge counting the filters that are on.
+- **The top of the page** has a search box with a city picker, one-click chips for
+  common roles (Data Scientist, ML Engineer, AI Engineer and so on) plus "No German
+  needed", and live counts. The chips match the job title only. They and the city
+  are filters like any other, so they show in the URL and in the sticky bar below.
 - **Agencies** are hidden by default. The count line says how many, and the toggle
   shows them with an Agency pill.
 - **Duplicates**: a cloned "Copy of ..." posting merges with the original, and the
