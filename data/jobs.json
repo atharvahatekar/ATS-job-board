@@ -1,5 +1,577 @@
 [
   {
+    "id": "an:remote-senior-data-scientist-research-eu-uk-berlin-124242",
+    "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+    "organization": "Makersite GmbH",
+    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-124242",
+    "date_posted": "2026-12-13T18:31:19",
+    "locations_derived": [
+      "Remote job, Germany"
+    ],
+    "cities_derived": [
+      "Remote job"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Pandas",
+      "PyTorch",
+      "Machine Learning",
+      "LLM",
+      "Fine-tuning",
+      "A/B Testing",
+      "Excel"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "an:senior-data-engineer-berlin-62048",
+    "title": "Senior Data Engineer (m/w/d)",
+    "organization": "ANGEHEUERT GmbH",
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-data-engineer-berlin-62048",
+    "date_posted": "2026-12-13T18:20:08",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "dbt",
+      "Airflow",
+      "Data Modeling",
+      "Azure",
+      "CI/CD",
+      "GitHub Actions",
+      "Power BI"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": 2517196376,
+    "title": "AI Engineer (m/w/d)",
+    "organization": "Tech-Recruiting.de",
+    "organization_logo": "https://cdn.join.com/6ac9fd739bbfe900082a916b/tech-recruiting-de-logo-m.png",
+    "url": "https://join.com/companies/fahrenbergrecruitingsolutions/17037810-ai-engineer-m-w-d",
+    "date_posted": "2026-12-13T15:16:58.056",
+    "date_created": "2026-12-13T19:29:58.778205",
+    "locations_derived": [
+      "Oldenburg (Oldb), Lower Saxony, Germany",
+      "Oldenburg, Germany"
+    ],
+    "cities_derived": [
+      "Oldenburg (Oldb)"
+    ],
+    "regions_derived": [
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Java",
+      "Spring",
+      "LLMs",
+      "Python",
+      "Docker",
+      "Cloud computing"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Java",
+      "LLM",
+      "AI Agents",
+      "Docker"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": "ba:13644-315981-S",
+    "title": "Azure AI Engineer (m/w/d)",
+    "organization": "Seier Gruppe",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315981-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Bremerhaven, Bremen, Germany"
+    ],
+    "cities_derived": [
+      "Bremerhaven"
+    ],
+    "regions_derived": [
+      "Bremen"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "LLM",
+      "RAG",
+      "Prompt Engineering",
+      "Azure"
+    ]
+  },
+  {
+    "id": "ba:13644-315951-S",
+    "title": "Analytics Engineer - Data Platform (m/f/d)",
+    "organization": "Statista",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315951-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Hamburg",
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "dbt",
+      "Kafka",
+      "Data Warehousing",
+      "Data Modeling",
+      "AWS",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:13644-315950-S",
+    "title": "Data Engineer - Data Platform & Ontology (m/f/d)",
+    "organization": "Statista",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315950-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Hamburg",
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "dbt",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "AWS",
+      "Terraform",
+      "CI/CD",
+      "GitHub Actions",
+      "REST APIs"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:13644-315949-S",
+    "title": "Data Engineer - Data Warehouse & Lakehouse (w/m/d)",
+    "organization": "ORDIX",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315949-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Augsburg, Bavaria, Germany",
+      "Cologne, North Rhine-Westphalia, Germany",
+      "Nuremberg, Bavaria, Germany",
+      "Paderborn, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Nuremberg",
+      "Paderborn",
+      "Wiesbaden",
+      "Cologne",
+      "Augsburg"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "North Rhine-Westphalia",
+      "Hesse",
+      "North Rhine-Westphalia",
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "Spark",
+      "Databricks",
+      "dbt",
+      "Data Warehousing",
+      "Data Modeling",
+      "Azure",
+      "Docker",
+      "Git"
+    ]
+  },
+  {
+    "id": "ba:13644-315948-S",
+    "title": "Senior Data Engineer - Data Warehouse & Lakehouse (w/m/d)",
+    "organization": "ORDIX",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315948-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Augsburg, Bavaria, Germany",
+      "Cologne, North Rhine-Westphalia, Germany",
+      "Nuremberg, Bavaria, Germany",
+      "Paderborn, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Paderborn",
+      "Wiesbaden",
+      "Cologne",
+      "Nuremberg",
+      "Augsburg"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Hesse",
+      "North Rhine-Westphalia",
+      "Bavaria",
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Spark",
+      "Databricks",
+      "dbt",
+      "Data Warehousing",
+      "Data Modeling",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Git"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:11956-2988151797116401-S",
+    "title": "accompio GmbH: Senior AI Engineer (m/w/d) - Dresden oder remote",
+    "organization": "accompio GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-2988151797116401-S",
+    "date_posted": "2026-12-13T00:00:00",
+    "locations_derived": [
+      "Dresden, Saxony, Germany",
+      "Einbeck, Lower Saxony, Germany",
+      "Grasbrunn, Bavaria, Germany",
+      "Hanover, Lower Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Lindau (Bodensee)",
+      "Wuppertal",
+      "Grasbrunn",
+      "Hanover",
+      "Leipzig",
+      "Einbeck",
+      "Kassel",
+      "Kempten (Allgäu)",
+      "Dresden",
+      "Pulheim"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "North Rhine-Westphalia",
+      "Bavaria",
+      "Lower Saxony",
+      "Saxony",
+      "Lower Saxony",
+      "Hesse",
+      "Bavaria",
+      "Saxony",
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": 2516592127,
+    "title": "German Speaking Senior AI Engineer (Hybrid)",
+    "organization": "Eco Plus Solutions AB",
+    "url": "https://careers-page.com/eco-plus-solutions-ab-2/job/RYWXR38X",
+    "date_posted": "2026-12-12T23:13:37.823",
+    "date_created": "2026-12-12T23:13:38.023467",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "manatal",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 80000,
+    "ai_salary_max_value": 100000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Azure",
+      "Terraform",
+      "Machine Learning",
+      "NLP",
+      "OCR"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "Computer Vision",
+      "LLM",
+      "AI Agents",
+      "Azure",
+      "Terraform",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "an:machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
+    "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
+    "organization": "Skdse",
+    "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
+    "date_posted": "2026-12-12T21:55:16",
+    "locations_derived": [
+      "Berlin; Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Berlin; Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "AI Agents",
+      "Reinforcement Learning",
+      "CI/CD",
+      "MLOps",
+      "gRPC"
+    ]
+  },
+  {
+    "id": "an:remote-senior-oracle-data-engineer-karlsruhe-454497",
+    "title": "Senior Oracle Data Engineer (m/w/d)",
+    "organization": "virtual7 GmbH",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497",
+    "date_posted": "2026-12-12T21:31:26",
+    "locations_derived": [
+      "Homeoffice, Germany"
+    ],
+    "cities_derived": [
+      "Homeoffice"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Git"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "an:senior-data-engineer-azure-cloud-berlin-72990",
+    "title": "Senior Data Engineer - Azure Cloud (m/w/d)",
+    "organization": "KRALLMANN AG",
+    "url": "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-berlin-72990",
+    "date_posted": "2026-12-11T20:30:38",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Databricks",
+      "Data Modeling",
+      "Azure",
+      "CI/CD",
+      "Power BI"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": 2515016630,
+    "title": "AI Engineer, Agentic AI (m/w/d)",
+    "organization": "Weiler Consult GmbH",
+    "url": "https://join.com/companies/weilerconsultde/17033837-ai-engineer-agentic-ai-m-w-d",
+    "date_posted": "2026-12-11T20:20:02.672",
+    "date_created": "2026-12-11T21:32:17.752579",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 90000,
+    "ai_salary_max_value": 115000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Agentic AI",
+      "System architecture",
+      "Cloud deployment",
+      "Token optimization",
+      "Data security",
+      "Data privacy"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 90000,
+        "maxValue": 115000,
+        "unitText": "YEAR"
+      }
+    },
+    "german": "required",
+    "tech": [
+      "LLM",
+      "AI Agents",
+      "Data Warehousing",
+      "Power BI"
+    ]
+  },
+  {
     "id": 2514731292,
     "title": "Berufseinstieg für Mathematiker/MINT Absolventen als Aktuar/“Pricing Data Scientist“ (m/w/d)",
     "organization": "AXA Germany",
@@ -38,24 +610,81 @@
       "Data science",
       "Python",
       "SQL"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Git"
     ]
   },
   {
-    "id": 2513959750,
-    "title": "Data Engineer (m/w/d)",
-    "organization": "Reservix GmbH",
-    "organization_logo": "https://assets.cdn.personio.de/logos/91741/social/33363a4f240b23910338c8d1454ece2d.png",
-    "url": "https://manos-holding-ag.jobs.personio.com/job/2925651",
-    "date_posted": "2026-12-11T09:54:45.867",
-    "date_created": "2026-12-11T09:54:46.036116",
+    "id": 2514198872,
+    "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
+    "organization": "STARK",
+    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5075793101",
+    "date_posted": "2026-12-11T11:58:47",
+    "date_created": "2026-12-11T12:28:25.711167",
     "locations_derived": [
-      "Frankfurt, Hesse, Germany"
+      "Berlin, Germany",
+      "Munich, Bavaria, Germany"
     ],
     "cities_derived": [
-      "Frankfurt"
+      "Berlin",
+      "Munich"
     ],
     "regions_derived": [
-      "Hesse"
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Reinforcement Learning",
+      "Python",
+      "PyTorch",
+      "Ray",
+      "RLlib"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "AI Agents",
+      "Reinforcement Learning",
+      "CI/CD",
+      "MLOps",
+      "gRPC"
+    ]
+  },
+  {
+    "id": 2514056315,
+    "title": "Data Engineer & Governance (m/w/d)",
+    "organization": "NOW GmbH Nationale Organisation für den Wandel in der Mobilität",
+    "organization_logo": "https://assets.cdn.personio.de/logos/68083/social/7f69eda9ac439cbc1dc7122ed904b348.png",
+    "url": "https://now-gmbh.jobs.personio.de/job/2892295",
+    "date_posted": "2026-12-11T10:54:18.765",
+    "date_created": "2026-12-11T10:54:19.018586",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
     ],
     "countries_derived": [
       "Germany"
@@ -63,23 +692,35 @@
     "source": "personio",
     "source_type": "ats",
     "employment_type": [
-      "Festanstellung"
+      "Befristet"
     ],
     "ai_employment_type": [
       "FULL_TIME",
-      "PART_TIME"
+      "PART_TIME",
+      "TEMPORARY"
     ],
     "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
+    "ai_experience_level": "5-10",
     "ai_job_language": "German",
     "ai_visa_sponsorship": false,
     "ai_key_skills": [
       "Data Engineering",
+      "ETL Pipelines",
       "Python",
+      "SQL",
+      "AWS",
+      "Data Lakehouse"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Data Warehousing",
       "Data Modeling",
-      "Data Warehouse",
-      "BigQuery",
-      "Google Cloud Platform"
+      "Terraform",
+      "CI/CD",
+      "Git",
+      "AWS"
     ]
   },
   {
@@ -122,6 +763,682 @@
       "Data Warehousing",
       "Data Pipelines",
       "Data Quality"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "BigQuery",
+      "dbt",
+      "Data Warehousing",
+      "GCP",
+      "Terraform",
+      "Tableau",
+      "Looker",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": 2515650342,
+    "title": "Data Analyst Marketing (m/w/d)",
+    "organization": "Lidl Deutschland",
+    "url": "https://jobs.lidl.de/jobs/data-analyst-marketing-m-w-d-neckarsulm-744539",
+    "date_posted": "2026-12-11T09:11:26",
+    "date_created": "2026-12-12T05:37:20.784873",
+    "locations_derived": [
+      "Neckarsulm (Kernstadt), Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Neckarsulm (Kernstadt)"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data analysis",
+      "Marketing analytics",
+      "Data pipeline management",
+      "Cloud data architecture",
+      "Performance marketing",
+      "Campaign evaluation"
+    ],
+    "german": "required",
+    "tech": [
+      "Statistics"
+    ]
+  },
+  {
+    "id": "an:senior-computer-vision-engineer-all-genders-berlin-86294",
+    "title": "Senior Computer Vision Engineer (All genders)",
+    "organization": "Skdse",
+    "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-computer-vision-engineer-all-genders-berlin-86294",
+    "date_posted": "2026-12-11T00:55:16",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Berlin; Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "plus",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "OpenCV",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Linux"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "an:machine-learning-engineer-all-genders-munich-bavaria-487926",
+    "title": "Machine Learning Engineer (All genders)",
+    "organization": "Skdse",
+    "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-all-genders-munich-bavaria-487926",
+    "date_posted": "2026-12-11T00:55:16",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scikit-learn",
+      "PyTorch",
+      "Machine Learning",
+      "Time Series",
+      "Anomaly Detection",
+      "A/B Testing",
+      "Statistics",
+      "dbt",
+      "Airflow",
+      "AWS",
+      "Azure",
+      "GCP",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "an:data-analyst-all-genders-munich-bavaria-479535",
+    "title": "Data Analyst (All genders)",
+    "organization": "Skdse",
+    "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-analyst-all-genders-munich-bavaria-479535",
+    "date_posted": "2026-12-11T00:55:16",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Snowflake",
+      "BigQuery",
+      "dbt",
+      "Tableau",
+      "Power BI",
+      "Looker",
+      "R"
+    ]
+  },
+  {
+    "id": "ba:20079-BFmpKncT-S",
+    "title": "834/B - Data Scientist Karten & Payment (m/w/d)",
+    "organization": "Finanz Informatik GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20079-BFmpKncT-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Hanover, Lower Saxony, Germany",
+      "Münster, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Münster",
+      "Hanover",
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Lower Saxony",
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Spark"
+    ]
+  },
+  {
+    "id": "ba:20079-7uurqwrx-S",
+    "title": "836/B - Data Analyst Karten & Payment (m/w/d)",
+    "organization": "Finanz Informatik GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20079-7uurqwrx-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Hanover, Lower Saxony, Germany",
+      "Münster, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Münster",
+      "Frankfurt",
+      "Hanover"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Hesse",
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "R"
+    ]
+  },
+  {
+    "id": "ba:16617-1569-1807603-0-S",
+    "title": "Datenanalyst*in/ Datenstrateg*in",
+    "organization": "Stromnetz Berlin GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16617-1569-1807603-0-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 62000.0,
+    "ai_salary_max_value": 75000.0,
+    "ai_salary_unit_text": "year",
+    "german": "required",
+    "tech": [
+      "Python",
+      "Time Series",
+      "Forecasting",
+      "Spark"
+    ]
+  },
+  {
+    "id": "ba:14089-01521568-S",
+    "title": "AI Engineer (w/m/d) für den Bereich Künstliche Intelligenz, Datenbanken und -analyse",
+    "organization": "Bundesanstalt für Finanzdienstleistungsaufsicht",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01521568-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 55545.12,
+    "ai_salary_max_value": 79625.28,
+    "ai_salary_unit_text": "year",
+    "german": "required",
+    "tech": [
+      "Python",
+      "CI/CD",
+      "Git",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "ba:14089-01521318-S",
+    "title": "Lehrkraft für besondere Aufgaben Data Science",
+    "organization": "Fachhochschule Westküste",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01521318-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Heide, Schleswig-Holstein, Germany"
+    ],
+    "cities_derived": [
+      "Heide"
+    ],
+    "regions_derived": [
+      "Schleswig-Holstein"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 25474.55,
+    "ai_salary_max_value": 36207.99,
+    "ai_salary_unit_text": "year",
+    "german": "required"
+  },
+  {
+    "id": "ba:13884-352583-S",
+    "title": "Data Analyst Karten & Payment (m/w/d)",
+    "organization": "Finanz Informatik GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352583-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Hanover, Lower Saxony, Germany",
+      "Münster, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt",
+      "Münster",
+      "Hanover"
+    ],
+    "regions_derived": [
+      "Hesse",
+      "North Rhine-Westphalia",
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 51000.0,
+    "ai_salary_max_value": 55000.0,
+    "ai_salary_unit_text": "year",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "R"
+    ]
+  },
+  {
+    "id": "ba:13884-352578-S",
+    "title": "Data Scientist Karten & Payment (m/w/d)",
+    "organization": "Finanz Informatik GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-352578-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Hanover, Lower Saxony, Germany",
+      "Münster, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Münster",
+      "Hanover",
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Lower Saxony",
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 59000.0,
+    "ai_salary_max_value": 64000.0,
+    "ai_salary_unit_text": "year",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Spark"
+    ]
+  },
+  {
+    "id": "ba:13644-315931-S",
+    "title": "KI-Macher / AI Developer / AI Engineer / neugieriger Kopf (d/m/w)",
+    "organization": "SysTec Computer",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315931-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Ingolstadt, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Ingolstadt"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "required"
+  },
+  {
+    "id": "ba:13644-315920-S",
+    "title": "Data Engineer (all genders)",
+    "organization": "Parship",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315920-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Dresden, Saxony, Germany",
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "Hamburg",
+      "Dresden"
+    ],
+    "regions_derived": [
+      "Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "AI Agents",
+      "Snowflake",
+      "dbt",
+      "Airflow",
+      "Data Modeling",
+      "AWS"
+    ]
+  },
+  {
+    "id": "ba:13635-940055b1_JB5321115-S",
+    "title": "Data Engineer (m/w/d)",
+    "organization": "Manos Holding AG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-940055b1_JB5321115-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "BigQuery",
+      "dbt",
+      "Data Warehousing",
+      "GCP",
+      "Terraform",
+      "Tableau",
+      "Looker"
+    ]
+  },
+  {
+    "id": "ba:10001-1004149172-S",
+    "title": "Dozent*in für Python und Machine Learning (m/w/d)",
+    "organization": "IfaDW Institut für angewandte Datenwissenschaft GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149172-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Hagen, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Hagen"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 49270,
+    "ai_salary_max_value": 59150,
+    "ai_salary_unit_text": "year",
+    "german": "required",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "Hugging Face",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "RAG",
+      "Statistics"
+    ]
+  },
+  {
+    "id": "ba:10000-1209009978-S",
+    "title": "Wissenschaftliche\\*n Mitarbeiter\\*in (m/w/d) - Machine Learning",
+    "organization": "Fachhochschule Südwestfalen",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209009978-S",
+    "date_posted": "2026-12-11T00:00:00",
+    "locations_derived": [
+      "Meschede, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Meschede"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": 2514669625,
+    "title": "Senior Data Engineer (Fixed-Term Contract)",
+    "organization": "Springer Nature",
+    "url": "https://springernature.wd3.myworkdayjobs.com/SpringerNatureCareers/job/Berlin/Senior-Data-Engineer--Fixed-Term-Contract-_JR107292",
+    "date_posted": "2026-12-11T00:00:00",
+    "date_created": "2026-12-11T17:50:38.868812",
+    "locations_derived": [
+      "Berlin, Germany",
+      "London, England, United Kingdom"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "London"
+    ],
+    "regions_derived": [
+      "England"
+    ],
+    "countries_derived": [
+      "Germany",
+      "United Kingdom"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME",
+      "CONTRACTOR"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "SQL",
+      "Google Cloud Platform",
+      "BigQuery",
+      "Python",
+      "Java",
+      "Scala"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Java",
+      "BigQuery",
+      "dbt",
+      "AWS",
+      "Azure",
+      "GCP",
+      "CI/CD",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": 2514527500,
+    "title": "Senior AI Engineer / AI Scientist (m/w/d)",
+    "organization": "Unternehmensgruppe Theo Müller",
+    "url": "https://careers.muellergroup.com/Mueller_CE/job/Freising-Senior-AI-Engineer-AI-Scientist-%28mwd%29-BY-85354/1465591233/",
+    "date_posted": "2026-12-11T00:00:00",
+    "date_created": "2026-12-11T16:32:38.776623",
+    "locations_derived": [
+      "Freising, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Freising"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "API Development",
+      "Backend Development",
+      "SQL",
+      "Cloud Platforms",
+      "Azure"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "AWS",
+      "Azure",
+      "LLM",
+      "AI Agents"
     ]
   },
   {
@@ -159,6 +1476,17 @@
       "Machine Learning",
       "Neural Networks",
       "Large Language Models"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "AWS",
+      "Azure",
+      "Machine Learning",
+      "LLM",
+      "AI Agents"
     ]
   },
   {
@@ -203,6 +1531,18 @@
       "AWS",
       "Data Engineering",
       "LLM Agents"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "LLM",
+      "AI Agents",
+      "Spark",
+      "AWS",
+      "CI/CD",
+      "Git",
+      "Prompt Engineering"
     ]
   },
   {
@@ -243,6 +1583,16 @@
       "Adobe Analytics",
       "Google Analytics",
       "SQL"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "LLM",
+      "A/B Testing",
+      "Statistics",
+      "R"
     ]
   },
   {
@@ -280,6 +1630,12 @@
       "Data visualization",
       "Technical support",
       "Networking"
+    ],
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Statistics",
+      "Excel"
     ]
   },
   {
@@ -317,6 +1673,161 @@
       "SAP Analytics Cloud",
       "SAP ERP",
       "EDI processes"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Power BI",
+      "Excel"
+    ]
+  },
+  {
+    "id": "an:senior-ai-engineer-grafana-ai-ml-germany-remote-60354",
+    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+    "organization": "grafanalabs",
+    "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-ai-engineer-grafana-ai-ml-germany-remote-60354",
+    "date_posted": "2026-12-10T18:55:20",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "LLM",
+      "AI Agents",
+      "Prompt Engineering",
+      "A/B Testing",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Grafana"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": 2512522735,
+    "title": "Senior Data Engineer (m/w/d) – Schwerpunkt Databricks",
+    "organization": "Windhoff Group",
+    "organization_logo": "https://cdn.join.com/5b18e4a78f222c0024310526/windhoff-group-logo-m.png",
+    "url": "https://join.com/companies/windhoff-group/17030112-senior-data-engineer-m-w-d-schwerpunkt-databricks",
+    "date_posted": "2026-12-10T14:48:50.006",
+    "date_created": "2026-12-10T15:33:42.902922",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 60000,
+    "ai_salary_max_value": 100000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Databricks",
+      "Delta Lake",
+      "Medallion Architecture",
+      "Auto Loader",
+      "Delta Live Tables",
+      "Databricks Workflows"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 60000,
+        "maxValue": 100000,
+        "unitText": "YEAR"
+      }
+    },
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Databricks",
+      "Snowflake",
+      "Kafka",
+      "Data Warehousing",
+      "Data Modeling",
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2512507867,
+    "title": "KI-Entwickler (m/w/d)",
+    "organization": "Mission Mittelstand",
+    "organization_logo": "https://careers.recruiteecdn.com/image/upload/production/images/CHMz/km-Vc6LR0MWa.png",
+    "url": "https://missionmittelstandgmbh.recruitee.com/o/ki-entwickler-mwd",
+    "date_posted": "2026-12-10T14:22:17",
+    "date_created": "2026-12-10T15:19:24.554693",
+    "locations_derived": [
+      "Cloppenburg, Lower Saxony, Germany",
+      "Cloppenburg, Niedersachsen, Germany"
+    ],
+    "cities_derived": [
+      "Cloppenburg"
+    ],
+    "regions_derived": [
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "AI Systems Development",
+      "AI Assistants",
+      "AI Agents",
+      "Workflow Automation",
+      "Claude",
+      "OpenAI"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "JavaScript",
+      "AI Agents"
+    ],
+    "also_on": [
+      "arbeitnow"
     ]
   },
   {
@@ -328,7 +1839,8 @@
     "date_posted": "2026-12-10T14:08:11.622",
     "date_created": "2026-12-10T14:33:47.385059",
     "locations_derived": [
-      "Weil am Rhein, Baden-Württemberg, Germany"
+      "Weil am Rhein, Baden-Württemberg, Germany",
+      "Weil am Rhein, Germany"
     ],
     "cities_derived": [
       "Weil am Rhein"
@@ -358,7 +1870,104 @@
       "Dashboard Development",
       "Power BI",
       "SQL"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Data Modeling"
+    ],
+    "also_on": [
+      "arbeitnow",
+      "arbeitsagentur"
     ]
+  },
+  {
+    "id": 2512468645,
+    "title": "Senior AI Data Scientist — Agentic Finance Ops",
+    "organization": "team.blue Global",
+    "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/fa99a5ef-328f-4b8d-ad66-b353273d1c52/original.png",
+    "url": "https://careers.team.blue/jobs/8867931-senior-ai-data-scientist-agentic-finance-ops",
+    "date_posted": "2026-12-10T14:02:15",
+    "date_created": "2026-12-10T14:56:48.709391",
+    "locations_derived": [
+      "Barcelona, Catalonia, Spain",
+      "Berlin, Berlin, Germany",
+      "Florence, Tuscany, Italy"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "Barcelona",
+      "Florence"
+    ],
+    "regions_derived": [
+      "Berlin",
+      "Catalonia",
+      "Tuscany"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Spain",
+      "Italy"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "teamtailor",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Machine Learning",
+      "Agentic AI Systems",
+      "LLM Orchestration",
+      "State-Machine Design",
+      "Docker"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "LLM",
+      "AI Agents",
+      "Statistics",
+      "Docker",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "an:senior-machine-learning-engineer-llm-inference-optimization-berlin-22611",
+    "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+    "organization": "Nebius",
+    "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-machine-learning-engineer-llm-inference-optimization-berlin-22611",
+    "date_posted": "2026-12-10T12:55:21",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "LLM",
+      "AI Agents"
+    ],
+    "exp_hint": "5-10"
   },
   {
     "id": 2512262492,
@@ -395,29 +2004,43 @@
       "Automated Reporting",
       "Data Analysis",
       "Data Modeling"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Snowflake",
+      "BigQuery",
+      "dbt",
+      "Tableau",
+      "Power BI",
+      "Looker",
+      "R",
+      "Data Modeling"
     ]
   },
   {
-    "id": 2512033210,
-    "title": "AI Engineer Agentic Platform (m/w/d)",
-    "organization": "AXA Germany",
-    "organization_logo": "https://axa.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=213&hashed=555321108",
-    "url": "https://careers-de-axa.icims.com/jobs/31940/ai-engineer-agentic-platform-%28m-w-d%29/job",
-    "date_posted": "2026-12-10T09:29:12.058",
-    "date_created": "2026-12-10T09:29:16.255552",
+    "id": 2512140927,
+    "title": "Senior Data Engineer / Senior Data Analytics Developer (m/w/d)",
+    "organization": "SDX AG",
+    "organization_logo": "https://app.softgarden.io/assets/public/media/get/810cad61-7753-4799-ac6d-de4886c83170/1748944811588/Logo_Quadrat.png",
+    "url": "https://sdx-ag.softgarden.io/job/69300912",
+    "date_posted": "2026-12-10T10:44:23.456",
+    "date_created": "2026-12-10T10:53:08.056787",
     "locations_derived": [
-      "Cologne, North Rhine-Westphalia, Germany"
+      "Frankfurt, Hesse, Germany"
     ],
     "cities_derived": [
-      "Cologne"
+      "Frankfurt"
     ],
     "regions_derived": [
-      "North Rhine-Westphalia"
+      "Hesse"
     ],
     "countries_derived": [
       "Germany"
     ],
-    "source": "icims",
+    "source": "softgarden",
     "source_type": "ats",
     "employment_type": [
       "FULL_TIME"
@@ -426,16 +2049,141 @@
       "FULL_TIME"
     ],
     "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 65000,
+    "ai_salary_max_value": 95000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
     "ai_job_language": "German",
     "ai_visa_sponsorship": false,
     "ai_key_skills": [
+      "Microsoft Azure",
       "Python",
-      "Go",
+      "SQL",
+      "Azure DevOps",
+      "GitHub",
+      "Data Lakehouse"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 65000,
+        "maxValue": 95000,
+        "unitText": "YEAR"
+      }
+    },
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "dbt",
+      "Airflow",
+      "ETL",
+      "Data Warehousing",
+      "Azure",
+      "Power BI"
+    ]
+  },
+  {
+    "id": 2512166437,
+    "title": "Analytics Engineer - Global Fraud Prevention",
+    "organization": "SumUp",
+    "url": "https://sumup.com/careers/positions/8938524002?gh_jid=8938524002",
+    "date_posted": "2026-12-10T10:40:50",
+    "date_created": "2026-12-10T11:15:27.9089",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Berlin, Germany, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Snowflake",
+      "dbt",
+      "Python",
+      "Apache Airflow",
       "AWS",
-      "Kubernetes",
-      "OpenShift",
-      "Helm"
+      "GitHub"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Snowflake",
+      "dbt",
+      "Airflow",
+      "AWS",
+      "Data Modeling"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2512177206,
+    "title": "Senior Data Engineer (m/f/d)",
+    "organization": "Advantest",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236421700",
+    "date_posted": "2026-12-10T09:45:04",
+    "date_created": "2026-12-10T11:22:23.802785",
+    "locations_derived": [
+      "Böblingen, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Böblingen"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "adp",
+    "source_type": "ats",
+    "employment_type": [
+      "Full-time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "10+",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Business Requirements Analysis",
+      "BI Solution Design",
+      "Power BI",
+      "Azure",
+      "Tableau",
+      "Qlik"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Hadoop",
+      "ETL",
+      "Data Warehousing",
+      "Azure",
+      "Tableau",
+      "Power BI",
+      "Qlik"
     ]
   },
   {
@@ -488,7 +2236,344 @@
         "maxValue": 0,
         "unitText": "YEAR"
       }
-    }
+    },
+    "german": "required",
+    "tech": [
+      "Python",
+      "AI Agents",
+      "AWS",
+      "Kubernetes",
+      "REST APIs",
+      "CI/CD"
+    ]
+  },
+  {
+    "id": "an:data-scientist-revenue-berlin-459235",
+    "title": "Data Scientist, Revenue",
+    "organization": "Vinteden",
+    "url": "https://www.arbeitnow.com/jobs/companies/vinteden/data-scientist-revenue-berlin-459235",
+    "date_posted": "2026-12-10T00:55:23",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "A/B Testing",
+      "BigQuery"
+    ]
+  },
+  {
+    "id": "ba:14927-2i51yod0rzc-S",
+    "title": "AI & Data Engineer (m/w/d)",
+    "organization": "Kraftverkehr Nagel SE & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-2i51yod0rzc-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Versmold, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Versmold"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": "ba:13644-315842-S",
+    "title": "Datenanalyst (w/m/d) Bauwerksmonitoring",
+    "organization": "Die Autobahn GmbH des Bundes",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315842-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Essen, North Rhine-Westphalia, Germany",
+      "Frankfurt, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Essen",
+      "Berlin",
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "required"
+  },
+  {
+    "id": "ba:13644-315836-S",
+    "title": "Data Analyst iTWO (m/w/d)",
+    "organization": "LEONHARD WEISS",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315836-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Göppingen, Baden-Württemberg, Germany",
+      "Satteldorf, Baden-Württemberg, Germany",
+      "Stuttgart, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Stuttgart",
+      "Göppingen",
+      "Satteldorf"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg",
+      "Baden-Württemberg",
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "id": "ba:12908-065539058-S",
+    "title": "Senior Data Engineer (m/f/d)",
+    "organization": "Advantest Europe GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065539058-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Böblingen, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Böblingen"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Hadoop",
+      "ETL",
+      "Data Warehousing",
+      "Azure",
+      "Tableau",
+      "Power BI",
+      "Qlik"
+    ],
+    "exp_hint": "10+"
+  },
+  {
+    "id": "ba:12908-065536381-S",
+    "title": "MLOps Engineer (m/f/d)",
+    "organization": "Advantest Europe GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065536381-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Böblingen, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Böblingen"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps",
+      "Grafana"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:12811-2395909-S",
+    "title": "Analytics Engineer (gn), Zentrale | Klostertor 1",
+    "organization": "LichtBlick SE",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2395909-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Hamburg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "SAS",
+      "Snowflake",
+      "dbt",
+      "Airflow",
+      "Data Modeling",
+      "Azure",
+      "Power BI"
+    ]
+  },
+  {
+    "id": "ba:12518-YCPAU4-M0I-S",
+    "title": "Applied AI Engineer (m/w/d)",
+    "organization": "SIXT SE",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-YCPAU4-M0I-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "XGBoost",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM",
+      "LangChain",
+      "Docker",
+      "Git",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "ba:11959-109062-S",
+    "title": "KI-Engineer – Generative AI & Geschäftsprozesse (m/w/d)",
+    "organization": "groninger & co. gmbh",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11959-109062-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Crailsheim, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Crailsheim"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "LLM",
+      "Azure",
+      "Docker",
+      "Linux"
+    ]
+  },
+  {
+    "id": "ba:10001-1004140963-S",
+    "title": "AI Engineer (m/w/d)",
+    "organization": "Chemnitzer Verlag und Druck GmbH & Co.KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004140963-S",
+    "date_posted": "2026-12-10T00:00:00",
+    "locations_derived": [
+      "Chemnitz, Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Chemnitz"
+    ],
+    "regions_derived": [
+      "Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "AI Agents",
+      "Databricks",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Git"
+    ]
   },
   {
     "id": 2512451417,
@@ -528,6 +2613,226 @@
       "Dashboard Development",
       "Power BI",
       "SQL"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": 2512364141,
+    "title": "SAP Agentic AI Engineer",
+    "organization": "Accenture",
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Campus-Kronberg-1/SAP-Agentic-AI-Engineer_R00380899",
+    "date_posted": "2026-12-10T00:00:00",
+    "date_created": "2026-12-10T13:40:46.04956",
+    "locations_derived": [
+      "Kronberg, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Kronberg"
+    ],
+    "regions_derived": [
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Production Agentic AI Systems",
+      "Multi-Agent Orchestration",
+      "RAG Pipelines",
+      "Python",
+      "LLM API Integration",
+      "LLMOps"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Java",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "LangGraph",
+      "Vector Databases",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD"
+    ]
+  },
+  {
+    "id": 2512126033,
+    "title": "Senior R&D AI Engineer (m/f/d) – with salary details",
+    "organization": "Covestro",
+    "url": "https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Senior-R-D-AI-Engineer--m-w-d----mit-Gehaltsangabe_JR-2026-02720",
+    "date_posted": "2026-12-10T00:00:00",
+    "date_created": "2026-12-10T10:41:43.256288",
+    "locations_derived": [
+      "Leverkusen, North Rhine-Westphalia, Germany",
+      "Pittsburgh, Pennsylvania, United States",
+      "Shanghai, Shanghai, China"
+    ],
+    "cities_derived": [
+      "Leverkusen",
+      "Pittsburgh",
+      "Shanghai"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Pennsylvania",
+      "Shanghai"
+    ],
+    "countries_derived": [
+      "Germany",
+      "United States",
+      "China"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 104800,
+    "ai_salary_max_value": 127100,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Software Engineering",
+      "Cloud Operations",
+      "Agentic AI Systems",
+      "Retrieval-Augmented Generation",
+      "MCP Integrations",
+      "AWS"
+    ],
+    "german": "plus",
+    "tech": [
+      "TypeScript",
+      "RAG",
+      "AI Agents",
+      "AWS",
+      "CI/CD",
+      "REST APIs"
+    ]
+  },
+  {
+    "id": 2512104137,
+    "title": "Senior Applied AI Engineer",
+    "organization": "JUPUS",
+    "organization_logo": "https://app.ashbyhq.com/api/images/org-theme-logo/067f9d6e-4471-46df-b431-12657dea56ec/18b29415-469a-4bdd-b5fe-1d0b09c09e87/d3d7d8b7-df61-4e3c-b658-96688914ae79.png",
+    "url": "https://jobs.ashbyhq.com/jupus/f4fc5ccd-7685-4e8c-90f7-7d8beeada301",
+    "date_posted": "2026-12-10T00:00:00",
+    "date_created": "2026-12-10T10:23:14.452597",
+    "locations_derived": [
+      "Cologne, Germany",
+      "Cologne, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Cologne"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "ashby",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Generative AI",
+      "Retrieval-Augmented Generation (RAG)",
+      "Agentic Systems",
+      "Large Language Models (LLMs)",
+      "Python",
+      "AI Evaluation"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AI Agents"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2512062580,
+    "title": "Data Science Expert (m/w/x)",
+    "organization": "ZEISS Group",
+    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Data-Science-Expert--m-w-x-_JR_1055053-1",
+    "date_posted": "2026-12-10T00:00:00",
+    "date_created": "2026-12-10T09:46:44.608727",
+    "locations_derived": [
+      "Oberkochen, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Oberkochen"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Image Processing",
+      "Algorithm Design",
+      "Algorithm Implementation",
+      "Algorithm Testing",
+      "Prototype Development"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Machine Learning"
     ]
   },
   {
@@ -568,6 +2873,253 @@
       "Data Analysis",
       "Data Visualization",
       "Power BI"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Anomaly Detection",
+      "Power BI"
+    ]
+  },
+  {
+    "id": 2511246701,
+    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+    "organization": "Grafana Labs",
+    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
+    "date_posted": "2026-12-09T21:43:09",
+    "date_created": "2026-12-09T23:17:22.776355",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote Solely",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 99945,
+    "ai_salary_max_value": 124932,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "LLMs",
+      "Prompt Engineering",
+      "Generative AI",
+      "Observability"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "LLM",
+      "AI Agents",
+      "Prompt Engineering",
+      "A/B Testing",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Grafana",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": 2510636057,
+    "title": "Senior Analytics Engineer - Cloud & AI (f/m/d)",
+    "organization": "Trakken GmbH",
+    "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/c3280fb1-14f2-40f2-80c0-86eacebabeaf/original.png",
+    "url": "https://career.trkkn.com/jobs/8863123-senior-analytics-engineer-cloud-ai-f-m-d",
+    "date_posted": "2026-12-09T15:59:50",
+    "date_created": "2026-12-09T16:56:22.318735",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Düsseldorf, North Rhine-Westphalia, Germany",
+      "Hamburg, Hamburg, Germany",
+      "Ludwigsburg, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Munich",
+      "Düsseldorf",
+      "Berlin",
+      "Hamburg",
+      "Ludwigsburg"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "North Rhine-Westphalia",
+      "Hamburg",
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany"
+    ],
+    "source": "teamtailor",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Business Intelligence",
+      "Analytics Engineering",
+      "Google Cloud Platform",
+      "BigQuery",
+      "Dataform",
+      "SQL"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "BigQuery",
+      "dbt",
+      "Airflow",
+      "ETL",
+      "GCP",
+      "Tableau",
+      "Looker",
+      "Data Modeling",
+      "Git"
+    ]
+  },
+  {
+    "id": 2510585645,
+    "title": "Full-Stack AI Developer (m/w/d)",
+    "organization": "SCAILE TECHNOLOGIES GmbH",
+    "organization_logo": "https://cdn.join.com/689f057be86ba10008c8b9ce/scaile-technologies-gmb-h-logo-m.png",
+    "url": "https://join.com/companies/scailetech/17027232-full-stack-ai-developer-m-w-d",
+    "date_posted": "2026-12-09T15:19:21.576",
+    "date_created": "2026-12-09T16:33:29.933531",
+    "locations_derived": [
+      "Munich, Brandenburg, Germany",
+      "Munich, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Brandenburg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Typescript",
+      "SQL",
+      "MongoDB",
+      "Docker",
+      "Full-stack development"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "TypeScript",
+      "MongoDB",
+      "Docker"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2510494911,
+    "title": "Senior Full Stack AI Engineer",
+    "organization": "Ant-Tech",
+    "organization_logo": "https://cdn.join.com/685d2a62436ff9000831c1dc/ant-tech-logo-m.png",
+    "url": "https://join.com/companies/ant-tech/17027106-senior-full-stack-ai-engineer",
+    "date_posted": "2026-12-09T14:45:36.657",
+    "date_created": "2026-12-09T15:32:36.43032",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_salary_currency": "USD",
+    "ai_salary_min_value": 140000,
+    "ai_salary_max_value": 212000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Rust",
+      "AWS"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 140000,
+        "maxValue": 212000,
+        "unitText": "YEAR"
+      }
+    },
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Rust",
+      "JavaScript",
+      "TypeScript",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "Vector Databases",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "CI/CD"
     ]
   },
   {
@@ -609,6 +3161,166 @@
       "ETL Pipelines",
       "Data Pipeline Orchestration",
       "Prefect"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "NumPy",
+      "Machine Learning",
+      "AI Agents",
+      "ETL",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ]
+  },
+  {
+    "id": 2517359058,
+    "title": "Datenanalyst:in für Verteilungsanalysen und Haushaltspolitik (m/w/d)",
+    "organization": "Zukunft KlimaSozial ZKS gGmbH",
+    "url": "https://join.com/companies/zukunft-klimasozialde/17026802-datenanalyst-in-fuer-verteilungsanalysen-und-haushaltspolitik-m-w-d",
+    "date_posted": "2026-12-09T13:52:44.458",
+    "date_created": "2026-12-14T01:31:54.02906",
+    "locations_derived": [
+      "Berlin, Berlin, Germany",
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data analysis",
+      "Microdata processing",
+      "SOEP",
+      "EVS",
+      "EU-SILC",
+      "Microsimulation models"
+    ],
+    "german": "required",
+    "tech": [
+      "Statistics",
+      "R"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2510329792,
+    "title": "Machine Learning Engineer (All genders)",
+    "organization": "STARK",
+    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5024825101",
+    "date_posted": "2026-12-09T12:30:00",
+    "date_created": "2026-12-09T13:33:22.179229",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "SQL",
+      "Data Engineering",
+      "Machine Learning",
+      "Scikit-Learn",
+      "PyTorch"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scikit-learn",
+      "PyTorch",
+      "Machine Learning",
+      "Time Series",
+      "Anomaly Detection",
+      "A/B Testing",
+      "Statistics",
+      "dbt",
+      "Airflow",
+      "AWS",
+      "Azure",
+      "GCP",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510223951,
+    "title": "Senior Computer Vision Engineer (All genders)",
+    "organization": "STARK",
+    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5073348101",
+    "date_posted": "2026-12-09T11:35:32",
+    "date_created": "2026-12-09T12:29:49.760749",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Computer Vision",
+      "Modern C++",
+      "Python",
+      "Real-Time Systems",
+      "Object Detection",
+      "Multi-Object Tracking"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "OpenCV",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Linux"
     ]
   },
   {
@@ -649,6 +3361,72 @@
       "Data Analytics",
       "Artificial Intelligence",
       "Simulation"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "JavaScript",
+      "Machine Learning",
+      "Forecasting",
+      "Statistics",
+      "Data Modeling",
+      "Docker",
+      "CI/CD",
+      "Git",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510114868,
+    "title": "Senior Data Engineer (m/w/d) – Simulation, Manufacturing & KI",
+    "organization": "iFAKT GmbH",
+    "url": "https://ifaktgmbh.recruitee.com/o/senior-data-engineer-mwd-simulation-manufacturing-ki",
+    "date_posted": "2026-12-09T10:37:32",
+    "date_created": "2026-12-09T11:18:45.879283",
+    "locations_derived": [
+      "Hofstetten, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Hofstetten"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "Data Science",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Data Analytics",
+      "Simulation"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "JavaScript",
+      "Machine Learning",
+      "Forecasting",
+      "Statistics",
+      "Data Modeling",
+      "Docker",
+      "CI/CD",
+      "Git",
+      "MLOps"
     ]
   },
   {
@@ -687,6 +3465,830 @@
       "BigQuery",
       "Data modeling",
       "Recommendation algorithms"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "A/B Testing",
+      "BigQuery",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": 2510053739,
+    "title": "Copy of Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP IT Business Systeme",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166166415-copy-of-machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-ha-dr-m-f-d-",
+    "date_posted": "2026-12-09T10:02:21.468",
+    "date_created": "2026-12-09T10:27:27.763651",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Golang",
+      "Python",
+      "Kubernetes",
+      "CI/CD",
+      "AI Agent Frameworks",
+      "Microservices"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510053740,
+    "title": "Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP IT Business Systeme",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166163399-machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-ha-dr-m-f-d-",
+    "date_posted": "2026-12-09T09:57:24.592",
+    "date_created": "2026-12-09T10:27:27.778749",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Full-time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Golang",
+      "Python",
+      "Kubernetes",
+      "Cloud-native backend services",
+      "CI/CD pipelines",
+      "AI agent frameworks"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510018389,
+    "title": "Senior Analytics Engineer (m/f/d)",
+    "organization": "Thermondo GmbH",
+    "organization_logo": "https://assets.cdn.personio.de/logos/414/social/b35431e2847c095e166468e602200316.png",
+    "url": "https://thermondo.jobs.personio.de/job/1922249",
+    "date_posted": "2026-12-09T09:55:27.199",
+    "date_created": "2026-12-09T09:55:27.267965",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "personio",
+    "source_type": "ats",
+    "employment_type": [
+      "Festanstellung"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Python",
+      "SQL",
+      "BigQuery",
+      "Dataflow",
+      "Pub/Sub",
+      "Data modeling"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "BigQuery",
+      "Data Modeling",
+      "GCP",
+      "Tableau",
+      "Power BI",
+      "Looker",
+      "Excel"
+    ]
+  },
+  {
+    "id": 2510053738,
+    "title": "Senior Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP IT Business Systeme",
+    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166162029-senior-machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-ha-dr-m-f-d-",
+    "date_posted": "2026-12-09T09:50:40.156",
+    "date_created": "2026-12-09T10:27:27.748413",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Full-time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Go",
+      "Python",
+      "Kubernetes",
+      "CI/CD",
+      "Microservices",
+      "SAP HANA Cloud"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "an:data-scientist-berlin-183085",
+    "title": "Data Scientist",
+    "organization": "Melotech",
+    "url": "https://www.arbeitnow.com/jobs/companies/melotech/data-scientist-berlin-183085",
+    "date_posted": "2026-12-09T09:40:09",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "LLM",
+      "AI Agents",
+      "Forecasting",
+      "A/B Testing",
+      "Statistics",
+      "AWS",
+      "Tableau"
+    ]
+  },
+  {
+    "id": "an:ai-ml-engineer-berlin-155697",
+    "title": "AI/ML Engineer",
+    "organization": "Melotech",
+    "url": "https://www.arbeitnow.com/jobs/companies/melotech/ai-ml-engineer-berlin-155697",
+    "date_posted": "2026-12-09T09:40:09",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Fine-tuning",
+      "Docker",
+      "Kubernetes",
+      "MLOps"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": 2509960160,
+    "title": "Senior Data Scientist (Senior Prozess- und Qualitätsmanager:in) m/w/d  – AI Evaluation & Analytics",
+    "organization": "Vattenfall",
+    "url": "https://jobs.smartrecruiters.com/Vattenfall/744000166156969-senior-data-scientist-senior-prozess-und-qualitatsmanager-in-m-w-d-ai-evaluation-analytics-",
+    "date_posted": "2026-12-09T09:23:10.172",
+    "date_created": "2026-12-09T09:25:16.534511",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Hamburg, Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME",
+      "PART_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data Science",
+      "Machine Learning",
+      "Generative AI",
+      "Python",
+      "SQL",
+      "Statistical methods"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "RAG",
+      "AI Agents",
+      "Prompt Engineering",
+      "A/B Testing",
+      "Statistics",
+      "CI/CD",
+      "LLM",
+      "Data Modeling",
+      "Azure",
+      "Databricks"
+    ]
+  },
+  {
+    "id": "ba:13635-47d7b2f5_JB5317610-S",
+    "title": "Senior Marketing Data Analyst (all genders) (m/w/d)",
+    "organization": "denkwerk GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-47d7b2f5_JB5317610-S",
+    "date_posted": "2026-12-09T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Cologne, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Cologne"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "A/B Testing",
+      "BigQuery",
+      "R"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:13635-234ba435_JB5308402-S",
+    "title": "Data Scientist für die Energiewende (m/w/d)*",
+    "organization": "Scalian Germany AG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-234ba435_JB5308402-S",
+    "date_posted": "2026-12-09T00:00:00",
+    "locations_derived": [
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Hamburg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Docker"
+    ]
+  },
+  {
+    "id": "ba:12688-REG-47488-RJA-S",
+    "title": "KI-Entwickler / AI Developer (m/w/d) - Generative AI, Python & Azure",
+    "organization": "BGV Badische Versicherungen",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-47488-RJA-S",
+    "date_posted": "2026-12-09T00:00:00",
+    "locations_derived": [
+      "Karlsruhe, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Karlsruhe"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "LLM",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "Azure",
+      "Docker",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "ba:12336-a26f1128j0457704-S",
+    "title": "Senior Data Engineer (w/m/d)",
+    "organization": "TÜV SÜD AG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f1128j0457704-S",
+    "date_posted": "2026-12-09T00:00:00",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "tech": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "Snowflake",
+      "ETL",
+      "Data Warehousing"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": 2510513042,
+    "title": "AI & Data Science Analyst (all genders)",
+    "organization": "Accenture",
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Berlin-Hallesches-Ufer-40/AI---Data-Science-Analyst--all-genders-_R00314449",
+    "date_posted": "2026-12-09T00:00:00",
+    "date_created": "2026-12-09T15:42:20.094955",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Helsinki, Uusimaa, Finland",
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "Munich",
+      "Helsinki"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "Uusimaa"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany",
+      "Finland"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data Science",
+      "Machine Learning",
+      "Deep Learning",
+      "Reinforcement Learning",
+      "Generative AI",
+      "Python"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "Reinforcement Learning",
+      "Spark",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Tableau",
+      "Power BI",
+      "Qlik",
+      "LLM"
+    ]
+  },
+  {
+    "id": 2510131520,
+    "title": "Copy of Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP Careers",
+    "organization_logo": "https://sap-careers-cdn.happydance.website/media/3mpect41/sap-logo.svg",
+    "url": "https://jobs.sap.com/de/stellen/744000166166415/copy-of-machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-hadr-mfd/",
+    "date_posted": "2026-12-09T00:00:00",
+    "date_created": "2026-12-09T11:34:25.349901",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Golang",
+      "Python",
+      "Kubernetes",
+      "CI/CD",
+      "Microservices",
+      "AI agent frameworks"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510060041,
+    "title": "Senior Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP Careers",
+    "organization_logo": "https://sap-careers-cdn.happydance.website/media/3mpect41/sap-logo.svg",
+    "url": "https://jobs.sap.com/en/jobs/744000166162029/senior-machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-hadr-mfd/",
+    "date_posted": "2026-12-09T00:00:00",
+    "date_created": "2026-12-09T10:36:34.244637",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Golang",
+      "Python",
+      "Kubernetes",
+      "CI/CD",
+      "Cloud-native backend services",
+      "AI agent frameworks"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2510060039,
+    "title": "Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "organization": "SAP Careers",
+    "organization_logo": "https://sap-careers-cdn.happydance.website/media/3mpect41/sap-logo.svg",
+    "url": "https://jobs.sap.com/en/jobs/744000166163399/machine-learning-engineering-specialist-for-hana-cloud-provisioning-and-hadr-mfd/",
+    "date_posted": "2026-12-09T00:00:00",
+    "date_created": "2026-12-09T10:36:34.237152",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Go",
+      "Python",
+      "Kubernetes",
+      "Cloud-Native Backend Services",
+      "API Development",
+      "AI Agent Frameworks"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Go",
+      "Machine Learning",
+      "AI Agents",
+      "Kubernetes",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2508775344,
+    "title": "Senior Data Engineer (m/f/d)",
+    "organization": "talentsconnect operations GmbH",
+    "organization_logo": "https://assets.cdn.personio.de/build/client/img/logo-personio-wordmark.png",
+    "url": "https://talentsconnect.jobs.personio.com/job/2926744",
+    "date_posted": "2026-12-08T20:55:01.622",
+    "date_created": "2026-12-08T20:55:01.688737",
+    "locations_derived": [
+      "Cologne, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Cologne"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "personio",
+    "source_type": "ats",
+    "employment_type": [
+      "Festanstellung"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data Engineering",
+      "PostgreSQL",
+      "AWS",
+      "Dbt",
+      "Airflow",
+      "Python"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "LLM",
+      "AI Agents",
+      "dbt",
+      "Airflow",
+      "PostgreSQL",
+      "AWS"
+    ]
+  },
+  {
+    "id": "an:data-engineer-cloud-data-platform-engineer-gescher-267274",
+    "title": "Data Engineer / Cloud Data Platform Engineer (m/w/d)",
+    "organization": "group24 AG",
+    "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/data-engineer-cloud-data-platform-engineer-gescher-267274",
+    "date_posted": "2026-12-08T17:00:54",
+    "locations_derived": [
+      "Gescher, Germany"
+    ],
+    "cities_derived": [
+      "Gescher"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "BigQuery",
+      "dbt",
+      "Airflow",
+      "Data Warehousing",
+      "Data Modeling",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ]
+  },
+  {
+    "id": 2508398398,
+    "title": "Senior Data Analyst - Product Analytics (m/f/d)",
+    "organization": "AutoScout24",
+    "url": "https://job-boards.greenhouse.io/autoscout24/jobs/8228559003",
+    "date_posted": "2026-12-08T16:25:35",
+    "date_created": "2026-12-08T17:22:26.650411",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Germany",
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany",
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Product Analytics",
+      "SQL",
+      "Python",
+      "Statistical Analysis",
+      "A/B Testing",
+      "KPI Definition"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "A/B Testing",
+      "Statistics",
+      "dbt",
+      "Tableau",
+      "Data Modeling"
+    ],
+    "also_on": [
+      "arbeitnow"
     ]
   },
   {
@@ -732,6 +4334,630 @@
       "LLMs",
       "Legal tech",
       "Commercial contracts"
+    ],
+    "german": "required",
+    "tech": [
+      "LLM",
+      "Git",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "id": 2507845971,
+    "title": "KI-Entwickler (m/w/d) für Generative KI und Prozess-Automatisierung",
+    "organization": "Dreßler Bau GmbH",
+    "organization_logo": "https://careers.recruiteecdn.com/image/upload/production/images/BzqR/ZwpZG9MLB4sP.jpeg",
+    "url": "https://dresslerbau.recruitee.com/o/ki-entwickler-mwd-fur-generative-ki-und-prozess-automatisierung",
+    "date_posted": "2026-12-08T10:16:54",
+    "date_created": "2026-12-08T10:19:03.187219",
+    "locations_derived": [
+      "Aschaffenburg, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Aschaffenburg"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "recruitee",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Artificial Intelligence",
+      "Generative AI",
+      "Large Language Models",
+      "RAG",
+      "Prompt Engineering",
+      "Python"
+    ],
+    "german": "required",
+    "tech": [
+      "LLM",
+      "RAG",
+      "Prompt Engineering",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "id": "an:senior-generative-ai-engineer-munich-7125",
+    "title": "Senior Generative AI Engineer (m/w/d)",
+    "organization": "Alexander Thamm GmbH",
+    "url": "https://www.arbeitnow.com/jobs/companies/alexander-thamm-gmbh/senior-generative-ai-engineer-munich-7125",
+    "date_posted": "2026-12-08T10:00:50",
+    "locations_derived": [
+      "Munich, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Python",
+      "Hugging Face",
+      "NLP",
+      "LLM",
+      "Fine-tuning",
+      "Prompt Engineering",
+      "AWS",
+      "Azure"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": 2507796249,
+    "title": "Associate Computer Vision Engineer (All genders)",
+    "organization": "STARK",
+    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5072125101",
+    "date_posted": "2026-12-08T09:32:36",
+    "date_created": "2026-12-08T09:36:51.770485",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "0-2",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Computer Vision",
+      "Python",
+      "C++",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "TensorFlow",
+      "OpenCV",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Linux"
+    ]
+  },
+  {
+    "id": "an:data-engineer-berlin-458113",
+    "title": "Data Engineer (m/f/d)",
+    "organization": "Zoi",
+    "url": "https://www.arbeitnow.com/jobs/companies/zoi/data-engineer-berlin-458113",
+    "date_posted": "2026-12-08T09:31:11",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "plus",
+    "tech": [
+      "SQL",
+      "BigQuery",
+      "Data Warehousing",
+      "Data Modeling",
+      "GCP"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": 2508694569,
+    "title": "Senior Marketing Analytics Engineer (d/m/f)",
+    "organization": "ImmoScout24",
+    "url": "https://www.immobilienscout24.de/unternehmen/karriere/jobs/8420649?gh_jid=8420649",
+    "date_posted": "2026-12-08T09:07:36",
+    "date_created": "2026-12-08T20:03:15.084257",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "greenhouse",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": true,
+    "ai_key_skills": [
+      "Analytics engineering",
+      "SQL",
+      "Data modelling",
+      "Digital marketing",
+      "Google Ads",
+      "Automation"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "SQL",
+      "Airflow",
+      "Data Modeling",
+      "Tableau"
+    ]
+  },
+  {
+    "id": "ba:20426-2394447-S",
+    "title": "Logistics Process & Data Analyst  (m/w/d)",
+    "organization": "Mitsubishi Electric Europe B.V.",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20426-2394447-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Ratingen, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Ratingen"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "required",
+    "tech": [
+      "Power BI",
+      "Excel"
+    ]
+  },
+  {
+    "id": "ba:18989-989000766-S",
+    "title": "Data Engineer (w/m/d)",
+    "organization": "PricewaterhouseCoopers GmbH WPG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-989000766-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Stuttgart, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Stuttgart"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Java",
+      "Spark",
+      "Databricks",
+      "ETL",
+      "Data Warehousing",
+      "Data Modeling",
+      "Azure",
+      "Git",
+      "Power BI"
+    ]
+  },
+  {
+    "id": "ba:15412-109552X357891-S",
+    "title": "Business Data Analyst Sales (m/w/d)",
+    "organization": "Fresenius SE & Co. KG aA",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15412-109552X357891-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Bad Homburg vor der Höhe, Hesse, Germany"
+    ],
+    "cities_derived": [
+      "Bad Homburg vor der Höhe"
+    ],
+    "regions_derived": [
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Excel"
+    ]
+  },
+  {
+    "id": "ba:13644-315720-S",
+    "title": "AI Engineer Plattform, Security & Enablement (m/w/d)",
+    "organization": "Wibu-Systems",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315720-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Karlsruhe, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Karlsruhe"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "LLM",
+      "RAG",
+      "LangGraph",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": "ba:13635-c4432759_JB5311946-S",
+    "title": "(Senior) Data Engineer (w/m/d)",
+    "organization": "FTAPI",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-c4432759_JB5311946-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "LLM",
+      "Databricks",
+      "Snowflake",
+      "BigQuery",
+      "dbt",
+      "Airflow",
+      "CI/CD",
+      "Git",
+      "Streamlit"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:13635-ad3d00c8_JB5308501-S",
+    "title": "Senior Data Engineer (m/w/d)",
+    "organization": "Alexander Thamm GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ad3d00c8_JB5308501-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Berlingen, Rhineland-Palatinate, Germany",
+      "Essenbach, Bavaria, Germany",
+      "Frankfurt, Hesse, Germany",
+      "Leipzig, Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Munich",
+      "Frankfurt",
+      "Essenbach",
+      "Nuremberg",
+      "Berlingen",
+      "Leipzig"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "Hesse",
+      "Bavaria",
+      "Bavaria",
+      "Rhineland-Palatinate",
+      "Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Scala",
+      "Java",
+      "Statistics",
+      "Databricks",
+      "Snowflake",
+      "Data Modeling",
+      "PostgreSQL",
+      "MySQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "CI/CD",
+      "Git"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:13635-9c031859_JB5316473-S",
+    "title": "Softwareentwickler:in Machine-/ Deep-Learning (Home  (m/w/d)",
+    "organization": "zollsoft GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-9c031859_JB5316473-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Berlin, Germany",
+      "Hamburg, Germany",
+      "Hessen bei Halberstadt, Saxony-Anhalt, Germany",
+      "Jena, Thuringia, Germany"
+    ],
+    "cities_derived": [
+      "Berlin",
+      "Hessen bei Halberstadt",
+      "Hamburg",
+      "Jena"
+    ],
+    "regions_derived": [
+      "Saxony-Anhalt",
+      "Thuringia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Bash",
+      "Julia",
+      "Scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Linux"
+    ]
+  },
+  {
+    "id": "ba:13635-31eebcaf_JB5308336-S",
+    "title": "(Senior) Data Analyst (m/w/d) Datenanalyse, Auswertung & Weiterentwicklung",
+    "organization": "Culligan Deutschland GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-31eebcaf_JB5308336-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Neuss, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Neuss"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Data Modeling",
+      "Power BI"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:13106-501264570-S",
+    "title": "Senior Data Engineer (m/w/d) – Diagnostics Big Data & Cloud",
+    "organization": "Roche Diagnostics GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13106-501264570-S",
+    "date_posted": "2026-12-08T00:00:00",
+    "locations_derived": [
+      "Penzberg, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Penzberg"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Redshift",
+      "Data Warehousing",
+      "AWS"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": 2508238261,
+    "title": "(Senior) AI Engineer – Agentic Systems (m/f/d)",
+    "organization": "evoila",
+    "url": "https://evoila.wd3.myworkdayjobs.com/evoilajobs/job/Mainz/XMLNAME--Senior--AI-Engineer---Agentic-Systems--m-f-d-_JR100391",
+    "date_posted": "2026-12-08T00:00:00",
+    "date_created": "2026-12-08T15:46:21.590779",
+    "locations_derived": [
+      "Mainz, Rhineland-Palatinate, Germany"
+    ],
+    "cities_derived": [
+      "Mainz"
+    ],
+    "regions_derived": [
+      "Rhineland-Palatinate"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Agentic AI",
+      "Multi-Agent Systems",
+      "Python",
+      "Software Engineering",
+      "LangGraph",
+      "CrewAI"
+    ],
+    "german": "required",
+    "tech": [
+      "Machine Learning",
+      "NLP",
+      "AI Agents",
+      "LangGraph",
+      "Fine-tuning",
+      "MLflow",
+      "Python"
+    ]
+  },
+  {
+    "id": 2508127139,
+    "title": "Produktverantwortlicher (m/w/d) AI Developer Experience und Enablement",
+    "organization": "SIGNAL IDUNA",
+    "url": "https://jobs.signal-iduna.de/SIGNALIDUNA/job/Dortmund-oder-Hamburg-Produktverantwortlicher-%28mwd%29-AI-Developer-Experience-und-Enablement-44139/1464271433/",
+    "date_posted": "2026-12-08T00:00:00",
+    "date_created": "2026-12-08T14:29:45.279847",
+    "locations_derived": [
+      "Dortmund, North Rhine-Westphalia, Germany",
+      "Hamburg, Germany"
+    ],
+    "cities_derived": [
+      "Dortmund"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Agile Product Management",
+      "Product Roadmapping",
+      "AI Software Development",
+      "AI Engineering Tools",
+      "Google Antigravity",
+      "Large Language Models"
+    ],
+    "german": "required",
+    "tech": [
+      "LLM",
+      "GCP"
+    ],
+    "also_on": [
+      "arbeitsagentur"
     ]
   },
   {
@@ -776,6 +5002,16 @@
       "Cloud-native",
       "Platform engineering",
       "Agentic coding"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "TypeScript",
+      "AI Agents",
+      "AWS",
+      "CI/CD",
+      "GitHub Actions",
+      "LLM"
     ]
   },
   {
@@ -813,6 +5049,319 @@
       "Airflow",
       "AWS",
       "Data Modeling"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Spark",
+      "Redshift",
+      "Airflow",
+      "Hadoop",
+      "ETL",
+      "Data Modeling",
+      "AWS",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "id": 2507236904,
+    "title": "Senior Deep Learning Performance Engineer - Training at Scale",
+    "organization": "NVIDIA",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Senior-Deep-Learning-Performance-Engineer---Training-at-Scale_JR2031111",
+    "date_posted": "2026-12-08T00:00:00",
+    "date_created": "2026-12-08T00:45:11.345552",
+    "locations_derived": [
+      "Germany",
+      "Netherlands",
+      "Warsaw, Masovian Voivodeship, Poland"
+    ],
+    "cities_derived": [
+      "Warsaw"
+    ],
+    "regions_derived": [
+      "Masovian Voivodeship"
+    ],
+    "countries_derived": [
+      "Netherlands",
+      "Germany",
+      "Poland"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_salary_currency": "PLN",
+    "ai_salary_min_value": 303750,
+    "ai_salary_max_value": 702000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "10+",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Deep Learning",
+      "Performance Analysis",
+      "GPU Architecture",
+      "Python",
+      "PyTorch",
+      "JAX"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "JAX",
+      "Deep Learning",
+      "NLP",
+      "LLM",
+      "Docker",
+      "MLOps",
+      "Linux",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": 2506692015,
+    "title": "Data Engineer",
+    "organization": "Booz Allen Hamilton",
+    "url": "https://careers.boozallen.com/careers/JobDetail/134041",
+    "date_posted": "2026-12-07T18:33:15.623",
+    "date_created": "2026-12-07T18:33:26.730766",
+    "locations_derived": [
+      "Stuttgart, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Stuttgart"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "avature",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_salary_currency": "USD",
+    "ai_salary_min_value": 77500,
+    "ai_salary_max_value": 176000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Data engineering",
+      "Generative AI",
+      "Agentic AI",
+      "Data collection",
+      "Data ingestion",
+      "Data modeling"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Java",
+      "Machine Learning",
+      "LLM",
+      "AI Agents",
+      "Optimization",
+      "ETL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Data Modeling",
+      "Data Warehousing"
+    ],
+    "also_on": [
+      "workday"
+    ]
+  },
+  {
+    "id": "an:data-scientist-ml-engineer-predictive-analytics-agentic-ai-dusseldorf-211117",
+    "title": "Data Scientist & ML Engineer - Predictive Analytics & Agentic AI",
+    "organization": "Intersnack IT KG",
+    "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-scientist-ml-engineer-predictive-analytics-agentic-ai-dusseldorf-211117",
+    "date_posted": "2026-12-07T18:31:29",
+    "locations_derived": [
+      "Düsseldorf, Nordrhein-Westfalen, Germany"
+    ],
+    "cities_derived": [
+      "Düsseldorf"
+    ],
+    "regions_derived": [
+      "Nordrhein-Westfalen"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "NLP",
+      "LLM",
+      "AI Agents",
+      "Fine-tuning",
+      "Prompt Engineering",
+      "Forecasting",
+      "Statistics",
+      "AWS",
+      "Azure",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "an:data-engineer-ai-pipelines-dataops-dusseldorf-56174",
+    "title": "Data Engineer - AI Pipelines & DataOps",
+    "organization": "Intersnack IT KG",
+    "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174",
+    "date_posted": "2026-12-07T18:31:29",
+    "locations_derived": [
+      "Düsseldorf, Nordrhein-Westfalen, Germany"
+    ],
+    "cities_derived": [
+      "Düsseldorf"
+    ],
+    "regions_derived": [
+      "Nordrhein-Westfalen"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Machine Learning",
+      "Time Series",
+      "Spark",
+      "Databricks",
+      "dbt",
+      "Kafka",
+      "Data Modeling",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS",
+      "Azure",
+      "Terraform",
+      "CI/CD",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "an:ai-engineer-analytics-end-user-insights-dusseldorf-484424",
+    "title": "AI Engineer - Analytics & End-User Insights",
+    "organization": "Intersnack IT KG",
+    "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/ai-engineer-analytics-end-user-insights-dusseldorf-484424",
+    "date_posted": "2026-12-07T18:31:29",
+    "locations_derived": [
+      "Düsseldorf, Nordrhein-Westfalen, Germany"
+    ],
+    "cities_derived": [
+      "Düsseldorf"
+    ],
+    "regions_derived": [
+      "Nordrhein-Westfalen"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitnow",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "SQL",
+      "LLM",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "Vector Databases",
+      "Prompt Engineering",
+      "dbt",
+      "Data Modeling",
+      "AWS",
+      "Azure",
+      "Power BI",
+      "Qlik"
+    ]
+  },
+  {
+    "id": 2517330790,
+    "title": "(Senior) Data Engineer (m/w/d)",
+    "organization": "USU GmbH",
+    "url": "https://usu.careers.hibob.com/jobs/c677c53b-6e89-4c9b-bf29-3e8aec0041fc",
+    "date_posted": "2026-12-07T16:33:16.015189",
+    "date_created": "2026-12-14T00:31:28.227144",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "hibob",
+    "source_type": "ats",
+    "employment_type": [
+      "Employee"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "SQL",
+      "Python",
+      "ETL/ELT pipelines",
+      "Data modeling",
+      "Snowflake",
+      "BigQuery"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "dbt",
+      "Airflow",
+      "Kafka",
+      "ETL",
+      "Data Warehousing",
+      "Data Modeling",
+      "AWS",
+      "Azure",
+      "GCP",
+      "CI/CD"
     ]
   },
   {
@@ -854,6 +5403,22 @@
       "Microsoft Fabric",
       "Azure",
       "Machine Learning"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Forecasting",
+      "Anomaly Detection",
+      "Statistics",
+      "Databricks",
+      "ETL",
+      "Data Modeling",
+      "Azure",
+      "Terraform",
+      "CI/CD",
+      "Git",
+      "MLOps"
     ]
   },
   {
@@ -894,6 +5459,16 @@
       "Large Language Models",
       "Agentic AI",
       "AI Agents"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "Git"
     ]
   },
   {
@@ -934,7 +5509,561 @@
       "LLM Application Development",
       "Kubernetes",
       "Containerization"
+    ],
+    "german": "required",
+    "tech": [
+      "RAG",
+      "AI Agents",
+      "Kubernetes"
     ]
+  },
+  {
+    "id": 2506485766,
+    "title": "Senior Forward Deployed AI Engineer (m/w/d)",
+    "organization": "Sopra Steria",
+    "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165789979-senior-forward-deployed-ai-engineer-m-w-d-",
+    "date_posted": "2026-12-07T15:58:05.799",
+    "date_created": "2026-12-07T16:01:33.989329",
+    "locations_derived": [
+      "Hanover, Lower Saxony, Germany"
+    ],
+    "cities_derived": [
+      "Hanover"
+    ],
+    "regions_derived": [
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "smartrecruiters",
+    "source_type": "ats",
+    "employment_type": [
+      "Vollzeit"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "AI Engineering",
+      "Software Engineering",
+      "Platform Engineering",
+      "Cloud Engineering",
+      "DevOps",
+      "Kubernetes"
+    ],
+    "german": "required",
+    "tech": [
+      "RAG",
+      "AI Agents",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": 2506253050,
+    "title": "SENIOR AI ENGINEER (FULL-STACK) (m/f/d)",
+    "organization": "CHAPTR GmbH",
+    "url": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+    "date_posted": "2026-12-07T12:20:49.072",
+    "date_created": "2026-12-07T12:41:02.563607",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "softgarden",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote Solely",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Artificial Intelligence",
+      "Full-Stack Development",
+      "React",
+      "TypeScript",
+      "Python",
+      "Google Cloud"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 0,
+        "maxValue": 0,
+        "unitText": "MONTH"
+      }
+    },
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "TypeScript",
+      "LLM",
+      "AI Agents",
+      "BigQuery",
+      "Elasticsearch",
+      "GCP",
+      "Terraform",
+      "CI/CD",
+      "GitHub Actions",
+      "MLOps"
+    ]
+  },
+  {
+    "id": 2511066605,
+    "title": "Senior Data Scientist – Multimodal Clinical Data & Modeling (m/f/d)",
+    "organization": "AIPTO TechBio",
+    "url": "https://join.com/companies/aiptobiocom/17019006-senior-data-scientist-multimodal-clinical-data-and-modeling-m-f-d",
+    "date_posted": "2026-12-07T08:23:28.153",
+    "date_created": "2026-12-09T21:31:36.021321",
+    "locations_derived": [
+      "Heidelberg, Baden-Württemberg, Germany",
+      "Heidelberg, Germany"
+    ],
+    "cities_derived": [
+      "Heidelberg"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Bioinformatics",
+      "Computational biology",
+      "Data pipelines",
+      "Predictive modeling",
+      "Python",
+      "Multi-omics"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Deep Learning",
+      "AI Agents",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": "ba:21146-2393754-S",
+    "title": "Data Analyst (m/w/d) - Product Analytics & Tracking",
+    "organization": "JobRad GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21146-2393754-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Freiburg im Breisgau, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Freiburg im Breisgau"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Snowflake",
+      "Power BI"
+    ]
+  },
+  {
+    "id": "ba:16604-978845-008-S",
+    "title": "IT System Specialist – AI Platform und MLOps Engineer (m/w/d)",
+    "organization": "TKMS GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-978845-008-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Kiel, Schleswig-Holstein, Germany"
+    ],
+    "cities_derived": [
+      "Kiel"
+    ],
+    "regions_derived": [
+      "Schleswig-Holstein"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "TensorFlow",
+      "CI/CD",
+      "MLflow",
+      "Kubeflow",
+      "MLOps"
+    ]
+  },
+  {
+    "id": "ba:13635-bc13d5da_JB5305633-S",
+    "title": "Senior AI Engineer (m/w/d)",
+    "organization": "adorsys GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-bc13d5da_JB5305633-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Nuremberg, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Nuremberg"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "NLP",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "LangChain",
+      "LangGraph",
+      "Fine-tuning",
+      "ETL",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "MLflow",
+      "MLOps"
+    ],
+    "exp_hint": "2-5"
+  },
+  {
+    "id": "ba:13635-7ed28fcc_JB5305648-S",
+    "title": "Senior Professional Data-Engineer (m/w/d)",
+    "organization": "adorsys GmbH & Co. KG",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7ed28fcc_JB5305648-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Nuremberg, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Nuremberg"
+    ],
+    "regions_derived": [
+      "Bavaria"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "dbt",
+      "Kafka",
+      "ETL",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:12908-065475169-S",
+    "title": "AI Engineer (C++/Java) (m/f/d)",
+    "organization": "Advantest Europe GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065475169-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Duisburg, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Duisburg"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "german": "plus",
+    "tech": [
+      "Python",
+      "Java",
+      "C++",
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "LangChain",
+      "Vector Databases",
+      "Prompt Engineering",
+      "Anomaly Detection",
+      "MLOps",
+      "Linux"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:12117-YF-54881-YF-S",
+    "title": "Senior Data Engineer (m/w/d)",
+    "organization": "HyPlus Solutions GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54881-YF-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Ratingen, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Ratingen",
+      "Frankfurt"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Hesse"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Java",
+      "Spark",
+      "Databricks",
+      "Snowflake",
+      "dbt",
+      "Airflow",
+      "Kafka",
+      "Data Warehousing",
+      "Data Modeling",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Git",
+      "Tableau",
+      "Power BI",
+      "Qlik"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:12117-YF-54879-YF-S",
+    "title": "Senior Data Scientist (m/w/d)",
+    "organization": "HyPlus Solutions GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54879-YF-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Frankfurt, Hesse, Germany",
+      "Ratingen, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Frankfurt",
+      "Ratingen"
+    ],
+    "regions_derived": [
+      "Hesse",
+      "North Rhine-Westphalia"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "PyTorch",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "Forecasting",
+      "Statistics",
+      "Bayesian Methods",
+      "Databricks",
+      "AWS",
+      "Azure",
+      "GCP",
+      "CI/CD",
+      "Git"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:12117-YF-54878-YF-S",
+    "title": "Senior AI Engineer (m/w/d) - Agentic & Applied AI",
+    "organization": "HyPlus Solutions GmbH",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-54878-YF-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Brunswick, Lower Saxony, Germany",
+      "Frankfurt, Hesse, Germany",
+      "Ratingen, North Rhine-Westphalia, Germany"
+    ],
+    "cities_derived": [
+      "Ratingen",
+      "Frankfurt",
+      "Brunswick"
+    ],
+    "regions_derived": [
+      "North Rhine-Westphalia",
+      "Hesse",
+      "Lower Saxony"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "required",
+    "tech": [
+      "SQL",
+      "Computer Vision",
+      "AI Agents",
+      "Fine-tuning",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Git",
+      "MLOps"
+    ],
+    "exp_hint": "5-10"
+  },
+  {
+    "id": "ba:10001-1004123299-S",
+    "title": "Senior Machine Learning Engineer (f/m/d)",
+    "organization": "1 & 1 Mail & Media Applications SE",
+    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004123299-S",
+    "date_posted": "2026-12-07T00:00:00",
+    "locations_derived": [
+      "Karlsruhe, Baden-Württemberg, Germany",
+      "Munich, Bavaria, Germany"
+    ],
+    "cities_derived": [
+      "Munich",
+      "Karlsruhe"
+    ],
+    "regions_derived": [
+      "Bavaria",
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "arbeitsagentur",
+    "source_type": "jobboard",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Java",
+      "Scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "LLM",
+      "AI Agents",
+      "Fine-tuning",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "MLflow",
+      "MLOps",
+      "Linux",
+      "Grafana"
+    ],
+    "exp_hint": "5-10"
   },
   {
     "id": 2508402660,
@@ -970,6 +6099,17 @@
       "Machine Learning",
       "Classification",
       "Ranking"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "JAX",
+      "Machine Learning",
+      "LLM",
+      "Fine-tuning",
+      "Recommender Systems",
+      "A/B Testing"
     ]
   },
   {
@@ -1006,6 +6146,17 @@
       "Tool Calling",
       "Agent Workflows",
       "Context Management"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "JAX",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "Vector Databases",
+      "Fine-tuning"
     ]
   },
   {
@@ -1044,6 +6195,63 @@
       "Pgvector",
       "AWS",
       "LLM APIs"
+    ],
+    "german": "not_required",
+    "tech": [
+      "Python",
+      "TypeScript",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "Vector Databases",
+      "A/B Testing",
+      "PostgreSQL",
+      "AWS",
+      "GitHub Actions"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2506601162,
+    "title": "Berater:in Künstliche Intelligenz (KI) & Data Science",
+    "organization": "metafinanz Informationssysteme GmbH",
+    "url": "https://careers.metafinanz.de/job/M%C3%BCnchen-Beraterin-K%C3%BCnstliche-Intelligenz-%28KI%29-&-Data-Science/1463964733/",
+    "date_posted": "2026-12-07T00:00:00",
+    "date_created": "2026-12-07T17:35:30.133716",
+    "locations_derived": [
+      "Munich, Brandenburg, Germany"
+    ],
+    "cities_derived": [
+      "Munich"
+    ],
+    "regions_derived": [
+      "Brandenburg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote OK",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Project Management",
+      "Customer Communication",
+      "Requirements Analysis",
+      "Solution Design",
+      "Data Preparation",
+      "Data Analysis"
+    ],
+    "german": "required",
+    "tech": [
+      "Machine Learning"
     ]
   },
   {
@@ -1055,6 +6263,7 @@
     "date_posted": "2026-12-07T00:00:00",
     "date_created": "2026-12-07T14:22:39.034069",
     "locations_derived": [
+      "Munich HQ, Germany",
       "Munich, Bavaria, Germany"
     ],
     "cities_derived": [
@@ -1085,6 +6294,179 @@
       "Image Processing",
       "Python",
       "Scientific Python Stack"
+    ],
+    "german": "not_required",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Statistics"
+    ],
+    "also_on": [
+      "arbeitnow"
+    ]
+  },
+  {
+    "id": 2506358113,
+    "title": "Senior Machine Learning Engineer",
+    "organization": "Takeaway",
+    "organization_logo": "https://assets.phenompeople.com/CareerConnectResources/pp/TAKEGLOBAL/images/job_logo_config-1619425924568.png",
+    "url": "https://careers.justeattakeaway.com/global/en/job/TAKEGLOBALR053708ENGLOBAL/Senior-Machine-Learning-Engineer",
+    "date_posted": "2026-12-07T00:00:00",
+    "date_created": "2026-12-07T14:16:57.653937",
+    "locations_derived": [
+      "Berlin, Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "regions_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "phenompeople",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Python",
+      "Real-Time Data Streaming",
+      "Forecasting",
+      "Logistics Optimization",
+      "Software Engineering"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Airflow",
+      "Flink",
+      "AWS",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "MLflow",
+      "Forecasting"
+    ]
+  },
+  {
+    "id": 2506247193,
+    "title": "Senior Machine Learning Engineer",
+    "organization": "Just Eat Takeaway.com",
+    "url": "https://wd3.myworkdaysite.com/recruiting/takeaway/JET-ECS-R/job/Berlin-Office/Machine-Learning-Engineer_R_053708-1",
+    "date_posted": "2026-12-07T00:00:00",
+    "date_created": "2026-12-07T12:35:57.793438",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "workday",
+    "source_type": "ats",
+    "employment_type": [
+      "Full time"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Python",
+      "Real-Time Data Streaming",
+      "Forecasting",
+      "Logistics Optimization",
+      "Cloud Services"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Airflow",
+      "Flink",
+      "AWS",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "MLflow",
+      "Forecasting"
+    ]
+  },
+  {
+    "id": 2517359060,
+    "title": "AI Engineer / Full-Stack Developer (m/w/d)",
+    "organization": "Tim&Co",
+    "url": "https://join.com/companies/timandcode/17018162-ai-engineer-full-stack-developer-m-w-d",
+    "date_posted": "2026-12-06T15:01:04.951",
+    "date_created": "2026-12-14T01:31:54.035598",
+    "locations_derived": [
+      "Germany"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "join.com",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Remote Solely",
+    "ai_salary_currency": "EUR",
+    "ai_salary_min_value": 65000,
+    "ai_salary_max_value": 85000,
+    "ai_salary_unit_text": "YEAR",
+    "ai_experience_level": "2-5",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "SaaS Development",
+      "REST APIs",
+      "LLM APIs"
+    ],
+    "salary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 65000,
+        "maxValue": 85000,
+        "unitText": "YEAR"
+      }
+    },
+    "german": "required",
+    "tech": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "Git",
+      "REST APIs"
     ]
   },
   {
@@ -1126,6 +6508,57 @@
       "Databricks",
       "Data modeling",
       "Git"
+    ]
+  },
+  {
+    "id": 2517293615,
+    "title": "Senior Data Analyst, Product",
+    "organization": "GetYourGuide",
+    "organization_logo": "https://app.ashbyhq.com/api/images/org-theme-logo/6e3e6e15-95ff-4cec-b37e-7789c6e77516/16d03318-d5a1-4927-b288-b02744a638dd/37d67297-357b-4f1f-b509-1392056811db.png",
+    "url": "https://jobs.ashbyhq.com/getyourguide/12922a16-8d39-4690-bad7-d7dfdf343733",
+    "date_posted": "2026-12-05T00:00:00",
+    "date_created": "2026-12-13T23:21:41.396094",
+    "locations_derived": [
+      "Berlin, Germany"
+    ],
+    "cities_derived": [
+      "Berlin"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "location_type": "TELECOMMUTE",
+    "source": "ashby",
+    "source_type": "ats",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "Hybrid",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "SQL",
+      "Python",
+      "Product experimentation",
+      "AB testing",
+      "Statistical methods",
+      "Causal inference"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "LLM",
+      "A/B Testing",
+      "Statistics",
+      "Causal Inference",
+      "Looker",
+      "Data Modeling"
     ]
   },
   {
@@ -1343,6 +6776,50 @@
     }
   },
   {
+    "id": 2517296236,
+    "title": "Ingenieur für Machine Learning in der Bildverarbeitung (w/m/d)",
+    "organization": "HENSOLDT",
+    "url": "https://jobs.hensoldt.net/job/Oberkochen-Ingenieur-f%C3%BCr-Machine-Learning-in-der-Bildverarbeitung-%28wmd%29-73447/1379727355/",
+    "date_posted": "2026-12-04T00:00:00",
+    "date_created": "2026-12-13T23:33:26.425576",
+    "locations_derived": [
+      "Oberkochen, Baden-Württemberg, Germany"
+    ],
+    "cities_derived": [
+      "Oberkochen"
+    ],
+    "regions_derived": [
+      "Baden-Württemberg"
+    ],
+    "countries_derived": [
+      "Germany"
+    ],
+    "source": "successfactors",
+    "source_type": "ats",
+    "ai_employment_type": [
+      "FULL_TIME"
+    ],
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "German",
+    "ai_visa_sponsorship": false,
+    "ai_key_skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Image Processing",
+      "Algorithm Development",
+      "Data Fusion"
+    ],
+    "german": "required",
+    "tech": [
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Fine-tuning"
+    ]
+  },
+  {
     "id": 2502979159,
     "title": "AI Engineer (m/w/d)",
     "organization": "OHB System AG",
@@ -1426,26 +6903,26 @@
     ]
   },
   {
-    "id": 2508215842,
-    "title": "AI Engineer Financial Services / Banking & Capital Markets (m/w/d)",
-    "organization": "Deloitte GmbH",
-    "organization_logo": "https://d124p54krxhdxb.cloudfront.net/feelgood-at-work-de/image/upload/w_300/v1573168461/deloitte/DEL_PRI_CMYK.png",
-    "url": "https://jobs.deloitte.de/job/D%C3%BCsseldorf-AI-Engineer-Financial-Services-Banking-&-Capital-Markets-%28mwd%29/1274421501/",
-    "date_posted": "2026-12-03T11:50:28",
-    "date_created": "2026-12-08T15:36:20.959784",
+    "id": 2517359107,
+    "title": "Forward Deployed AI Engineer (m/f/d) – Multi-Agent Systems & AI Venture Building",
+    "organization": "advanced engineering GmbH",
+    "organization_logo": "https://cdn.join.com/6afd8eb4f1f8d60008e6d586/advanced-engineering-gmb-h-logo-m.jpg",
+    "url": "https://join.com/companies/aegmbhde/17010611-forward-deployed-ai-engineer-m-f-d-multi-agent-systems-and-ai-venture-building",
+    "date_posted": "2026-12-03T14:05:32.076",
+    "date_created": "2026-12-14T01:31:54.737241",
     "locations_derived": [
-      "Dusseldorf, North Rhine-Westphalia, Germany"
+      "Munich, Bavaria, Germany"
     ],
     "cities_derived": [
-      "Dusseldorf"
+      "Munich"
     ],
     "regions_derived": [
-      "North Rhine-Westphalia"
+      "Bavaria"
     ],
     "countries_derived": [
       "Germany"
     ],
-    "source": "successfactors",
+    "source": "join.com",
     "source_type": "ats",
     "employment_type": [
       "FULL_TIME"
@@ -1453,97 +6930,25 @@
     "ai_employment_type": [
       "FULL_TIME"
     ],
-    "ai_work_arrangement": "Remote OK",
+    "ai_work_arrangement": "On-site",
     "ai_experience_level": "2-5",
-    "ai_job_language": "German",
+    "ai_job_language": "English",
     "ai_visa_sponsorship": false,
     "ai_key_skills": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Natural Language Processing",
-      "Computer Vision",
-      "Predictive Analytics",
-      "Anomaly Detection"
-    ]
-  },
-  {
-    "id": 2512079680,
-    "title": "Data Scientist Pricing (m/w/d)",
-    "organization": "METRO/MAKRO",
-    "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000164995379-data-scientist-pricing-m-w-d-",
-    "date_posted": "2026-12-03T09:57:48.233",
-    "date_created": "2026-12-10T10:03:50.705839",
-    "locations_derived": [
-      "Dusseldorf, North Rhine-Westphalia, Germany"
-    ],
-    "cities_derived": [
-      "Dusseldorf"
-    ],
-    "regions_derived": [
-      "North Rhine-Westphalia"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "smartrecruiters",
-    "source_type": "ats",
-    "employment_type": [
-      "Full-time"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Data Analytics",
-      "SQL",
-      "Google BigQuery",
       "Python",
-      "R",
-      "STATA"
-    ]
-  },
-  {
-    "id": 2499474765,
-    "title": "Data Scientist Pricing (m/w/d)",
-    "organization": "METRO/MAKRO",
-    "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000164995379-data-scientist-pricing-m-w-d-",
-    "date_posted": "2026-12-03T09:57:48.233",
-    "date_created": "2026-12-03T10:01:41.030609",
-    "locations_derived": [
-      "Dresden, Saxony, Germany"
+      "Agentic AI",
+      "LangGraph",
+      "MCP",
+      "RAG",
+      "LLM Evaluation"
     ],
-    "cities_derived": [
-      "Dresden"
-    ],
-    "regions_derived": [
-      "Saxony"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "smartrecruiters",
-    "source_type": "ats",
-    "employment_type": [
-      "Vollzeit"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "0-2",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "SQL",
-      "Google BigQuery",
+    "german": "plus",
+    "tech": [
       "Python",
-      "Data analysis",
-      "Data visualization",
-      "Google Data Studio"
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "LangGraph"
     ]
   },
   {
@@ -1585,6 +6990,25 @@
       "Time-Series Data Pipelines",
       "Apache Iceberg",
       "AWS Glue"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "SQL",
+      "LightGBM",
+      "Time Series",
+      "Forecasting",
+      "Anomaly Detection",
+      "Optimization",
+      "Spark",
+      "Data Warehousing",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Terraform",
+      "CI/CD",
+      "MLflow",
+      "MLOps"
     ]
   },
   {
@@ -1596,14 +7020,9 @@
     "date_created": "2026-12-03T19:46:42.384099",
     "locations_derived": [
       "Evergem, Flanders, Belgium",
-      "Langelsheim, Lower Saxony, Germany",
-      "Marl, North Rhine-Westphalia, Germany",
-      "Rotterdam, South Holland, Netherlands",
-      "Middelburg, Zeeland, Netherlands",
       "France",
       "Italy",
-      "Poland",
-      "United Kingdom"
+      "Langelsheim, Lower Saxony, Germany"
     ],
     "cities_derived": [
       "Middelburg",
@@ -1652,25 +7071,25 @@
     ]
   },
   {
-    "id": 2510642533,
-    "title": "AI Engineer (m/w/d) - Fokus AWS",
-    "organization": "Devoteam",
-    "url": "https://jobs.smartrecruiters.com/Devoteam/744000164839812-ai-engineer-m-w-d-fokus-aws",
-    "date_posted": "2026-12-02T16:34:38.279",
-    "date_created": "2026-12-09T17:03:05.095091",
+    "id": 2506233332,
+    "title": "AI Engineer (C++/Java) (m/f/d)",
+    "organization": "Advantest",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001238749506",
+    "date_posted": "2026-12-02T21:15:21",
+    "date_created": "2026-12-07T12:22:09.21143",
     "locations_derived": [
-      "Frankfurt, Hesse, Germany"
+      "Duisburg, North Rhine-Westphalia, Germany"
     ],
     "cities_derived": [
-      "Frankfurt"
+      "Duisburg"
     ],
     "regions_derived": [
-      "Hesse"
+      "North Rhine-Westphalia"
     ],
     "countries_derived": [
       "Germany"
     ],
-    "source": "smartrecruiters",
+    "source": "adp",
     "source_type": "ats",
     "employment_type": [
       "Full-time"
@@ -1678,17 +7097,36 @@
     "ai_employment_type": [
       "FULL_TIME"
     ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
+    "ai_work_arrangement": "On-site",
+    "ai_experience_level": "5-10",
+    "ai_job_language": "English",
     "ai_visa_sponsorship": false,
     "ai_key_skills": [
+      "C++",
+      "Java",
       "Python",
-      "AWS",
-      "Amazon Bedrock",
-      "SageMaker",
-      "LLM development",
-      "RAG systems"
+      "Machine Learning",
+      "LLMs",
+      "RAG"
+    ],
+    "german": "plus",
+    "tech": [
+      "Python",
+      "Java",
+      "C++",
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AI Agents",
+      "LangChain",
+      "Vector Databases",
+      "Prompt Engineering",
+      "Anomaly Detection",
+      "MLOps",
+      "Linux"
     ]
   },
   {
@@ -1699,7 +7137,8 @@
     "date_posted": "2026-12-02T16:34:38.279",
     "date_created": "2026-12-02T16:37:15.765804",
     "locations_derived": [
-      "Frankfurt, Hesse, Germany"
+      "Frankfurt, Hesse, Germany",
+      "Munich, Bavaria, Germany"
     ],
     "cities_derived": [
       "Frankfurt"
@@ -1729,46 +7168,6 @@
       "Amazon SageMaker",
       "Large Language Models",
       "Retrieval-Augmented Generation"
-    ]
-  },
-  {
-    "id": 2498666710,
-    "title": "AI Engineer (m/w/d) - Fokus AWS",
-    "organization": "Devoteam",
-    "url": "https://jobs.smartrecruiters.com/Devoteam/744000164840129-ai-engineer-m-w-d-fokus-aws",
-    "date_posted": "2026-12-02T16:33:42.413",
-    "date_created": "2026-12-02T23:17:27.199241",
-    "locations_derived": [
-      "Munich, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Munich"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "smartrecruiters",
-    "source_type": "ats",
-    "employment_type": [
-      "Vollzeit"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "AI development",
-      "AWS",
-      "Python",
-      "LLM applications",
-      "RAG systems",
-      "Amazon Bedrock"
     ]
   },
   {
@@ -1901,8 +7300,8 @@
     "date_posted": "2026-12-02T00:00:00",
     "date_created": "2026-12-08T15:23:54.24815",
     "locations_derived": [
-      "Limassol, Cyprus, Cyprus",
-      "Garching bei München, Bavaria, Germany"
+      "Garching bei München, Bavaria, Germany",
+      "Limassol, Cyprus, Cyprus"
     ],
     "cities_derived": [
       "Limassol",
@@ -1935,6 +7334,14 @@
       "GPU-Parallel Simulation",
       "Asset Pipeline Management",
       "URDF"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "JAX",
+      "Statistics"
     ]
   },
   {
@@ -1976,6 +7383,13 @@
       "Actor-Learner Architectures",
       "Asynchronous Rollouts",
       "Off-Policy Correction"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "AI Agents",
+      "Reinforcement Learning",
+      "Kubernetes",
+      "Grafana"
     ]
   },
   {
@@ -1987,8 +7401,8 @@
     "date_posted": "2026-12-02T00:00:00",
     "date_created": "2026-12-08T15:23:54.165676",
     "locations_derived": [
-      "Limassol, Cyprus, Cyprus",
-      "Garching bei München, Bavaria, Germany"
+      "Garching bei München, Bavaria, Germany",
+      "Limassol, Cyprus, Cyprus"
     ],
     "cities_derived": [
       "Limassol",
@@ -2021,6 +7435,14 @@
       "ZeRO",
       "Tensor Parallelism",
       "Pipeline Parallelism"
+    ],
+    "german": "unmentioned",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "JAX",
+      "Kubernetes",
+      "MLflow"
     ]
   },
   {
@@ -2071,8 +7493,8 @@
     "date_posted": "2026-12-02T00:00:00",
     "date_created": "2026-12-03T13:51:39.757414",
     "locations_derived": [
-      "Munich, Bavaria, Germany",
-      "Cologne, North Rhine-Westphalia, Germany"
+      "Cologne, North Rhine-Westphalia, Germany",
+      "Munich, Bavaria, Germany"
     ],
     "cities_derived": [
       "Cologne",
@@ -2152,13 +7574,10 @@
     "date_posted": "2026-12-01T12:59:49",
     "date_created": "2026-12-02T01:50:45.577614",
     "locations_derived": [
-      "Stuttgart, Baden-Württemberg, Germany",
-      "Munich, Bavaria, Germany",
-      "Nuremberg, Bavaria, Germany",
-      "Hamburg, Hamburg, Germany",
-      "Frankfurt, Hesse, Germany",
+      "Berlin, Germany",
       "Düsseldorf, North Rhine-Westphalia, Germany",
-      "Berlin, Germany"
+      "Frankfurt, Hesse, Germany",
+      "Hamburg, Hamburg, Germany"
     ],
     "cities_derived": [
       "Frankfurt",
@@ -2205,6 +7624,9 @@
       "NLP",
       "Computer Vision",
       "Python"
+    ],
+    "also_on": [
+      "successfactors"
     ]
   },
   {
@@ -2257,36 +7679,10 @@
     "date_posted": "2026-12-01T10:34:06",
     "date_created": "2026-12-01T11:53:52.55638",
     "locations_derived": [
-      "Heidelberg, Baden-Württemberg, Germany",
-      "Heilbronn, Baden-Württemberg, Germany",
-      "Karlsruhe, Baden-Württemberg, Germany",
-      "Mannheim, Baden-Württemberg, Germany",
-      "Stuttgart, Baden-Württemberg, Germany",
-      "Ingolstadt, Bavaria, Germany",
-      "Kempten (Allgäu), Bavaria, Germany",
-      "Munich, Bavaria, Germany",
-      "Nuremberg, Bavaria, Germany",
-      "Regensburg, Bavaria, Germany",
-      "Dietzenbach, Hesse, Germany",
-      "Eschborn, Hesse, Germany",
-      "Frankfurt, Hesse, Germany",
-      "Hanover, Lower Saxony, Germany",
+      "Berlin, Germany",
       "Bielefeld, North Rhine-Westphalia, Germany",
       "Cologne, North Rhine-Westphalia, Germany",
-      "Dortmund, North Rhine-Westphalia, Germany",
-      "Duisburg, North Rhine-Westphalia, Germany",
-      "Erkrath, North Rhine-Westphalia, Germany",
-      "Essen, North Rhine-Westphalia, Germany",
-      "Krefeld, North Rhine-Westphalia, Germany",
-      "Sindorf, North Rhine-Westphalia, Germany",
-      "Wuppertal, North Rhine-Westphalia, Germany",
-      "Koblenz, Rhineland-Palatinate, Germany",
-      "Saarbrücken, Saarland, Germany",
-      "Lübeck, Schleswig-Holstein, Germany",
-      "Erfurt, Thuringia, Germany",
-      "Jena, Thuringia, Germany",
-      "Berlin, Germany",
-      "Hamburg, Germany"
+      "Dietzenbach, Hesse, Germany"
     ],
     "cities_derived": [
       "Erfurt",
@@ -2441,6 +7837,21 @@
       "PySpark",
       "Microsoft Azure",
       "Distributed Systems"
+    ],
+    "german": "required",
+    "tech": [
+      "Python",
+      "SQL",
+      "Scala",
+      "Java",
+      "Spark",
+      "Databricks",
+      "ETL",
+      "Data Warehousing",
+      "Data Modeling",
+      "Azure",
+      "Git",
+      "Power BI"
     ]
   },
   {
@@ -2537,15 +7948,10 @@
     "date_posted": "2026-12-01T00:00:00",
     "date_created": "2026-12-01T14:22:01.654718",
     "locations_derived": [
-      "Linz, Upper Austria, Austria",
-      "Munich, Bavaria, Germany",
       "Amsterdam, North Holland, Netherlands",
-      "Warsaw, Masovian Voivodeship, Poland",
-      "Stockholm, Sweden",
       "Italy",
-      "Luxembourg",
-      "Spain",
-      "Switzerland"
+      "Linz, Upper Austria, Austria",
+      "Luxembourg"
     ],
     "cities_derived": [
       "Stockholm",
@@ -2640,7 +8046,8 @@
     "date_posted": "2026-11-30T12:43:10.628",
     "date_created": "2026-11-30T12:45:12.921389",
     "locations_derived": [
-      "Dresden, Saxony, Germany"
+      "Dresden, Saxony, Germany",
+      "Düsseldorf, North Rhine-Westphalia, Germany"
     ],
     "cities_derived": [
       "Dresden"
@@ -2747,124 +8154,6 @@
       "FastAPI",
       "SQL",
       "NoSQL"
-    ]
-  },
-  {
-    "id": 2495083554,
-    "title": "AI Engineer - AI Lab (m/w/d)",
-    "organization": "master-TMS",
-    "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4304?c=simon-kucher",
-    "date_posted": "2026-11-30T00:00:00",
-    "date_created": "2026-12-01T08:56:39.119271",
-    "locations_derived": [
-      "Frankfurt, Hesse, Germany",
-      "Berlin, Germany"
-    ],
-    "cities_derived": [
-      "Frankfurt",
-      "Berlin"
-    ],
-    "regions_derived": [
-      "Hesse"
-    ],
-    "countries_derived": [
-      "Germany",
-      "Germany"
-    ],
-    "source": "csod",
-    "source_type": "ats",
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Generative AI",
-      "LLMs",
-      "RAG",
-      "Hugging Face Transformers",
-      "LangChain"
-    ]
-  },
-  {
-    "id": 2492895721,
-    "title": "Senior Conversational AI Engineer (gn) - Voice AI und Chatbots im Kundenservice",
-    "organization": "Projekt 3T GmbH",
-    "organization_logo": "https://cdn.join.com/5fad54c0bb7e6200015ce5b7/projekt-3-t-gmb-h-logo-m.jpg",
-    "url": "https://join.com/companies/projekt-3t/16998881-senior-conversational-ai-engineer-gn-voice-ai-und-chatbots-im-kundenservice",
-    "date_posted": "2026-11-29T18:24:28.308",
-    "date_created": "2026-11-29T18:35:23.223384",
-    "locations_derived": [
-      "Hamburg, Hamburg, Germany"
-    ],
-    "cities_derived": [
-      "Hamburg"
-    ],
-    "regions_derived": [
-      "Hamburg"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "join.com",
-    "source_type": "ats",
-    "employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "Hybrid",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "German",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Conversational AI",
-      "LLM",
-      "Python",
-      "JSON",
-      "API",
-      "Prompt Engineering"
-    ]
-  },
-  {
-    "id": 2491969662,
-    "title": "Data Engineer (All Genders)",
-    "organization": "STARK",
-    "url": "https://job-boards.eu.greenhouse.io/skdse/jobs/5004028101",
-    "date_posted": "2026-11-28T15:45:00",
-    "date_created": "2026-11-28T16:23:58.185996",
-    "locations_derived": [
-      "Munich, Bavaria, Germany"
-    ],
-    "cities_derived": [
-      "Munich"
-    ],
-    "regions_derived": [
-      "Bavaria"
-    ],
-    "countries_derived": [
-      "Germany"
-    ],
-    "source": "greenhouse",
-    "source_type": "ats",
-    "ai_employment_type": [
-      "FULL_TIME"
-    ],
-    "ai_work_arrangement": "On-site",
-    "ai_experience_level": "2-5",
-    "ai_job_language": "English",
-    "ai_visa_sponsorship": false,
-    "ai_key_skills": [
-      "Python",
-      "Rust",
-      "Go",
-      "Data Pipelines",
-      "Cloud Infrastructure",
-      "AWS"
     ]
   }
 ]
