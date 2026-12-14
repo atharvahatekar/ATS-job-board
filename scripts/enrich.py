@@ -8,7 +8,10 @@
   tech      the tools and methods the ad names, from the fixed list in SKILLS below,
             so the board can compare one job with another and with your own skills
   exp_hint  years of experience read from the text ("3+ years", "mind. 2 Jahre"),
-            bucketed like ai_experience_level. Only set where that field is empty
+            bucketed like ai_experience_level, or guessed from Senior or Junior in
+            the title when the text states no years. Only set where that field is empty
+
+It also gives each city one spelling (München and Munich become Munich).
 
 Runs on the raw rows before the merge, because the descriptions are dropped there.
 Plain rules, not an AI model: free, the same answer every run, and each label can
@@ -173,6 +176,7 @@ YEARS = re.compile(
 YEARS_AFTER = re.compile(
     r"(?:experience|erfahrung)[^.]{0,30}?(\d{1,2})\s*\+?\s*(?:(?:-|–|bis|to)\s*\d{1,2}\s*)?\+?\s*(?:years?|jahre?n?)\b", re.I)
 ENTRY = re.compile(r"berufseinst\w+|absolvent\w*|graduate|entry[- ]level|junior|einsteiger", re.I)
+SENIOR = re.compile(r"\b(?:senior|sr\.?|lead|principal|staff|head of|expert|experte)\b", re.I)
 
 
 def experience_hint(title, text):
@@ -180,9 +184,44 @@ def experience_hint(title, text):
     if years:
         y = min(years)
         return "0-2" if y < 2 else "2-5" if y < 5 else "5-10" if y < 10 else "10+"
-    if ENTRY.search(title or ""):
+    # No years stated, so the title decides. "Junior/Senior Data Scientist" says
+    # both, which tells us nothing.
+    entry, senior = ENTRY.search(title or ""), SENIOR.search(title or "")
+    if entry and not senior:
         return "0-2"
+    if senior and not entry:
+        return "5-10"
     return None
+
+
+# ---- places -------------------------------------------------------------------------
+# Apify mostly uses English names, the Bundesagentur uses German ones, and Apify
+# itself is not consistent. One spelling per city keeps merged rows from listing
+# "Munich" and "München" side by side.
+CITY = {
+    "münchen": "Munich", "muenchen": "Munich",
+    "köln": "Cologne", "koeln": "Cologne",
+    "nürnberg": "Nuremberg", "nuernberg": "Nuremberg",
+    "hannover": "Hanover",
+    "frankfurt am main": "Frankfurt", "frankfurt a. m.": "Frankfurt", "frankfurt/main": "Frankfurt",
+    "dusseldorf": "Düsseldorf", "duesseldorf": "Düsseldorf",
+    "braunschweig": "Brunswick",
+}
+
+
+def city_name(name):
+    return CITY.get((name or "").strip().lower(), name)
+
+
+def normalize_places(row):
+    if row.get("cities_derived"):
+        row["cities_derived"] = list(dict.fromkeys(city_name(c) for c in row["cities_derived"]))
+    if row.get("locations_derived"):
+        out = []
+        for loc in row["locations_derived"]:
+            head, sep, rest = loc.partition(",")
+            out.append(city_name(head) + sep + rest)
+        row["locations_derived"] = list(dict.fromkeys(out))
 
 
 def description_of(row):
@@ -194,6 +233,7 @@ def enrich(row):
     text = description_of(row)
     title = row.get("title") or ""
     full = f"{title}. {text}"
+    normalize_places(row)
     tech = find_skills(full, row.get("ai_key_skills"))
     if tech:
         row["tech"] = tech[:25]

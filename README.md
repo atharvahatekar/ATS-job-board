@@ -106,7 +106,11 @@ is still there, and adds three fields.
   fixed list (`SKILLS` in the script) so that "sklearn" and "scikit-learn" count as
   one. Add an entry there to teach it a new skill.
 - `exp_hint` is the years of experience the ad asks for, put in the same buckets as
-  `ai_experience_level`. It is only set when that field is empty.
+  `ai_experience_level`. It is only set when that field is empty. When the ad states
+  no years, a title with Senior, Sr., Lead, Principal, Staff or Expert counts as 5-10
+  years and a title with Junior or Graduate as 0-2.
+- City names get one spelling each (München and Munich both become Munich), so a
+  role found on two sources does not list the same city twice.
 
 These are plain text rules, so they are free and give the same answer every time.
 They can still misread an unusual ad. To get the Bundesagentur ad text, the fetch
@@ -137,8 +141,9 @@ AI fields, then the Bundesagentur row. The card's source pill shows `+1` and lis
 other sources on hover. When names differ too much to match, both rows stay, because
 a duplicate card costs less than a missing role.
 
-Rows from these sources have no AI experience level, so they count as "not stated"
-and stay visible under the default experience filter.
+Rows from these sources have no AI experience level. They use `exp_hint` instead,
+and a row with no hint counts as "not stated" and stays visible under the default
+experience filter.
 
 ### What a run costs
 

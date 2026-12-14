@@ -22,6 +22,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -65,11 +66,22 @@ def warn(msg):
     print(f"::warning::{msg}", flush=True)
 
 
-def get_json(url, headers=None):
+def get_json(url, headers=None, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json",
                                                **(headers or {})})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            # 429 and 5xx are worth another try after a pause. Anything else is not.
+            if attempt == tries - 1 or not (e.code == 429 or e.code >= 500):
+                raise
+            try:
+                wait = min(int(e.headers.get("Retry-After") or 0), 60)
+            except ValueError:
+                wait = 0
+            time.sleep(wait or 10 * (attempt + 1))
 
 
 # ---- title rules, same meaning as the actor's titleSearch -----------------------

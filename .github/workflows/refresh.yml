@@ -279,7 +279,7 @@ jobs:
                   | any($wanted[]; . as $w | $hay | contains($w))
                 );
 
-              # One role often arrives from several sources: the company's ATS through
+              # One role often arrives from several sources: the ATS of the company through
               # Apify, the Bundesagentur, Arbeitnow. Rows are the same role when the
               # first two words of the company and the whole title agree once case,
               # gender markers like "(m/w/d)" and legal suffixes are stripped. City is
