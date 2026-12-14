@@ -146,7 +146,7 @@ others.
 ### Company career feeds
 
 Many employers post their roles on a hosted applicant tracking system that has a free
-public job feed. `data/companies.json` lists about 120 of them, each as a name, the
+public job feed. `data/companies.json` lists about 130 of them, each as a name, the
 service and the company's handle on it:
 
 ```
@@ -154,7 +154,7 @@ service and the company's handle on it:
 ```
 
 `scripts/fetch_ats.py` reads all of them on every run. It supports `greenhouse`,
-`ashby`, `lever`, `personio`, `smartrecruiters` and `recruitee`, keeps roles in
+`ashby`, `lever`, `personio`, `smartrecruiters`, `recruitee` and `workday`, keeps roles in
 Germany that pass the same title rules, and gets the full ad text, so the German,
 skills and experience labels are read from the real description. These feeds list
 every open role, so each run reads the whole board window and the merge drops
@@ -163,8 +163,21 @@ repeats. A company whose feed is down is a warning, not a failed run.
 To follow another company, open its careers page and look at where the job links
 go. `boards.greenhouse.io/<slug>`, `jobs.ashbyhq.com/<slug>`, `jobs.lever.co/<slug>`,
 `<slug>.jobs.personio.de`, `jobs.smartrecruiters.com/<slug>` and
-`<slug>.recruitee.com` each give you the slug. Add a line with it. A company on
-Workday, SuccessFactors or its own site has no such feed and cannot be added this way.
+`<slug>.recruitee.com` each give you the slug. Add a line with it.
+
+Workday has no feed of everything, only a search, so a Workday company is searched
+once per `titleSearch` term with a pause between requests. Its slug is the host and
+site from the careers URL, without the language part:
+
+```
+https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite
+{"name": "NVIDIA", "ats": "workday", "slug": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"}
+```
+
+Some Workday sites answer automated requests with "too many requests". The run then
+waits once as the site asks, and skips that company with a warning if it still says
+no. A company on SuccessFactors, Phenom, iCIMS, Taleo or its own site has no public
+feed and cannot be added this way.
 
 These companies post only a few Data and AI roles in Germany at any time, so expect
 a handful of new rows a week rather than dozens. Many of them also reach the board

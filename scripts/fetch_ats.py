@@ -10,6 +10,8 @@ free public job feed. data/companies.json lists the ones worth following, each a
   personio         <slug>.jobs.personio.de/xml
   smartrecruiters  api.smartrecruiters.com/v1/companies/<slug>/postings
   recruitee        <slug>.recruitee.com/api/offers/
+  workday          <host>/wday/cxs/<tenant>/<site>/jobs, with "slug" written as
+                   "<tenant>.wdN.myworkdayjobs.com/<site>" from the careers URL
 
 Only roles in Germany that pass the title rules in apify_input.json are kept, the
 same rules the other sources use. These feeds list every open role, however old,
@@ -28,6 +30,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -36,6 +39,10 @@ from datetime import datetime, timezone
 from fetch_free import NOT_GERMANY, UA, drop_empty, get_json, iso, make_title_filter, warn
 
 WORKERS = 6
+WORKDAY_PAGE = 20      # the most a Workday search returns per request
+WORKDAY_PAGES = 3      # per search term. Results come by relevance, not date
+WORKDAY_PAUSE = 1.0    # seconds between requests to one Workday site
+QUERIES = []           # search terms for services that need one, set in main()
 
 # A location counts as Germany when it names the country or one of these cities.
 # German spellings are kept as written; enrich.py maps them to one name per city.
@@ -284,14 +291,86 @@ def recruitee(co, keep):
                   remote=bool(j.get("remote")), emp=emp_type(j.get("employment_type_code")))
 
 
+def post_json(url, body, tries=3):
+    """POST with the same identity and retry rules as fetch_free.get_json."""
+    data = json.dumps(body).encode()
+    req = urllib.request.Request(url, data=data, headers={
+        "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"})
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if attempt == tries - 1 or not (e.code == 429 or e.code >= 500):
+                raise
+            try:
+                wait = min(int(e.headers.get("Retry-After") or 0), 60)
+            except ValueError:
+                wait = 0
+            time.sleep(wait or 10 * (attempt + 1))
+
+
+def posted_ago(text):
+    """Workday lists "Posted Today", "Posted 3 Days Ago" or "Posted 30+ Days Ago"."""
+    t = (text or "").lower()
+    if "today" in t:
+        return 0
+    if "yesterday" in t:
+        return 1
+    m = re.search(r"(\d+)\+?\s*day", t)
+    return int(m.group(1)) + (1 if "+" in t else 0) if m else None
+
+
+def workday(co, keep):
+    host, _, site = co["slug"].partition("/")
+    tenant = host.split(".")[0]
+    base = f"https://{host}/wday/cxs/{tenant}/{site}"
+    seen = set()
+    # A Workday site has no feed of everything, only a search, so it is searched
+    # once per title term and the same title rules then decide what is kept.
+    for q in QUERIES:
+        for page in range(WORKDAY_PAGES):
+            data = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": WORKDAY_PAGE,
+                                              "offset": page * WORKDAY_PAGE, "searchText": q})
+            time.sleep(WORKDAY_PAUSE)
+            hits = data.get("jobPostings") or []
+            for j in hits:
+                path = j.get("externalPath")
+                ago = posted_ago(j.get("postedOn"))
+                rough = time.time() - (ago if ago is not None else 0) * 86400
+                if not path or path in seen or ago is None or not keep(j.get("title"), rough):
+                    continue
+                seen.add(path)
+                info = (get_json(f"{base}{path}") or {}).get("jobPostingInfo") or {}
+                time.sleep(WORKDAY_PAUSE)
+                where = [info.get("location") or j.get("locationsText") or ""]
+                where += list(info.get("additionalLocations") or [])
+                where.append((info.get("country") or {}).get("descriptor") or "")
+                locs, cities = german_places(where)
+                if not locs:
+                    continue
+                posted = ts(info.get("startDate")) or rough
+                yield row(co, info.get("jobReqId") or path.rsplit("_", 1)[-1],
+                          info.get("title") or j.get("title"),
+                          info.get("externalUrl") or f"https://{host}/{site}{path}", posted,
+                          locs, cities, info.get("jobDescription") or "",
+                          remote=bool(REMOTE_RE.search(" ".join(where) + " " +
+                                                       (info.get("remoteType") or ""))),
+                          emp=emp_type(info.get("timeType")))
+            if len(hits) < WORKDAY_PAGE or page * WORKDAY_PAGE + len(hits) >= (data.get("total") or 0):
+                break
+
+
 READERS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever, "personio": personio,
-           "smartrecruiters": smartrecruiters, "recruitee": recruitee}
+           "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workday": workday}
 
 
 def main():
     companies_path, cfg_path, days, out = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4]
     companies = json.load(open(companies_path, encoding="utf-8"))
-    title_ok = make_title_filter(json.load(open(cfg_path, encoding="utf-8")))
+    cfg = json.load(open(cfg_path, encoding="utf-8"))
+    title_ok = make_title_filter(cfg)
+    QUERIES[:] = sorted({t[:-2] if t.endswith(":*") else t for t in cfg.get("titleSearch", [])})
     cutoff = time.time() - days * 86400
 
     def keep(title, posted):
