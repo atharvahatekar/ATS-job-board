@@ -146,7 +146,7 @@ others.
 ### Company career feeds
 
 Many employers post their roles on a hosted applicant tracking system that has a free
-public job feed. `data/companies.json` lists about 130 of them, each as a name, the
+public job feed. `data/companies.json` lists about 150 of them, each as a name, the
 service and the company's handle on it:
 
 ```
@@ -154,7 +154,7 @@ service and the company's handle on it:
 ```
 
 `scripts/fetch_ats.py` reads all of them on every run. It supports `greenhouse`,
-`ashby`, `lever`, `personio`, `smartrecruiters`, `recruitee` and `workday`, keeps roles in
+`ashby`, `lever`, `personio`, `smartrecruiters`, `recruitee`, `gem` and `workday`, keeps roles in
 Germany that pass the same title rules, and gets the full ad text, so the German,
 skills and experience labels are read from the real description. These feeds list
 every open role, so each run reads the whole board window and the merge drops
@@ -163,10 +163,15 @@ repeats. A company whose feed is down is a warning, not a failed run.
 To follow another company, open its careers page and look at where the job links
 go. `boards.greenhouse.io/<slug>`, `jobs.ashbyhq.com/<slug>`, `jobs.lever.co/<slug>`,
 `<slug>.jobs.personio.de`, `jobs.smartrecruiters.com/<slug>` and
-`<slug>.recruitee.com` each give you the slug. Add a line with it.
+`<slug>.recruitee.com` and `jobs.gem.com/<slug>` each give you the slug. Add a line
+with it. When the careers page is on the company's own site, open one job and look at
+where its Apply button goes. A Recruitee site on the company's own domain, such as
+`jobs.idealo.com`, uses that domain as the slug.
 
-Workday has no feed of everything, only a search, so a Workday company is searched
-once per `titleSearch` term with a pause between requests. Its slug is the host and
+Workday has no feed of everything, only a search. The reader asks once for the size
+of the site and its filters, then lists the German jobs through the site's own
+Germany filter, or lists a small site whole, and only searches once per
+`titleSearch` term on a large site with no such filter. It pauses between requests. Its slug is the host and
 site from the careers URL, without the language part:
 
 ```

@@ -9,7 +9,9 @@ free public job feed. data/companies.json lists the ones worth following, each a
   lever            api.lever.co/v0/postings/<slug>   (or the EU host)
   personio         <slug>.jobs.personio.de/xml
   smartrecruiters  api.smartrecruiters.com/v1/companies/<slug>/postings
-  recruitee        <slug>.recruitee.com/api/offers/
+  recruitee        <slug>.recruitee.com/api/offers/, or <slug>/api/offers/ when
+                   the slug is the company's own careers domain
+  gem              api.gem.com/job_board/v0/<slug>/job_posts/
   workday          <host>/wday/cxs/<tenant>/<site>/jobs, with "slug" written as
                    "<tenant>.wdN.myworkdayjobs.com/<site>" from the careers URL
 
@@ -41,6 +43,7 @@ from fetch_free import NOT_GERMANY, UA, drop_empty, get_json, iso, make_title_fi
 WORKERS = 6
 WORKDAY_PAGE = 20      # the most a Workday search returns per request
 WORKDAY_PAGES = 3      # per search term. Results come by relevance, not date
+WORKDAY_LIST_PAGES = 15  # when listing a site's German jobs, or all of a small site
 WORKDAY_PAUSE = 1.0    # seconds between requests to one Workday site
 QUERIES = []           # search terms for services that need one, set in main()
 
@@ -58,6 +61,8 @@ DE_CITIES = (
     "altenburg|garching|unterföhring|unterfoehring|ismaning|oldenburg|tübingen|tuebingen")
 CITY_RE = re.compile(rf"\b({DE_CITIES})\b", re.I)
 DE_RE = re.compile(rf"\b(germany|deutschland|{DE_CITIES})\b|\bDE\b", re.I)
+GENERIC_RE = re.compile(r"^\s*(remote|hybrid|multiple|various|flexible|anywhere|europe|emea|"
+                        r"dach|eu)\b", re.I)
 REMOTE_RE = re.compile(r"\b(remote|home ?office|anywhere)\b", re.I)
 
 
@@ -148,11 +153,16 @@ def salary_fields(lo, hi, currency, interval):
 def greenhouse(co, keep):
     data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{co['slug']}/jobs?content=true")
     for j in data.get("jobs") or []:
-        where = [(j.get("location") or {}).get("name", "")]
-        where += [o.get("location") or o.get("name") or "" for o in j.get("offices") or []]
+        main = (j.get("location") or {}).get("name", "")
         posted = ts(j.get("first_published") or j.get("updated_at"))
         if not keep(j.get("title"), posted):
             continue
+        # The main location decides. The office list is only read when it names no
+        # place ("Remote", "Multiple locations"), because companies attach their
+        # German office to roles that are hired in other countries.
+        where = [main]
+        if not DE_RE.search(main) and (not main or GENERIC_RE.match(main)):
+            where += [o.get("location") or o.get("name") or "" for o in j.get("offices") or []]
         locs, cities = german_places(where)
         if locs:
             yield row(co, j["id"], j.get("title"), j.get("absolute_url"), posted, locs, cities,
@@ -275,7 +285,9 @@ def smartrecruiters(co, keep):
 
 
 def recruitee(co, keep):
-    data = get_json(f"https://{co['slug']}.recruitee.com/api/offers/")
+    # A slug with a dot is a careers site on the company's own domain.
+    host = co["slug"] if "." in co["slug"] else f"{co['slug']}.recruitee.com"
+    data = get_json(f"https://{host}/api/offers/")
     for j in data.get("offers") or []:
         posted = ts(j.get("published_at") or j.get("created_at"))
         if not keep(j.get("title"), posted):
@@ -321,18 +333,68 @@ def posted_ago(text):
     return int(m.group(1)) + (1 if "+" in t else 0) if m else None
 
 
+def gem(co, keep):
+    data = get_json(f"https://api.gem.com/job_board/v0/{co['slug']}/job_posts/")
+    for j in data or []:
+        main = (j.get("location") or {}).get("name", "")
+        posted = ts(j.get("first_published_at") or j.get("created_at"))
+        if not keep(j.get("title"), posted):
+            continue
+        where = [main]
+        if not DE_RE.search(main) and (not main or GENERIC_RE.match(main)):
+            where += [(o.get("location") or {}).get("name") or o.get("name") or ""
+                      for o in j.get("offices") or []]
+        locs, cities = german_places(where)
+        if locs:
+            yield row(co, j["id"], j.get("title"), j.get("absolute_url"), posted, locs, cities,
+                      j.get("content") or j.get("content_plain") or "",
+                      remote=j.get("location_type") == "remote" or bool(REMOTE_RE.search(main)),
+                      emp=emp_type(j.get("employment_type")))
+
+
+def workday_germany(facets, parent=None):
+    """The appliedFacets entry that limits a Workday site to Germany, if it has one.
+    The facet is named differently on every site (locationCountry, Country, a long
+    custom name) and can sit inside a group, so it is found by its label."""
+    for f in facets or []:
+        param = f.get("facetParameter") or parent
+        for v in f.get("values") or []:
+            if "values" in v:
+                hit = workday_germany([v], v.get("facetParameter") or param)
+                if hit:
+                    return hit
+            elif v.get("descriptor") in ("Germany", "Deutschland") and param:
+                return {param: [v["id"]]}
+    return None
+
+
 def workday(co, keep):
     host, _, site = co["slug"].partition("/")
     tenant = host.split(".")[0]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
+
+    def search(facets, q, offset):
+        data = post_json(f"{base}/jobs", {"appliedFacets": facets, "limit": WORKDAY_PAGE,
+                                          "offset": offset, "searchText": q})
+        time.sleep(WORKDAY_PAUSE)
+        return data
+
+    # Workday has no feed of everything, only a search. The first page says how big
+    # the site is and which filters it offers. Fewest requests first: the site's own
+    # Germany filter, else the whole of a small site, else one search per title term.
+    first = search({}, "", 0)
+    germany = workday_germany(first.get("facets"))
+    if germany:
+        plans = [(germany, "", WORKDAY_LIST_PAGES)]
+    elif (first.get("total") or 0) <= WORKDAY_PAGE * WORKDAY_LIST_PAGES:
+        plans = [({}, "", WORKDAY_LIST_PAGES)]
+    else:
+        plans = [({}, q, WORKDAY_PAGES) for q in QUERIES]
+
     seen = set()
-    # A Workday site has no feed of everything, only a search, so it is searched
-    # once per title term and the same title rules then decide what is kept.
-    for q in QUERIES:
-        for page in range(WORKDAY_PAGES):
-            data = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": WORKDAY_PAGE,
-                                              "offset": page * WORKDAY_PAGE, "searchText": q})
-            time.sleep(WORKDAY_PAUSE)
+    for facets, q, pages in plans:
+        for page in range(pages):
+            data = first if (not facets and not q and page == 0) else search(facets, q, page * WORKDAY_PAGE)
             hits = data.get("jobPostings") or []
             for j in hits:
                 path = j.get("externalPath")
@@ -362,7 +424,8 @@ def workday(co, keep):
 
 
 READERS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever, "personio": personio,
-           "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workday": workday}
+           "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workday": workday,
+           "gem": gem}
 
 
 def main():
