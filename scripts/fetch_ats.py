@@ -43,10 +43,10 @@ from fetch_free import NOT_GERMANY, UA, drop_empty, get_json, iso, make_title_fi
 
 WORKERS = 6
 WORKDAY_PAGE = 20      # the most a Workday search returns per request
-WORKDAY_PAGES = 3      # per search term. Results come by relevance, not date
-WORKDAY_LIST_PAGES = 15  # when listing a site's German jobs, or all of a small site
-WORKDAY_PAUSE = 1.0    # seconds between requests to one Workday site
-QUERIES = []           # search terms for services that need one, set in main()
+WORKDAY_LIST_PAGES = 15  # at most, per site. Paging stops once jobs leave the window
+WORKDAY_PAUSE = 3.0    # seconds between Workday requests. All sites share one host
+WORKDAY_COOLDOWN = 20  # seconds to wait after a site answers "too many requests"
+WINDOW_DAYS = 14       # the run's window, set in main()
 
 # A location counts as Germany when it names the country or one of these cities.
 # German spellings are kept as written; enrich.py maps them to one name per city.
@@ -386,48 +386,46 @@ def workday(co, keep):
         time.sleep(WORKDAY_PAUSE)
         return data
 
-    # Workday has no feed of everything, only a search. The first page says how big
-    # the site is and which filters it offers. Fewest requests first: the site's own
-    # Germany filter, else the whole of a small site, else one search per title term.
+    # Workday has no feed, only a search, and with no search text it lists the newest
+    # jobs first. So the reader lists the site through its own Germany filter when
+    # it has one, else the whole site, and stops paging once the jobs are older than
+    # the window. On most sites that is one or two requests.
     first = search({}, "", 0)
-    germany = workday_germany(first.get("facets"))
-    if germany:
-        plans = [(germany, "", WORKDAY_LIST_PAGES)]
-    elif (first.get("total") or 0) <= WORKDAY_PAGE * WORKDAY_LIST_PAGES:
-        plans = [({}, "", WORKDAY_LIST_PAGES)]
-    else:
-        plans = [({}, q, WORKDAY_PAGES) for q in QUERIES]
-
-    seen = set()
-    for facets, q, pages in plans:
-        for page in range(pages):
-            data = first if (not facets and not q and page == 0) else search(facets, q, page * WORKDAY_PAGE)
-            hits = data.get("jobPostings") or []
-            for j in hits:
-                path = j.get("externalPath")
-                ago = posted_ago(j.get("postedOn"))
-                rough = time.time() - (ago if ago is not None else 0) * 86400
-                if not path or path in seen or ago is None or not keep(j.get("title"), rough):
-                    continue
-                seen.add(path)
-                info = (get_json(f"{base}{path}") or {}).get("jobPostingInfo") or {}
-                time.sleep(WORKDAY_PAUSE)
-                where = [info.get("location") or j.get("locationsText") or ""]
-                where += list(info.get("additionalLocations") or [])
-                where.append((info.get("country") or {}).get("descriptor") or "")
-                locs, cities = german_places(where)
-                if not locs:
-                    continue
-                posted = ts(info.get("startDate")) or rough
-                yield row(co, info.get("jobReqId") or path.rsplit("_", 1)[-1],
-                          info.get("title") or j.get("title"),
-                          info.get("externalUrl") or f"{public}{path}", posted,
-                          locs, cities, info.get("jobDescription") or "",
-                          remote=bool(REMOTE_RE.search(" ".join(where) + " " +
-                                                       (info.get("remoteType") or ""))),
-                          emp=emp_type(info.get("timeType")))
-            if len(hits) < WORKDAY_PAGE or page * WORKDAY_PAGE + len(hits) >= (data.get("total") or 0):
-                break
+    facets = workday_germany(first.get("facets")) or {}
+    total, seen = None, set()
+    for page in range(WORKDAY_LIST_PAGES):
+        data = first if (not facets and page == 0) else search(facets, "", page * WORKDAY_PAGE)
+        if total is None:       # later pages report a total of 0
+            total = data.get("total") or 0
+        hits = data.get("jobPostings") or []
+        oldest = 0
+        for j in hits:
+            path = j.get("externalPath")
+            ago = posted_ago(j.get("postedOn"))
+            oldest = max(oldest, ago or 0)
+            rough = time.time() - (ago if ago is not None else 0) * 86400
+            if not path or path in seen or ago is None or not keep(j.get("title"), rough):
+                continue
+            seen.add(path)
+            info = (get_json(f"{base}{path}") or {}).get("jobPostingInfo") or {}
+            time.sleep(WORKDAY_PAUSE)
+            where = [info.get("location") or j.get("locationsText") or ""]
+            where += list(info.get("additionalLocations") or [])
+            where.append((info.get("country") or {}).get("descriptor") or "")
+            locs, cities = german_places(where)
+            if not locs:
+                continue
+            posted = ts(info.get("startDate")) or rough
+            yield row(co, info.get("jobReqId") or path.rsplit("_", 1)[-1],
+                      info.get("title") or j.get("title"),
+                      info.get("externalUrl") or f"{public}{path}", posted,
+                      locs, cities, info.get("jobDescription") or "",
+                      remote=bool(REMOTE_RE.search(" ".join(where) + " " +
+                                                   (info.get("remoteType") or ""))),
+                      emp=emp_type(info.get("timeType")))
+        if (len(hits) < WORKDAY_PAGE or (page + 1) * WORKDAY_PAGE >= total
+                or oldest > WINDOW_DAYS):
+            break
 
 
 READERS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever, "personio": personio,
@@ -440,7 +438,8 @@ def main():
     companies = json.load(open(companies_path, encoding="utf-8"))
     cfg = json.load(open(cfg_path, encoding="utf-8"))
     title_ok = make_title_filter(cfg)
-    QUERIES[:] = sorted({t[:-2] if t.endswith(":*") else t for t in cfg.get("titleSearch", [])})
+    global WINDOW_DAYS
+    WINDOW_DAYS = days
     cutoff = time.time() - days * 86400
 
     def keep(title, posted):
@@ -455,13 +454,24 @@ def main():
             return co, list(reader(co, keep))
         except Exception as e:   # one company down must not cost the others
             warn(f"{co['name']} ({co['ats']}/{co['slug']}) failed, skipped for this run: {e}")
+            if co.get("ats") == "workday" and "429" in str(e):
+                time.sleep(WORKDAY_COOLDOWN)   # let the shared Workday host recover
             return co, []
 
-    rows, by_ats, failed = [], {}, 0
+    def workday_in_turn(cos):
+        # Every Workday site is served from the same hosts, which limit requests per
+        # caller, so the sites are read one after another rather than side by side.
+        return [one(co) for co in cos]
+
+    workday_cos = [co for co in companies if co.get("ats") == "workday"]
+    other_cos = [co for co in companies if co.get("ats") != "workday"]
+    rows, by_ats = [], {}
     with cf.ThreadPoolExecutor(WORKERS) as ex:
-        for co, got in ex.map(one, companies):
-            rows += got
-            by_ats[co["ats"]] = by_ats.get(co["ats"], 0) + len(got)
+        wd = ex.submit(workday_in_turn, workday_cos)
+        results = list(ex.map(one, other_cos)) + wd.result()
+    for co, got in results:
+        rows += got
+        by_ats[co["ats"]] = by_ats.get(co["ats"], 0) + len(got)
     seen, unique = set(), []
     for r in rows:
         if r["id"] not in seen:

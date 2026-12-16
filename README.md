@@ -168,10 +168,10 @@ with it. When the careers page is on the company's own site, open one job and lo
 where its Apply button goes. A Recruitee site on the company's own domain, such as
 `jobs.idealo.com`, uses that domain as the slug.
 
-Workday has no feed of everything, only a search. The reader asks once for the size
-of the site and its filters, then lists the German jobs through the site's own
-Germany filter, or lists a small site whole, and only searches once per
-`titleSearch` term on a large site with no such filter. It pauses between requests. Its slug is the host and
+Workday has no feed, only a search, and with no search text it lists the newest jobs
+first. The reader lists the German jobs through the site's own Germany filter, or
+the whole site when it has none, and stops paging once the jobs are older than the
+window, so most sites cost one or two requests. Its slug is the host and
 site from the careers URL, without the language part:
 
 ```
@@ -187,9 +187,11 @@ https://wd3.myworkdaysite.com/recruiting/magna/Magna
 {"name": "Magna", "ats": "workday", "slug": "wd3.myworkdaysite.com/magna/Magna"}
 ```
 
-Some Workday sites answer automated requests with "too many requests". The run then
-waits once as the site asks, and skips that company with a warning if it still says
-no. A company on SuccessFactors, Phenom, iCIMS, Taleo or its own site has no public
+All Workday sites are served from the same hosts, which limit how often one caller
+may ask. The run therefore reads the Workday sites one after another, three seconds
+apart. A site that answers "too many requests" gets two more tries, waiting as it
+asks, and is then skipped with a warning, after which the run pauses 20 seconds before
+the next Workday site. A company on SuccessFactors, Phenom, iCIMS, Taleo or its own site has no public
 feed and cannot be added this way.
 
 These companies post only a few Data and AI roles in Germany at any time, so expect
