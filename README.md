@@ -146,7 +146,7 @@ others.
 ### Company career feeds
 
 Many employers post their roles on a hosted applicant tracking system that has a free
-public job feed. `data/companies.json` lists about 150 of them, each as a name, the
+public job feed. `data/companies.json` lists about 185 of them, each as a name, the
 service and the company's handle on it:
 
 ```
@@ -177,6 +177,14 @@ site from the careers URL, without the language part:
 ```
 https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite
 {"name": "NVIDIA", "ats": "workday", "slug": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"}
+```
+
+A few sites live on `wdN.myworkdaysite.com/recruiting/<tenant>/<site>` instead. Drop the
+`recruiting` part from the slug:
+
+```
+https://wd3.myworkdaysite.com/recruiting/magna/Magna
+{"name": "Magna", "ats": "workday", "slug": "wd3.myworkdaysite.com/magna/Magna"}
 ```
 
 Some Workday sites answer automated requests with "too many requests". The run then

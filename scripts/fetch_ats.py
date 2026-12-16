@@ -13,7 +13,8 @@ free public job feed. data/companies.json lists the ones worth following, each a
                    the slug is the company's own careers domain
   gem              api.gem.com/job_board/v0/<slug>/job_posts/
   workday          <host>/wday/cxs/<tenant>/<site>/jobs, with "slug" written as
-                   "<tenant>.wdN.myworkdayjobs.com/<site>" from the careers URL
+                   "<tenant>.wdN.myworkdayjobs.com/<site>" from the careers URL,
+                   or "wdN.myworkdaysite.com/<tenant>/<site>" for that host
 
 Only roles in Germany that pass the title rules in apify_input.json are kept, the
 same rules the other sources use. These feeds list every open role, however old,
@@ -370,7 +371,13 @@ def workday_germany(facets, parent=None):
 
 def workday(co, keep):
     host, _, site = co["slug"].partition("/")
-    tenant = host.split(".")[0]
+    if host.endswith("myworkdaysite.com"):
+        # wdN.myworkdaysite.com/recruiting/<tenant>/<site>, written "<host>/<tenant>/<site>"
+        tenant, _, site = site.partition("/")
+        public = f"https://{host}/recruiting/{tenant}/{site}"
+    else:
+        tenant = host.split(".")[0]
+        public = f"https://{host}/{site}"
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
 
     def search(facets, q, offset):
@@ -414,7 +421,7 @@ def workday(co, keep):
                 posted = ts(info.get("startDate")) or rough
                 yield row(co, info.get("jobReqId") or path.rsplit("_", 1)[-1],
                           info.get("title") or j.get("title"),
-                          info.get("externalUrl") or f"https://{host}/{site}{path}", posted,
+                          info.get("externalUrl") or f"{public}{path}", posted,
                           locs, cities, info.get("jobDescription") or "",
                           remote=bool(REMOTE_RE.search(" ".join(where) + " " +
                                                        (info.get("remoteType") or ""))),
