@@ -302,11 +302,24 @@ jobs:
                 | gsub("[^a-z0-9]+"; " ") | gsub("^ +| +$"; "");
               # Some ATS keep a cloned posting live as "Copy of <title>".
               def titlekey: norm | gsub("^copy of "; "");
-              def orgkey: (.organization // "" | norm | split(" ")
+              def orgwords: (.organization // "" | norm | split(" ")
                 | map(select(IN("gmbh","ag","se","kg","co","mbh","kgaa","ev","inc",
-                                "ltd","the","group","germany","deutschland") | not))
-                | .[0:2] | join(" "));
+                                "ltd","the","group","germany","deutschland") | not)));
+              def orgkey: orgwords | .[0:2] | join(" ");
               def dupkey: orgkey + "|" + (.title // "" | titlekey);
+              # A company feed row carries the short name from data/companies.json
+              # ("Magna"), while other sources write a longer one ("Magna International",
+              # "Sartorius Corporate Administration GmbH"). When the titles agree and the
+              # other name starts with the feed name, the feed row joins that group.
+              def feedkeys:
+                (map(select(.source_type != "ats-feed")
+                     | {t: (.title // "" | titlekey), w: orgwords, k: dupkey})) as $others
+                | map(if .source_type == "ats-feed" then
+                        (.title // "" | titlekey) as $t | orgwords as $w | ($w | length) as $n
+                        | ([$others[] | select(.t == $t and $n > 0 and .w[0:$n] == $w) | .k]
+                           | first) as $k
+                        | if $k then ._k = $k else . end
+                      else . end);
               # The Apify ATS row wins because it carries the AI fields. Then the row
               # read from the company feed, which links straight to the employer.
               # Then the Bundesagentur row, which often states a salary.
@@ -314,8 +327,9 @@ jobs:
                         elif .source_type == "ats-feed" then 1
                         elif .source == "arbeitsagentur" then 2 else 3 end;
               def dedupe:
-                group_by(dupkey)
-                | map(sort_by([rank, (.id | tostring)]) as $g
+                feedkeys
+                | group_by(._k // dupkey)
+                | map(map(del(._k)) | sort_by([rank, (.id | tostring)]) as $g
                       | $g[0]
                       | .also_on = ([$g[1:][] | .source] + ($g[0].also_on // [])
                                     | unique | map(select(. != $g[0].source)))
