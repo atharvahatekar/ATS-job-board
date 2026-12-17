@@ -228,6 +228,9 @@ jobs:
           fi
 
           cp data/jobs.json before.json
+          # Descriptions live in their own file (see the split below). The rows already
+          # on the board get theirs back for the merge.
+          [ -f data/descriptions.json ] || echo '{}' > data/descriptions.json
 
           # Merge today's jobs into what the board already shows, de-duplicated by id,
           # then drop anything past the window.
@@ -241,6 +244,7 @@ jobs:
           # already on the board are re-projected every time, so nothing needs a reset.
           jq -n \
             --slurpfile old data/jobs.json \
+            --slurpfile descs data/descriptions.json \
             --slurpfile new raw.json \
             --slurpfile free free.json \
             --slurpfile ats ats.json \
@@ -259,7 +263,7 @@ jobs:
                 ai_key_skills: (.ai_key_skills // [] | .[0:6]),
                 salary, also_on,
                 # from scripts/enrich.py
-                german, tech, exp_hint, agency
+                german, tech, exp_hint, agency, desc
               }
               # null and empty are the common case on most of these; carrying the keys
               # anyway costs about 15% of the file for no information.
@@ -310,11 +314,12 @@ jobs:
               # A company feed row carries the short name from data/companies.json
               # ("Magna"), while other sources write a longer one ("Magna International",
               # "Sartorius Corporate Administration GmbH"). When the titles agree and the
-              # other name starts with the feed name, the feed row joins that group.
+              # other name starts with the feed name, the feed row joins that group. A row
+              # with exactly the same name comes first, so it is only a fallback.
               def feedkeys:
                 (map(select(.source_type != "ats-feed")
                      | {t: (.title // "" | titlekey), w: orgwords, k: dupkey})) as $others
-                | map(if .source_type == "ats-feed" then
+                | map(if .source_type == "ats-feed" and (dupkey as $own | any($others[]; .k == $own) | not) then
                         (.title // "" | titlekey) as $t | orgwords as $w | ($w | length) as $n
                         | ([$others[] | select(.t == $t and $n > 0 and .w[0:$n] == $w) | .k]
                            | first) as $k
@@ -331,6 +336,7 @@ jobs:
                 | group_by(._k // dupkey)
                 | map(map(del(._k)) | sort_by([rank, (.id | tostring)]) as $g
                       | $g[0]
+                      | .desc = (.desc // ([$g[].desc // empty] | first))
                       | .also_on = ([$g[1:][] | .source] + ($g[0].also_on // [])
                                     | unique | map(select(. != $g[0].source)))
                       | .locations_derived = ([$g[] | (.locations_derived // [])[]]
@@ -339,7 +345,8 @@ jobs:
                       | if .locations_derived == [] then del(.locations_derived) else . end);
 
               ($input[0].locationSearch // [] | map(ascii_downcase)) as $wanted
-              | ($old[0] + $new[0] + $free[0] + $ats[0])
+              | (($old[0] | map(.desc = $descs[0][.id | tostring]))
+                 + $new[0] + $free[0] + $ats[0])
               | map(slim)
               | map(select(.id != null and stamp != null))
               | INDEX(.id | tostring) | [.[]]            # later wins, so today overwrites
@@ -366,6 +373,12 @@ jobs:
           # anything on the board or in the log saying the window stopped being real.
           IN_WINDOW=$(jq length windowed.json)
           jq --argjson max "${MAX_RECORDS}" '.[0:$max]' windowed.json > data/jobs.json
+          # The descriptions are most of the bytes, and the board needs one only when a
+          # job is opened. So they go to their own file, keyed by id, which the board
+          # loads on first use, and data/jobs.json stays quick to load.
+          jq 'map(select(.desc) | {key: (.id | tostring), value: .desc}) | from_entries' \
+            data/jobs.json > data/descriptions.json
+          jq 'map(del(.desc))' data/jobs.json > jobs.tmp && mv jobs.tmp data/jobs.json
           TRUNCATED=0
           if [ "${IN_WINDOW}" -gt "${MAX_RECORDS}" ]; then
             TRUNCATED=$(( IN_WINDOW - MAX_RECORDS ))
@@ -494,7 +507,7 @@ jobs:
           set -euo pipefail
           git config user.name  "job-board-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/jobs.json data/meta.json
+          git add data/jobs.json data/meta.json data/descriptions.json
           # The ids the digest has already emailed, so a role is never sent twice.
           [ -f data/digest_sent.json ] && git add data/digest_sent.json
           if git diff --staged --quiet; then

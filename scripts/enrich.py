@@ -11,6 +11,10 @@
             bucketed like ai_experience_level, or guessed from Senior or Junior in
             the title when the text states no years. Only set where that field is empty
 
+  desc      the description as readable text, paragraphs and bullet points kept, at
+            most DESC_MAX characters. The workflow moves it out of data/jobs.json into
+            data/descriptions.json, which the board loads only when a job is opened
+
 It also gives each city one spelling (München and Munich become Munich).
 
 Runs on the raw rows before the merge, because the descriptions are dropped there.
@@ -233,6 +237,28 @@ def normalize_places(row):
         row["locations_derived"] = list(dict.fromkeys(out))
 
 
+DESC_MAX = 6000
+
+
+def readable(row):
+    """The description with its structure kept, for reading on the board and for
+    pasting into a CV-tailoring prompt. strip_html above flattens it into sentences,
+    which suits the rules but not a reader."""
+    s = row.get("description_html") or row.get("description_text") or row.get("description") or ""
+    s = re.sub(r"<\s*li[^>]*>", "\n• ", s, flags=re.I)
+    s = re.sub(r"<\s*br\s*/?>", "\n", s, flags=re.I)
+    s = re.sub(r"</?\s*(?:p|div|ul|ol|h\d|section|tr|table)[^>]*>", "\n\n", s, flags=re.I)
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
+    s = s.replace("\xa0", " ")
+    lines = [re.sub(r"[ \t\r\f\v]+", " ", l).strip() for l in s.split("\n")]
+    s = "\n".join(lines)
+    s = re.sub(r"\n•\s*\n+", "\n• ", s)           # a bullet whose text sat in a <p>
+    s = re.sub(r"\n{3,}", "\n\n", s).strip()
+    if len(s) > DESC_MAX:
+        s = s[:DESC_MAX].rsplit(" ", 1)[0] + " …"
+    return s
+
+
 def description_of(row):
     return strip_html(row.get("description_html") or row.get("description_text")
                       or row.get("description") or "")
@@ -245,6 +271,9 @@ def enrich(row):
     normalize_places(row)
     if AGENCY_TEXT.search(text):
         row["agency"] = True
+    desc = readable(row)
+    if desc:
+        row["desc"] = desc
     tech = find_skills(full, row.get("ai_key_skills"))
     if tech:
         row["tech"] = tech[:25]

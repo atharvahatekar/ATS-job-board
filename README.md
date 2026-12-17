@@ -14,6 +14,7 @@ index.html                     the board (open it to preview)
 apify_input.json               the search — POSTed to Apify as the run input
 data/jobs.json                 the data the board reads (Action overwrites this daily)
 data/meta.json                 when the last run happened and whether it was complete
+data/descriptions.json         each role's description, loaded when you open a role
 scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
 scripts/fetch_ats.py           reads the career feeds of the companies in data/companies.json
 data/companies.json            the companies followed directly, with their feed
@@ -298,6 +299,21 @@ so the field appears on old rows too — no reset needed.
 - **NEW** flags roles that weren't there on your last visit, by id rather than by date,
   so a role backfilled with an older posting date still counts as new to you.
 - **Theme** follows your OS until you click the toggle, which then sticks.
+- **Role details**: click anywhere on a card (or a row title in List) to open the
+  role in a panel. It shows the description with its paragraphs and bullet points,
+  the skills the ad names (yours ticked, the rest dashed), every source that lists
+  it, an Apply button and a dropdown to track it. Esc, ✕ or the Back button closes
+  it. The panel has its own link (`?job=<id>`), so Ctrl+click opens it in a new tab.
+  Descriptions sit in `data/descriptions.json`, apart from `data/jobs.json`, and load
+  only the first time you open a role. Roles that were on the board before this
+  change have none until they are fetched again, and the panel links to the posting.
+- **Skills on the card**: with your skills set, each card lists which of them the ad
+  names, and the ones it asks for that you did not list ("Missing dbt, GCP").
+- **Copy for CV tailoring**, in the panel, copies the company, role, location, link
+  and description as plain text, ready to paste into a CV-tailoring prompt.
+- **My views**, above the board, saves the filters you have set as a named,
+  one-click view ("My daily": no German required, best match first). Views live in
+  this browser and are included in Export and Import.
 
 ## Daily email (optional)
 
