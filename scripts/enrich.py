@@ -264,6 +264,16 @@ def description_of(row):
                       or row.get("description") or "")
 
 
+def snippet_german(text):
+    """German level from a short extract. Silence proves nothing here, because the
+    language line is usually further down the ad. So an extract can say "required" or
+    "a plus", never "unmentioned"."""
+    words = re.findall(r"[a-zäöüß]+", text.lower())
+    de = sum(w in GERMAN_STOP for w in words)
+    en = sum(w in ENGLISH_STOP for w in words)
+    return german_level(text, "German" if de >= 5 and de > 2 * en else None)
+
+
 def enrich(row):
     text = description_of(row)
     title = row.get("title") or ""
@@ -279,7 +289,7 @@ def enrich(row):
         row["tech"] = tech[:25]
     if text:
         lang = row.get("ai_job_language") or posting_language(text)
-        g = german_level(text, lang)
+        g = snippet_german(text) if row.get("source") == "jooble" else german_level(text, lang)
         if g:
             row["german"] = g
         if not row.get("ai_experience_level"):

@@ -4,6 +4,7 @@ Picks up to 10 roles posted in the last few days that
   - need no German, or call it a plus, or are English ads that never mention it
   - ask for under 5 years of experience, or do not say
   - are not posted by a recruiting agency
+  - do not come from Jooble, whose short extracts are too little to match on
   - share the most skills with yours
 and sends them as one HTML email. A role is only ever sent once: the ids that went
 out are kept in data/digest_sent.json, which the workflow commits.
@@ -61,7 +62,7 @@ AGENCY_ORG = re.compile(
     r"staffing|headhunt\w*|talent (?:partners?|solutions|acquisition)|angeheuert|hays|randstad|"
     r"adecco|manpower\w*|gulp|amadeus fire|robert half|michael page|page personnel|experis|brunel|"
     r"etengo|solcom|westhouse|computer futures|jefferson frank|nigel frank|darwin recruitment|"
-    r"akkodis|avantgarde experts|tech-recruiting)\b", re.I)
+    r"akkodis|avantgarde experts|tech-recruiting|ferchau|hirexlabs|workidentity|nes global)\b", re.I)
 GERMAN_LABEL = {"plus": "German a plus", "not_required": "No German needed",
                 "unmentioned": "English ad"}
 EXP_LABEL = {"0-2": "0–2 yrs", "2-5": "2–5 yrs"}
@@ -106,6 +107,8 @@ def pick(rows, sent, skills, now):
     for r in rows:
         when = posted(r)
         if not when or when < since or str(r.get("id")) in sent:
+            continue
+        if r.get("source") == "jooble":
             continue
         if r.get("german") not in OK_GERMAN:
             continue

@@ -16,10 +16,12 @@ data/jobs.json                 the data the board reads (Action overwrites this 
 data/meta.json                 when the last run happened and whether it was complete
 data/descriptions.json         each role's description, loaded when you open a role
 scripts/fetch_free.py          pulls the free sources (Bundesagentur, Arbeitnow)
+scripts/fetch_jooble.py        pulls German jobs from the Jooble API (optional, needs a free key)
 scripts/fetch_ats.py           reads the career feeds of the companies in data/companies.json
 data/companies.json            the companies followed directly, with their feed
 scripts/enrich.py              reads German level, skills and experience from each ad
 scripts/digest.py              emails the day's best matches (optional, see below)
+data/jooble_seen.json          the first date seen for each Jooble ad
 data/digest_sent.json          ids already emailed, so a role is never sent twice
 .github/workflows/refresh.yml  the daily cron that pulls from Apify and the free sources
 ```
@@ -144,6 +146,27 @@ A normal day looks back two days and a catch-up run looks back seven. Repeats ar
 dropped by id. When a source is down, the run logs a warning and carries on with the
 others.
 
+### Jooble
+
+`scripts/fetch_jooble.py` reads German jobs from the [Jooble API](https://de.jooble.org/api/about),
+which is made for showing its jobs on other websites. It is optional. Ask for a free key
+on **de.jooble.org** (a key from jooble.org only covers the US) and save it as the
+repository secret `JOOBLE_API_KEY`. Without it the run skips Jooble.
+
+- **Requests.** A run uses at most 40 of the 100 a day, so two runs fit in one day. Past
+  the limit the run logs a warning and carries on with the other sources.
+- **Only an extract of each ad.** The skills and German level are read from that, so they
+  can be incomplete. An extract that does not mention German leaves the level empty, and
+  the daily email leaves Jooble roles out.
+- **Dates.** Jooble gives the last update, which an old ad can renew.
+  `data/jooble_seen.json` keeps the first date of each ad, a role that another source
+  already brought takes the earlier date, and an older date left in the ad's title or
+  company name counts too.
+- **Left out.** Ads without a company name, part-time jobs, thesis places, retraining
+  courses and dual-study places.
+- **Last in the merge.** When another source has the same role, that row is kept, with
+  its full description and direct link. Jooble's own links go through jooble.org.
+
 ### Company career feeds
 
 Many employers post their roles on a hosted applicant tracking system that has a free
@@ -202,7 +225,7 @@ through Apify, and those merge into one card.
 The same role often arrives from more than one source. The merge keeps one row when
 the first two words of the company and the whole title agree after lower-casing and
 stripping gender markers like `(m/w/d)`. The Apify ATS row is kept first because it has
-the AI fields, then the company feed row, then the Bundesagentur row. The card's source pill shows `+1` and lists the
+the AI fields, then the company feed row, then the Bundesagentur row, and Jooble last. The card's source pill shows `+1` and lists the
 other sources on hover. When names differ too much to match, both rows stay, because
 a duplicate card costs less than a missing role.
 

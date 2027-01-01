@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Stellar · Data &amp; AI jobs in Germany</title>
-<meta name="description" content="Data science, machine learning and AI jobs in Germany from company career sites, the Bundesagentur and Arbeitnow. Refreshed every weekday.">
+<meta name="description" content="Data science, machine learning and AI jobs in Germany from company career sites, the Bundesagentur, Arbeitnow and Jooble. Refreshed every weekday.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%233d5afe%27/%3E%3Cpath fill=%27white%27 d=%27M12 4.5l1.8 5 5.2.2-4 3.3 1.4 5.2L12 15.2l-4.4 3 1.4-5.2-4-3.3 5.2-.2z%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -360,6 +360,8 @@
   .pill--remote{background:var(--remote-bg);color:var(--remote)}
   .pill--src{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.02em;
     background:var(--card);border:1px solid var(--line);color:var(--ink)}
+  a.pill--src{text-decoration:none}
+  a.pill--src:hover{border-color:var(--faint);text-decoration:underline}
   .pill--salary{color:var(--money);background:var(--money-bg);font-weight:500}
   .pill--visa{color:var(--fresh);background:var(--fresh-bg)}
   .pill--lang{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;
@@ -477,7 +479,7 @@
   .card__title-link::after,.row__title::after{content:"";position:absolute;inset:0;z-index:0}
   .card,.row{cursor:pointer}
   .card__title-link:hover,.card__title-link:focus-visible{color:var(--accent-ink)}
-  .card__acts,.card .apply,.card .pill--src,.row .apply{position:relative;z-index:1}
+  .card__acts,.card .apply,.card .pill--src,.row .pill--src,.row .apply{position:relative;z-index:1}
 
   /* ---- saved views ---- */
   .views{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:12px 0 0;font-size:13px;color:var(--muted)}
@@ -611,7 +613,7 @@
   <div class="wrap hero__inner">
     <p class="eyebrow"><span class="eyebrow__tag">LIVE</span><span id="eyebrow-text">Fresh roles every weekday</span></p>
     <h1 class="hero__title">Find your next <em>Data &amp; AI</em> role in Germany</h1>
-    <p class="hero__sub">Data science, machine learning and AI openings from company career sites, the Bundesagentur and Arbeitnow. One list, refreshed every weekday, so you can apply first.</p>
+    <p class="hero__sub">Data science, machine learning and AI openings from company career sites, the Bundesagentur, Arbeitnow and Jooble. One list, refreshed every weekday, so you can apply first.</p>
 
     <form class="finder" id="finder" role="search">
       <label class="finder__field">
@@ -756,7 +758,7 @@ function cityList(j){
 }
 
 // Recruiting agencies and staffing firms, matched on the company name.
-const AGENCY_ORG = /\b(recruit\w*|personal(?:beratung|dienst\w*|service\w*|vermittlung|management|partner)?|staffing|headhunt\w*|talent (?:partners?|solutions|acquisition)|angeheuert|hays|randstad|adecco|manpower\w*|gulp|amadeus fire|robert half|michael page|page personnel|experis|brunel|etengo|solcom|westhouse|computer futures|jefferson frank|nigel frank|darwin recruitment|akkodis|avantgarde experts|tech-recruiting)\b/i;
+const AGENCY_ORG = /\b(recruit\w*|personal(?:beratung|dienst\w*|service\w*|vermittlung|management|partner)?|staffing|headhunt\w*|talent (?:partners?|solutions|acquisition)|angeheuert|hays|randstad|adecco|manpower\w*|gulp|amadeus fire|robert half|michael page|page personnel|experis|brunel|etengo|solcom|westhouse|computer futures|jefferson frank|nigel frank|darwin recruitment|akkodis|avantgarde experts|tech-recruiting|ferchau|hirexlabs|workidentity|nes global)\b/i;
 
 const F = {
   id:        j => j.id ?? j.url,
@@ -1117,6 +1119,8 @@ const icon = {
   warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>',
 };
 
+const joobleLabel = `<a class="pill pill--src" href="https://de.jooble.org/" target="_blank" rel="noopener">via Jooble</a>`;
+
 // Save, applied and hide. The later stages (interview, offer, rejected) are set in
 // My pipeline, and show on the card as a chip.
 function actsHTML(mark){
@@ -1144,6 +1148,7 @@ function rowHTML(r){
     r.agency ? `<span class="pill pill--agency">Agency</span>` : "",
     r.match ? `<span class="pill pill--match ${r.match.pct >= 70 ? "m-hi" : r.match.pct >= 40 ? "m-mid" : ""}"
       title="${esc(`You have ${r.match.have.join(", ") || "none"}.\nMissing ${r.match.miss.join(", ") || "nothing"}.`)}">${r.match.pct}%</span>` : "",
+    r.src === "Jooble" ? joobleLabel : "",
   ].filter(Boolean).join("");
   return `<article class="row is-${age.tier}${mark ? " is-marked" : ""}" data-id="${esc(r.id)}">
     <span class="row__age">${esc(age.label)}</span>
@@ -1221,7 +1226,7 @@ function cardHTML(r){
     <div class="card__meta">${pills}</div>
     ${skillLine(r)}
     <div class="card__foot">
-      ${r.src ? `<span class="pill pill--src"${r.also.length ? ` title="Also on ${esc(r.also.join(", "))}"` : ""}>${esc(r.src)}${r.also.length ? ` +${r.also.length}` : ""}</span>` : "<span></span>"}
+      ${r.src === "Jooble" ? joobleLabel : r.src ? `<span class="pill pill--src"${r.also.length ? ` title="Also on ${esc(r.also.join(", "))}"` : ""}>${esc(r.src)}${r.also.length ? ` +${r.also.length}` : ""}</span>` : "<span></span>"}
       <a class="apply" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Apply ${icon.ext}</a>
     </div>
   </article>`;
@@ -1370,7 +1375,7 @@ function renderPipeline(){
       group.map(x => `<div class="pipe__row" data-id="${esc(x.id)}">
         <div style="min-width:0">
           <a class="pipe__title" href="${esc(x.snap.url)}" target="_blank" rel="noopener noreferrer">${esc(x.snap.title)}</a>
-          <div class="pipe__sub">${esc([x.snap.org, x.snap.place].filter(Boolean).join(" · "))} · ${st.label.toLowerCase()} ${esc(when(x.t))}
+          <div class="pipe__sub">${String(x.id).startsWith("jb:") ? joobleLabel + " " : ""}${esc([x.snap.org, x.snap.place].filter(Boolean).join(" · "))} · ${st.label.toLowerCase()} ${esc(when(x.t))}
             ${x.live ? "" : `<span class="pipe__gone">No longer on the board</span>`}</div>
         </div>
         <select class="pipe__stage" aria-label="Stage">${options(x.s)}</select>
@@ -1739,7 +1744,7 @@ function drawerHTML(r){
     </div>
     <section class="dr__sec"><h3>Skills</h3>${skillsHTML(r)}</section>
     <section class="dr__sec"><h3>Description</h3><div class="dr__desc" id="dr-desc"><p class="dr__empty">Loading the description…</p></div></section>
-    ${sources.length ? `<section class="dr__sec"><p class="dr__also">Listed on ${esc(sources.join(", "))}. Posted ${esc(isFinite(r.ts) ? new Date(r.ts).toLocaleDateString(undefined, {day: "numeric", month: "long", year: "numeric"}) : "on an unknown date")}.</p></section>` : ""}`;
+    ${sources.length ? `<section class="dr__sec"><p class="dr__also">${r.src === "Jooble" ? joobleLabel + " " : ""}Listed on ${esc(sources.join(", "))}. Posted ${esc(isFinite(r.ts) ? new Date(r.ts).toLocaleDateString(undefined, {day: "numeric", month: "long", year: "numeric"}) : "on an unknown date")}.</p></section>` : ""}`;
 }
 // Opening adds a history entry, so the Back button (or a phone's back gesture)
 // closes the details instead of leaving the board.
@@ -1784,7 +1789,9 @@ function syncDrawer(){
   loadDescs().then(d => {
     if(drawerId !== r.id) return;
     const text = d[r.id];
-    document.getElementById("dr-desc").innerHTML = text ? descHTML(text)
+    const extract = r.src === "Jooble" ? `<p class="dr__empty">This is only an extract, so the skills and German level above may be incomplete.
+      <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Read the full ad</a>.</p>` : "";
+    document.getElementById("dr-desc").innerHTML = text ? descHTML(text) + extract
       : `<p class="dr__empty">No description is stored for this role. Roles added from now on carry one.
          <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Read it on the posting</a>.</p>`;
   });
@@ -1795,7 +1802,7 @@ function copyJob(r){
     const text = d[r.id];
     const out = [`Company: ${r.org}`, `Role: ${r.title}`,
       `Location: ${r.cities.length ? r.cities.join(", ") : r.loc}`, `Posting: ${r.url}`, "",
-      "Job description:", text || "(No description is stored for this role. Paste it from the posting.)"].join("\n");
+      r.src === "Jooble" && text ? "Job description (extract only, paste the full text from the posting):" : "Job description:", text || "(No description is stored for this role. Paste it from the posting.)"].join("\n");
     // The clipboard API first. Some browsers refuse it, so then the older copy
     // command, and if that fails too the text is shown selected for Ctrl+C.
     const legacy = () => new Promise((ok, fail) => {

@@ -190,6 +190,18 @@ jobs:
           python3 scripts/fetch_free.py apify_input.json "$DAYS" free.json
           echo "FETCHED_FREE=$(jq length free.json)" >> "$GITHUB_ENV"
 
+      - name: Fetch Jooble
+        env:
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+        run: |
+          set -euo pipefail
+          # The whole board window every day, at most 40 of the 100 free requests. The
+          # script keeps the first date it saw for each id in data/jooble_seen.json, so an
+          # old ad that Jooble renews does not come back as new. Without the secret it
+          # writes an empty list.
+          python3 scripts/fetch_jooble.py apify_input.json data/jobs.json data/jooble_seen.json "${WINDOW_DAYS}" jooble.json
+          echo "FETCHED_JOOBLE=$(jq length jooble.json)" >> "$GITHUB_ENV"
+
       - name: Fetch the company career feeds
         run: |
           set -euo pipefail
@@ -206,7 +218,7 @@ jobs:
           set -euo pipefail
           # Has to run before the merge, which drops the descriptions. Adds `german`,
           # `tech` and `exp_hint` to each row. See scripts/enrich.py for the rules.
-          python3 scripts/enrich.py raw.json free.json ats.json
+          python3 scripts/enrich.py raw.json free.json ats.json jooble.json
 
       - name: Merge into the rolling window
         run: |
@@ -248,6 +260,7 @@ jobs:
             --slurpfile new raw.json \
             --slurpfile free free.json \
             --slurpfile ats ats.json \
+            --slurpfile jooble jooble.json \
             --slurpfile input apify_input.json \
             --argjson window_days "${WINDOW_DAYS}" '
               def slim: {
@@ -327,26 +340,34 @@ jobs:
                       else . end);
               # The Apify ATS row wins because it carries the AI fields. Then the row
               # read from the company feed, which links straight to the employer.
-              # Then the Bundesagentur row, which often states a salary.
+              # Then the Bundesagentur row, which often states a salary. Jooble is last:
+              # it has only an extract of the ad and links through its own site.
               def rank: if .source_type == "ats" then 0
                         elif .source_type == "ats-feed" then 1
-                        elif .source == "arbeitsagentur" then 2 else 3 end;
+                        elif .source == "arbeitsagentur" then 2
+                        elif .source == "jooble" then 4 else 3 end;
               def dedupe:
                 feedkeys
                 | group_by(._k // dupkey)
                 | map(map(del(._k)) | sort_by([rank, (.id | tostring)]) as $g
                       | $g[0]
-                      | .desc = (.desc // ([$g[].desc // empty] | first))
+                      # never a Jooble extract under a role from another source
+                      | .desc = (.desc // ([$g[] | select(.source != "jooble") | .desc // empty] | first))
                       | .also_on = ([$g[1:][] | .source] + ($g[0].also_on // [])
                                     | unique | map(select(. != $g[0].source)))
                       | .locations_derived = ([$g[] | (.locations_derived // [])[]]
                                               | unique | .[0:4])
+                      # Jooble lists one job once per city, so its card needs every city
+                      | if .source == "jooble" then
+                          .cities_derived = ([$g[] | (.cities_derived // [])[]] | unique)
+                          | if .cities_derived == [] then del(.cities_derived) else . end
+                        else . end
                       | if .also_on == [] then del(.also_on) else . end
                       | if .locations_derived == [] then del(.locations_derived) else . end);
 
               ($input[0].locationSearch // [] | map(ascii_downcase)) as $wanted
               | (($old[0] | map(.desc = $descs[0][.id | tostring]))
-                 + $new[0] + $free[0] + $ats[0])
+                 + $new[0] + $free[0] + $ats[0] + $jooble[0])
               | map(slim)
               | map(select(.id != null and stamp != null))
               | INDEX(.id | tostring) | [.[]]            # later wins, so today overwrites
@@ -421,6 +442,7 @@ jobs:
             --argjson fetched "${FETCHED}" \
             --argjson fetched_free "${FETCHED_FREE}" \
             --argjson fetched_ats "${FETCHED_ATS}" \
+            --argjson fetched_jooble "${FETCHED_JOOBLE}" \
             --argjson added "${ADDED}" \
             --argjson total "${TOTAL}" \
             --argjson in_window "${IN_WINDOW}" \
@@ -431,6 +453,7 @@ jobs:
                 last_run: $last_run, range: $range,
                 window_days: $window_days, max_records: $max_records,
                 fetched: $fetched, fetched_free: $fetched_free, fetched_ats: $fetched_ats,
+                fetched_jooble: $fetched_jooble,
                 added: $added, total: $total,
                 in_window: $in_window, truncated: $truncated,
                 hit_limit: ($hit_limit == 1),
@@ -449,6 +472,7 @@ jobs:
             echo "| Returned by Apify (\`${RANGE}\`) | ${FETCHED} |"
             echo "| Returned by Bundesagentur and Arbeitnow | ${FETCHED_FREE} |"
             echo "| Returned by company career feeds | ${FETCHED_ATS} |"
+            echo "| Returned by Jooble | ${FETCHED_JOOBLE} |"
             echo "| New to the board | **${ADDED}** |"
             echo "| Expired past ${WINDOW_DAYS} days | ${expired} |"
             echo "| Now showing | **${TOTAL}** |"
@@ -483,7 +507,7 @@ jobs:
               echo "_No new postings matched today._"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
-          rm -f raw.json free.json ats.json run_input.json before.json added.json merged.json windowed.json
+          rm -f raw.json free.json ats.json jooble.json run_input.json before.json added.json merged.json windowed.json
 
       # The daily email. It reads its settings from secrets and skips itself when they
       # are not set, so the board works the same without it. A mail problem must never
@@ -510,6 +534,8 @@ jobs:
           git add data/jobs.json data/meta.json data/descriptions.json
           # The ids the digest has already emailed, so a role is never sent twice.
           [ -f data/digest_sent.json ] && git add data/digest_sent.json
+          # The first date seen for each Jooble id.
+          [ -f data/jooble_seen.json ] && git add data/jooble_seen.json
           if git diff --staged --quiet; then
             echo "Nothing to commit."
           else
